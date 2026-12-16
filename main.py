@@ -1,12 +1,16 @@
 # Press the green button in the gutter to run the script.
-# from two_sum_1.solution import Solution
-# from palindrome_9.solution import Solution
-# from roman_to_integer_13.solution import Solution
-# from longest_common_prefix_14.solution import Solution
-from merge_two_sorted_lists_21.solution import Solution
-# from remove_duplicates_from_sorted_array_26.solution import Solution
-# from remove_element_27.solution import Solution
-# from find_the_index_of_the_first_occurrence_in_a_string_28.solution import Solution
-
+# from e_two_sum_1.solution import Solution
+# from e_palindrome_9.solution import Solution
+# from e_roman_to_integer_13.solution import Solution
+# from e_longest_common_prefix_14.solution import Solution
+# from e_valid_parentheses_20.solution import Solution
+# from e_merge_two_sorted_lists_21.solution import Solution
+# from e_remove_duplicates_from_sorted_array_26.solution import Solution
+# from e_remove_element_27.solution import Solution
+# from e_find_the_index_of_the_first_occurrence_in_a_string_28.solution import Solution
+# from e_search_insert_position_35.solution import Solution
+# from m_longest_non_decreasing_subarray_after_replacing_at_most_one_element_3738.solution import Solution
+# from e_length_of_last_word.solution import Solution
+from e_plus_one_66.solution import Solution
 if __name__ == '__main__':
     Solution().run()
