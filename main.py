@@ -11,6 +11,11 @@
 # from e_search_insert_position_35.solution import Solution
 # from m_longest_non_decreasing_subarray_after_replacing_at_most_one_element_3738.solution import Solution
 # from e_length_of_last_word.solution import Solution
-from e_plus_one_66.solution import Solution
+# from e_plus_one_66.solution import Solution
+# from e_sqrt_69.solution import Solution
+# from e_climbing_stairs_70.solution import Solution
+# from e_remove_duplicates_from_sorted_list_83.solution import Solution
+from e_merged_sorted_array_88.solution import Solution
+
 if __name__ == '__main__':
     Solution().run()
