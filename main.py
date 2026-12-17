@@ -87,7 +87,17 @@
 # from h_trapping_rain_water_ii_407.solution import Solution
 # from h_split_array_largest_sum_410.solution import Solution
 # from h_minimum_unique_word_abbreviation_411.solution import Solution
-from h_strong_password_checker_420.solution import Solution
+# from h_strong_password_checker_420.solution import Solution
+# from h_word_squares_425.solution import Solution
+# from h_serialize_and_deserialize_n_ary_tree_428.solution import Solution
+# from h_encode_n_ary_tree_to_binary_tree_431.solution import Solution
+# from h_all_o_one_data_structure_432.solution import Solution
+# from h_k_th_smallest_in_lexicographical_order_440.solution import Solution
+# from h_arithmetic_slices_ii_subsequence_446.solution import Solution
+# from h_poor_pigs_458.solution import Solution
+# from h_lfu_cache_460.solution import Solution
+# from h_optimal_account_balancing_465.solution import Solution
+from h_count_the_repetitions_466.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
