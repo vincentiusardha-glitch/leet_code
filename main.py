@@ -17,7 +17,15 @@
 # from e_remove_duplicates_from_sorted_list_83.solution import Solution
 # from e_merged_sorted_array_88.solution import Solution
 # from h_median_of_two_sorted_arrays_4.solution import Solution
-from h_regular_expression_matching_10.solution import Solution
+# from h_regular_expression_matching_10.solution import Solution
+# from h_merge_k_sorted_lists_23.solution import Solution
+# from h_reverse_nodes_in_k_group_25.solution import Solution
+# from h_substring_with_concatenation_of_all_words_30.solution import Solution
+# from h_longest_valid_parentheses_32.solution import Solution
+# from h_sudoku_solver_37.solution import Solution
+# from h_first_missing_positive_41.solution import Solution
+# from h_trapping_rain_water_42.solution import Solution
+from h_wildcard_matching_44.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()

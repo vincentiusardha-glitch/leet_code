@@ -14,6 +14,9 @@ Example 3:
 Input: s = "ab", p = ".*"
 Output: True
 
+Explanation:
+A single a cannot cover aa. The star allows two copies, and .* matches ab.
+
 Constraints:
     1 <= len(s), len(p) <= 20
     s contains lowercase English letters.
