@@ -26,7 +26,7 @@ class RangeModule:
 
 class Solution:
     def run(self):
-        # Time Complexity: O(n per change, O(log(n+1)) per query)
+        # Time Complexity: O(n) per change, O(log(n+1)) per query
         # Space Complexity: O(n for n endpoints)
         r = RangeModule()
         r.addRange(10, 20)

@@ -12,7 +12,7 @@ class WordFilter:
 
 class Solution:
     def run(self):
-        # Time Complexity: O(n * L^3 build, O(L) query)
+        # Time Complexity: O(n * L^3) build, O(L) query
         # Space Complexity: O(n * L^3)
         w = WordFilter(["apple", "ape"])
         assert w.f("a", "e") == 1

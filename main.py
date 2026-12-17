@@ -207,7 +207,17 @@
 # from h_find_the_shortest_superstring_943.solution import Solution
 # from h_largest_component_size_by_common_factor_952.solution import Solution
 # from h_tallest_billboard_956.solution import Solution
-from h_delete_columns_to_make_sorted_iii_960.solution import Solution
+# from h_delete_columns_to_make_sorted_iii_960.solution import Solution
+# from h_least_operators_to_express_number_964.solution import Solution
+# from h_binary_tree_cameras_968.solution import Solution
+# from h_equal_rational_numbers_972.solution import Solution
+# from h_odd_even_jump_975.solution import Solution
+# from h_unique_paths_iii_980.solution import Solution
+# from h_triples_with_bitwise_and_equal_to_zero_982.solution import Solution
+# from h_vertical_order_traversal_of_a_binary_tree_987.solution import Solution
+# from h_subarrays_with_k_different_integers_992.solution import Solution
+# from h_minimum_number_of_k_consecutive_bit_flips_995.solution import Solution
+from h_number_of_squareful_arrays_996.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()

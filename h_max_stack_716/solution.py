@@ -33,7 +33,7 @@ class MaxStack:
 
 class Solution:
     def run(self):
-        # Time Complexity: O(log n amortized per update or maximum query, O(1) top)
+        # Time Complexity: O(log n) amortized per update or maximum query, O(1) top
         # Space Complexity: O(n for n pushes)
         s = MaxStack()
         for x in [5, 1, 5]:

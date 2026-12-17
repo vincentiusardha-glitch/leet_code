@@ -20,7 +20,7 @@ class Solution:
                 high += 1
 
     def run(self):
-        # Time Complexity: O(b initialization, O(1) expected per pick)
+        # Time Complexity: O(b) initialization, O(1) expected per pick
         # Space Complexity: O(b for b exclusions)
         picker = Solution(3, [0, 2])
         assert picker.pick() == 1
