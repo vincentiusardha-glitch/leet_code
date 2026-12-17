@@ -35,7 +35,17 @@
 # from h_largest_rectangle_in_histogram_84.solution import Solution
 # from h_maximal_rectangle_85.solution import Solution
 # from h_scramble_string_87.solution import Solution
-from h_recover_binary_search_tree_99.solution import Solution
+# from h_recover_binary_search_tree_99.solution import Solution
+# from h_distinct_subsequences_115.solution import Solution
+# from h_best_time_to_buy_and_sell_stock_iii_123.solution import Solution
+# from h_binary_tree_maximum_path_sum_124.solution import Solution
+# from h_word_ladder_ii_126.solution import Solution
+# from h_word_ladder_127.solution import Solution
+# from h_palindrome_partitioning_ii_132.solution import Solution
+# from h_candy_135.solution import Solution
+# from h_word_break_ii_140.solution import Solution
+# from h_max_points_on_a_line_149.solution import Solution
+from h_find_minimum_in_rotated_sorted_array_ii_154.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
