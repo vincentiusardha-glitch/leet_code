@@ -357,7 +357,17 @@
 # from h_minimum_operations_to_make_a_subsequence_1713.solution import Solution
 # from h_sum_of_special_evenly_spaced_elements_in_array_1714.solution import Solution
 # from h_number_of_ways_to_reconstruct_a_tree_1719.solution import Solution
-from h_find_minimum_time_to_finish_all_jobs_1723.solution import Solution
+# from h_find_minimum_time_to_finish_all_jobs_1723.solution import Solution
+# from h_checking_existence_of_edge_length_limited_paths_ii_1724.solution import Solution
+# from h_cat_and_mouse_ii_1728.solution import Solution
+# from h_count_ways_to_make_array_with_product_1735.solution import Solution
+# from h_building_boxes_1739.solution import Solution
+# from h_palindrome_partitioning_iv_1745.solution import Solution
+# from h_maximum_number_of_events_that_can_be_attended_ii_1751.solution import Solution
+# from h_closest_subsequence_sum_1755.solution import Solution
+# from h_minimum_degree_of_a_connected_trio_in_a_graph_1761.solution import Solution
+# from h_tree_of_coprimes_1766.solution import Solution
+from h_maximum_score_from_performing_multiplication_operations_1770.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
