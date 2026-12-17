@@ -227,7 +227,17 @@
 # from h_longest_duplicate_substring_1044.solution import Solution
 # from h_number_of_valid_subarrays_1063.solution import Solution
 # from h_digit_count_in_range_1067.solution import Solution
-from h_number_of_submatrices_that_sum_to_target_1074.solution import Solution
+# from h_number_of_submatrices_that_sum_to_target_1074.solution import Solution
+# from h_confusing_number_ii_1088.solution import Solution
+# from h_shortest_common_supersequence_1092.solution import Solution
+# from h_find_in_mountain_array_1095.solution import Solution
+# from h_brace_expansion_ii_1096.solution import Solution
+# from h_parsing_a_boolean_expression_1106.solution import Solution
+# from h_divide_array_into_increasing_sequences_1121.solution import Solution
+# from h_smallest_sufficient_team_1125.solution import Solution
+# from h_longest_chunked_palindrome_decomposition_1147.solution import Solution
+# from h_string_transforms_into_another_string_1153.solution import Solution
+from h_online_majority_element_in_subarray_1157.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
