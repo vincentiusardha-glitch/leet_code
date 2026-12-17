@@ -237,7 +237,17 @@
 # from h_smallest_sufficient_team_1125.solution import Solution
 # from h_longest_chunked_palindrome_decomposition_1147.solution import Solution
 # from h_string_transforms_into_another_string_1153.solution import Solution
-from h_online_majority_element_in_subarray_1157.solution import Solution
+# from h_online_majority_element_in_subarray_1157.solution import Solution
+# from h_last_substring_in_lexicographical_order_1163.solution import Solution
+# from h_optimize_water_distribution_in_a_village_1168.solution import Solution
+# from h_dinner_plate_stacks_1172.solution import Solution
+# from h_number_of_valid_words_for_each_puzzle_1178.solution import Solution
+# from h_maximum_number_of_ones_1183.solution import Solution
+# from h_make_array_strictly_increasing_1187.solution import Solution
+# from h_critical_connections_in_a_network_1192.solution import Solution
+# from h_minimum_time_to_build_blocks_1199.solution import Solution
+# from h_sort_items_by_groups_respecting_dependencies_1203.solution import Solution
+from h_design_skiplist_1206.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
