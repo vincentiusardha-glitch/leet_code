@@ -97,7 +97,17 @@
 # from h_poor_pigs_458.solution import Solution
 # from h_lfu_cache_460.solution import Solution
 # from h_optimal_account_balancing_465.solution import Solution
-from h_count_the_repetitions_466.solution import Solution
+# from h_count_the_repetitions_466.solution import Solution
+# from h_encode_string_with_shortest_length_471.solution import Solution
+# from h_concatenated_words_472.solution import Solution
+# from h_largest_palindrome_product_479.solution import Solution
+# from h_sliding_window_median_480.solution import Solution
+# from h_smallest_good_base_483.solution import Solution
+# from h_zuma_game_488.solution import Solution
+# from h_robot_room_cleaner_489.solution import Solution
+# from h_reverse_pairs_493.solution import Solution
+# from h_the_maze_iii_499.solution import Solution
+from h_ipo_502.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
