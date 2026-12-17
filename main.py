@@ -147,7 +147,17 @@
 # from h_find_k_th_smallest_pair_distance_719.solution import Solution
 # from h_number_of_atoms_726.solution import Solution
 # from h_minimum_window_subsequence_727.solution import Solution
-from h_count_different_palindromic_subsequences_730.solution import Solution
+# from h_count_different_palindromic_subsequences_730.solution import Solution
+# from h_my_calendar_iii_732.solution import Solution
+# from h_parse_lisp_expression_736.solution import Solution
+# from h_cherry_pickup_741.solution import Solution
+# from h_prefix_and_suffix_search_745.solution import Solution
+# from h_contain_virus_749.solution import Solution
+# from h_cracking_the_safe_753.solution import Solution
+# from h_set_intersection_size_at_least_two_757.solution import Solution
+# from h_employee_free_time_759.solution import Solution
+# from h_special_binary_string_761.solution import Solution
+from h_couples_holding_hands_765.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
