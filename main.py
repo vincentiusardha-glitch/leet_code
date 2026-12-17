@@ -187,7 +187,17 @@
 # from h_shortest_subarray_with_sum_at_least_k_862.solution import Solution
 # from h_shortest_path_to_get_all_keys_864.solution import Solution
 # from h_minimum_number_of_refueling_stops_871.solution import Solution
-from h_nth_magical_number_878.solution import Solution
+# from h_nth_magical_number_878.solution import Solution
+# from h_profitable_schemes_879.solution import Solution
+# from h_reachable_nodes_in_subdivided_graph_882.solution import Solution
+# from h_super_egg_drop_887.solution import Solution
+# from h_sum_of_subsequence_widths_891.solution import Solution
+# from h_maximum_frequency_stack_895.solution import Solution
+# from h_orderly_queue_899.solution import Solution
+# from h_numbers_at_most_n_given_digit_set_902.solution import Solution
+# from h_valid_permutations_for_di_sequence_903.solution import Solution
+# from h_super_palindromes_906.solution import Solution
+from h_cat_and_mouse_913.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
