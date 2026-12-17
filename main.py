@@ -287,7 +287,17 @@
 # from h_frog_position_after_t_seconds_1377.solution import Solution
 # from h_maximum_performance_of_a_team_1383.solution import Solution
 # from h_pizza_with_3n_slices_1388.solution import Solution
-from h_longest_happy_prefix_1392.solution import Solution
+# from h_longest_happy_prefix_1392.solution import Solution
+# from h_find_all_good_strings_1397.solution import Solution
+# from h_reducing_dishes_1402.solution import Solution
+# from h_stone_game_iii_1406.solution import Solution
+# from h_number_of_ways_to_paint_n_3_grid_1411.solution import Solution
+# from h_restore_the_array_1416.solution import Solution
+# from h_build_array_where_you_can_find_the_maximum_exactly_k_comparisons_1420.solution import Solution
+# from h_constrained_subsequence_sum_1425.solution import Solution
+# from h_number_of_ways_to_wear_different_hats_to_each_other_1434.solution import Solution
+# from h_find_the_kth_smallest_sum_of_a_matrix_with_sorted_rows_1439.solution import Solution
+from h_number_of_ways_of_cutting_a_pizza_1444.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
