@@ -277,7 +277,17 @@
 # from h_reverse_subarray_to_maximize_array_value_1330.solution import Solution
 # from h_minimum_difficulty_of_a_job_schedule_1335.solution import Solution
 # from h_jump_game_v_1340.solution import Solution
-from h_jump_game_iv_1345.solution import Solution
+# from h_jump_game_iv_1345.solution import Solution
+# from h_maximum_students_taking_exam_1349.solution import Solution
+# from h_construct_target_array_with_multiple_sums_1354.solution import Solution
+# from h_count_all_valid_pickup_and_delivery_options_1359.solution import Solution
+# from h_largest_multiple_of_three_1363.solution import Solution
+# from h_minimum_cost_to_make_at_least_one_valid_path_in_a_grid_1368.solution import Solution
+# from h_maximum_sum_bst_in_binary_tree_1373.solution import Solution
+# from h_frog_position_after_t_seconds_1377.solution import Solution
+# from h_maximum_performance_of_a_team_1383.solution import Solution
+# from h_pizza_with_3n_slices_1388.solution import Solution
+from h_longest_happy_prefix_1392.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
