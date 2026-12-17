@@ -157,7 +157,17 @@
 # from h_set_intersection_size_at_least_two_757.solution import Solution
 # from h_employee_free_time_759.solution import Solution
 # from h_special_binary_string_761.solution import Solution
-from h_couples_holding_hands_765.solution import Solution
+# from h_couples_holding_hands_765.solution import Solution
+# from h_max_chunks_to_make_sorted_ii_768.solution import Solution
+# from h_basic_calculator_iv_770.solution import Solution
+# from h_basic_calculator_iii_772.solution import Solution
+# from h_sliding_puzzle_773.solution import Solution
+# from h_minimize_max_distance_to_gas_station_774.solution import Solution
+# from h_swim_in_rising_water_778.solution import Solution
+# from h_reaching_points_780.solution import Solution
+# from h_transform_to_chessboard_782.solution import Solution
+# from h_preimage_size_of_factorial_zeroes_function_793.solution import Solution
+from h_smallest_rotation_with_highest_score_798.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
