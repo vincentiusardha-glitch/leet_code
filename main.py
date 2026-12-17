@@ -407,7 +407,17 @@
 # from h_delete_duplicate_folders_in_system_1948.solution import Solution
 # from h_count_number_of_special_subsequences_1955.solution import Solution
 # from h_minimum_time_for_k_virus_variants_to_spread_1956.solution import Solution
-from h_maximum_product_of_the_length_of_two_palindromic_substrings_1960.solution import Solution
+# from h_maximum_product_of_the_length_of_two_palindromic_substrings_1960.solution import Solution
+# from h_find_the_longest_valid_obstacle_course_at_each_position_1964.solution import Solution
+# from h_last_day_where_you_can_still_cross_1970.solution import Solution
+# from h_number_of_ways_to_separate_numbers_1977.solution import Solution
+# from h_find_array_given_subset_sums_1982.solution import Solution
+# from h_number_of_unique_good_subsequences_1987.solution import Solution
+# from h_the_number_of_good_subsets_1994.solution import Solution
+# from h_gcd_sort_of_an_array_1998.solution import Solution
+# from h_smallest_missing_genetic_value_in_each_subtree_2003.solution import Solution
+# from h_subtree_removal_game_with_fibonacci_tree_2005.solution import Solution
+from h_minimum_number_of_operations_to_make_array_continuous_2009.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
