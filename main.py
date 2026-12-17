@@ -257,7 +257,17 @@
 # from h_maximum_profit_in_job_scheduling_1235.solution import Solution
 # from h_tiling_a_rectangle_with_the_fewest_squares_1240.solution import Solution
 # from h_palindrome_removal_1246.solution import Solution
-from h_check_if_it_is_a_good_array_1250.solution import Solution
+# from h_check_if_it_is_a_good_array_1250.solution import Solution
+# from h_maximum_score_words_formed_by_letters_1255.solution import Solution
+# from h_handshakes_that_don_t_cross_1259.solution import Solution
+# from h_minimum_moves_to_move_a_box_to_their_target_location_1263.solution import Solution
+# from h_number_of_ways_to_stay_in_the_same_place_after_some_steps_1269.solution import Solution
+# from h_number_of_ships_in_a_rectangle_1274.solution import Solution
+# from h_palindrome_partitioning_iii_1278.solution import Solution
+# from h_minimum_number_of_flips_to_convert_binary_matrix_to_zero_matrix_1284.solution import Solution
+# from h_minimum_falling_path_sum_ii_1289.solution import Solution
+# from h_shortest_path_in_a_grid_with_obstacles_elimination_1293.solution import Solution
+from h_maximum_candies_you_can_get_from_boxes_1298.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
