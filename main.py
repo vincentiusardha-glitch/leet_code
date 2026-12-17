@@ -337,7 +337,17 @@
 # from h_minimum_one_bit_operations_to_make_integers_zero_1611.solution import Solution
 # from h_count_subtrees_with_max_distance_between_cities_1617.solution import Solution
 # from h_fancy_sequence_1622.solution import Solution
-from h_graph_connectivity_with_threshold_1627.solution import Solution
+# from h_graph_connectivity_with_threshold_1627.solution import Solution
+# from h_rank_transform_of_a_matrix_1632.solution import Solution
+# from h_number_of_ways_to_form_a_target_string_given_a_dictionary_1639.solution import Solution
+# from h_kth_smallest_instructions_1643.solution import Solution
+# from h_create_sorted_array_through_instructions_1649.solution import Solution
+# from h_distribute_repeating_integers_1655.solution import Solution
+# from h_maximize_grid_happiness_1659.solution import Solution
+# from h_minimum_initial_energy_to_finish_tasks_1665.solution import Solution
+# from h_minimum_number_of_removals_to_make_mountain_array_1671.solution import Solution
+# from h_minimize_deviation_in_array_1675.solution import Solution
+from h_minimum_incompatibility_1681.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
