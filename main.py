@@ -45,7 +45,17 @@
 # from h_candy_135.solution import Solution
 # from h_word_break_ii_140.solution import Solution
 # from h_max_points_on_a_line_149.solution import Solution
-from h_find_minimum_in_rotated_sorted_array_ii_154.solution import Solution
+# from h_find_minimum_in_rotated_sorted_array_ii_154.solution import Solution
+# from h_dungeon_game_174.solution import Solution
+# from h_best_time_to_buy_and_sell_stock_iv_188.solution import Solution
+# from h_word_search_ii_212.solution import Solution
+# from h_shortest_palindrome_214.solution import Solution
+# from h_the_skyline_problem_218.solution import Solution
+# from h_basic_calculator_224.solution import Solution
+# from h_number_of_digit_one_233.solution import Solution
+# from h_sliding_window_maximum_239.solution import Solution
+# from h_strobogrammatic_number_iii_248.solution import Solution
+from h_paint_house_ii_265.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
