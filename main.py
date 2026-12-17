@@ -77,7 +77,17 @@
 # from h_reconstruct_itinerary_332.solution import Solution
 # from h_self_crossing_335.solution import Solution
 # from h_palindrome_pairs_336.solution import Solution
-from h_data_stream_as_disjoint_intervals_352.solution import Solution
+# from h_data_stream_as_disjoint_intervals_352.solution import Solution
+# from h_russian_doll_envelopes_354.solution import Solution
+# from h_rearrange_string_k_distance_apart_358.solution import Solution
+# from h_max_sum_of_rectangle_no_larger_than_k_363.solution import Solution
+# from h_insert_delete_getrandom_o_1_duplicates_allowed_381.solution import Solution
+# from h_perfect_rectangle_391.solution import Solution
+# from h_frog_jump_403.solution import Solution
+# from h_trapping_rain_water_ii_407.solution import Solution
+# from h_split_array_largest_sum_410.solution import Solution
+# from h_minimum_unique_word_abbreviation_411.solution import Solution
+from h_strong_password_checker_420.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
