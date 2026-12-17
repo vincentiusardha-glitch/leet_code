@@ -177,7 +177,17 @@
 # from h_making_a_large_island_827.solution import Solution
 # from h_count_unique_characters_of_all_substrings_of_a_given_string_828.solution import Solution
 # from h_consecutive_numbers_sum_829.solution import Solution
-from h_sum_of_distances_in_tree_834.solution import Solution
+# from h_sum_of_distances_in_tree_834.solution import Solution
+# from h_similar_string_groups_839.solution import Solution
+# from h_guess_the_word_843.solution import Solution
+# from h_shortest_path_visiting_all_nodes_847.solution import Solution
+# from h_rectangle_area_ii_850.solution import Solution
+# from h_k_similar_strings_854.solution import Solution
+# from h_minimum_cost_to_hire_k_workers_857.solution import Solution
+# from h_shortest_subarray_with_sum_at_least_k_862.solution import Solution
+# from h_shortest_path_to_get_all_keys_864.solution import Solution
+# from h_minimum_number_of_refueling_stops_871.solution import Solution
+from h_nth_magical_number_878.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
