@@ -117,7 +117,17 @@
 # from h_find_the_closest_palindrome_564.solution import Solution
 # from h_maximum_vacation_days_568.solution import Solution
 # from h_erect_the_fence_587.solution import Solution
-from h_design_in_memory_file_system_588.solution import Solution
+# from h_design_in_memory_file_system_588.solution import Solution
+# from h_read_n_characters_given_read4_ii_call_multiple_times_158.solution import Solution
+# from h_contains_duplicate_iii_220.solution import Solution
+# from h_tag_validator_591.solution import Solution
+# from h_non_negative_integers_without_consecutive_ones_600.solution import Solution
+# from h_k_inverse_pairs_array_629.solution import Solution
+# from h_course_schedule_iii_630.solution import Solution
+# from h_design_excel_sum_formula_631.solution import Solution
+# from h_smallest_range_covering_elements_from_k_lists_632.solution import Solution
+# from h_decode_ways_ii_639.solution import Solution
+from h_design_search_autocomplete_system_642.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
