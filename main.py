@@ -67,7 +67,17 @@
 # from h_smallest_rectangle_enclosing_black_pixels_302.solution import Solution
 # from h_number_of_islands_ii_305.solution import Solution
 # from h_range_sum_query_2d_mutable_308.solution import Solution
-from h_burst_balloons_312.solution import Solution
+# from h_burst_balloons_312.solution import Solution
+# from h_count_of_smaller_numbers_after_self_315.solution import Solution
+# from h_shortest_distance_from_all_buildings_317.solution import Solution
+# from h_create_maximum_number_321.solution import Solution
+# from h_count_of_range_sum_327.solution import Solution
+# from h_longest_increasing_path_in_a_matrix_329.solution import Solution
+# from h_patching_array_330.solution import Solution
+# from h_reconstruct_itinerary_332.solution import Solution
+# from h_self_crossing_335.solution import Solution
+# from h_palindrome_pairs_336.solution import Solution
+from h_data_stream_as_disjoint_intervals_352.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
