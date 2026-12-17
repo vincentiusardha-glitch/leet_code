@@ -1,6 +1,6 @@
 # Adapted from Doocs LeetCode contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
 # https://github.com/doocs/leetcode/tree/main/solution/1600-1699/1687.Delivering%20Boxes%20from%20Storage%20to%20Ports
-from math import inf
+from collections import deque
 from itertools import accumulate, pairwise
 
 
@@ -12,13 +12,22 @@ class Solution:
         ws = list(accumulate((box[1] for box in boxes), initial=0))
         c = [int(a != b) for a, b in pairwise(box[0] for box in boxes)]
         cs = list(accumulate(c, initial=0))
-        f = [inf] * (n + 1)
-        f[0] = 0
+        # For a trip [j, i), minimize cost[j] - cs[j] over feasible starts.
+        candidates = deque([(0, 0)])
         for i in range(1, n + 1):
-            for j in range(max(0, i - maxBoxes), i):
-                if ws[i] - ws[j] <= maxWeight:
-                    f[i] = min(f[i], f[j] + cs[i - 1] - cs[j] + 2)
-        return f[n]
+            while (
+                i - candidates[0][0] > maxBoxes
+                or ws[i] - ws[candidates[0][0]] > maxWeight
+            ):
+                candidates.popleft()
+            cost = candidates[0][1] + cs[i - 1] + 2
+            if i == n:
+                return cost
+            score = cost - cs[i]
+            while candidates and candidates[-1][1] >= score:
+                candidates.pop()
+            candidates.append((i, score))
+        return 0
 
     def run(self):
         # Time Complexity: O(n)
@@ -34,3 +43,4 @@ class Solution:
             )
             == 6
         )
+        assert self.boxDelivering([[1, 1]] * 40000, 1, 40000, 40000) == 2
