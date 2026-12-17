@@ -317,7 +317,17 @@
 # from h_find_a_value_of_a_mysterious_function_closest_to_target_1521.solution import Solution
 # from h_minimum_number_of_increments_on_subarrays_to_form_a_target_array_1526.solution import Solution
 # from h_string_compression_ii_1531.solution import Solution
-from h_get_the_maximum_score_1537.solution import Solution
+# from h_get_the_maximum_score_1537.solution import Solution
+# from h_find_longest_awesome_substring_1542.solution import Solution
+# from h_minimum_cost_to_cut_a_stick_1547.solution import Solution
+# from h_the_most_similar_path_in_a_graph_1548.solution import Solution
+# from h_minimum_number_of_days_to_eat_n_oranges_1553.solution import Solution
+# from h_stone_game_v_1563.solution import Solution
+# from h_minimum_number_of_days_to_disconnect_island_1568.solution import Solution
+# from h_number_of_ways_to_reorder_array_to_get_same_bst_1569.solution import Solution
+# from h_count_all_possible_routes_1575.solution import Solution
+# from h_remove_max_number_of_edges_to_keep_graph_fully_traversable_1579.solution import Solution
+from h_check_if_string_is_transformable_with_substring_sort_operations_1585.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
