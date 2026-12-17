@@ -25,7 +25,17 @@
 # from h_sudoku_solver_37.solution import Solution
 # from h_first_missing_positive_41.solution import Solution
 # from h_trapping_rain_water_42.solution import Solution
-from h_wildcard_matching_44.solution import Solution
+# from h_wildcard_matching_44.solution import Solution
+# from h_n_queens_51.solution import Solution
+# from h_n_queens_ii_52.solution import Solution
+# from h_permutation_sequence_60.solution import Solution
+# from h_valid_number_65.solution import Solution
+# from h_text_justification_68.solution import Solution
+# from h_minimum_window_substring_76.solution import Solution
+# from h_largest_rectangle_in_histogram_84.solution import Solution
+# from h_maximal_rectangle_85.solution import Solution
+# from h_scramble_string_87.solution import Solution
+from h_recover_binary_search_tree_99.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
