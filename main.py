@@ -377,7 +377,17 @@
 # from h_maximize_score_after_n_operations_1799.solution import Solution
 # from h_count_pairs_with_xor_in_a_range_1803.solution import Solution
 # from h_maximize_number_of_nice_divisors_1808.solution import Solution
-from h_maximum_number_of_groups_getting_fresh_donuts_1815.solution import Solution
+# from h_maximum_number_of_groups_getting_fresh_donuts_1815.solution import Solution
+# from h_number_of_different_subsequences_gcds_1819.solution import Solution
+# from h_finding_mk_average_1825.solution import Solution
+# from h_minimum_number_of_operations_to_make_string_sorted_1830.solution import Solution
+# from h_find_xor_sum_of_all_pairs_bitwise_and_1835.solution import Solution
+# from h_maximum_building_height_1840.solution import Solution
+# from h_next_palindrome_using_same_digits_1842.solution import Solution
+# from h_closest_room_1847.solution import Solution
+# from h_minimum_interval_to_include_each_query_1851.solution import Solution
+# from h_largest_color_value_in_a_directed_graph_1857.solution import Solution
+from h_sum_of_floored_pairs_1862.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
