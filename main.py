@@ -197,7 +197,17 @@
 # from h_numbers_at_most_n_given_digit_set_902.solution import Solution
 # from h_valid_permutations_for_di_sequence_903.solution import Solution
 # from h_super_palindromes_906.solution import Solution
-from h_cat_and_mouse_913.solution import Solution
+# from h_cat_and_mouse_913.solution import Solution
+# from h_number_of_music_playlists_920.solution import Solution
+# from h_minimize_malware_spread_924.solution import Solution
+# from h_three_equal_parts_927.solution import Solution
+# from h_minimize_malware_spread_ii_928.solution import Solution
+# from h_stamping_the_sequence_936.solution import Solution
+# from h_distinct_subsequences_ii_940.solution import Solution
+# from h_find_the_shortest_superstring_943.solution import Solution
+# from h_largest_component_size_by_common_factor_952.solution import Solution
+# from h_tallest_billboard_956.solution import Solution
+from h_delete_columns_to_make_sorted_iii_960.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
