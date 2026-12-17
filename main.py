@@ -107,7 +107,17 @@
 # from h_robot_room_cleaner_489.solution import Solution
 # from h_reverse_pairs_493.solution import Solution
 # from h_the_maze_iii_499.solution import Solution
-from h_ipo_502.solution import Solution
+# from h_ipo_502.solution import Solution
+# from h_freedom_trail_514.solution import Solution
+# from h_super_washing_machines_517.solution import Solution
+# from h_word_abbreviation_527.solution import Solution
+# from h_remove_boxes_546.solution import Solution
+# from h_split_array_with_equal_sum_548.solution import Solution
+# from h_student_attendance_record_ii_552.solution import Solution
+# from h_find_the_closest_palindrome_564.solution import Solution
+# from h_maximum_vacation_days_568.solution import Solution
+# from h_erect_the_fence_587.solution import Solution
+from h_design_in_memory_file_system_588.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
