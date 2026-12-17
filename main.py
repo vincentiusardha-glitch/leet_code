@@ -167,7 +167,17 @@
 # from h_reaching_points_780.solution import Solution
 # from h_transform_to_chessboard_782.solution import Solution
 # from h_preimage_size_of_factorial_zeroes_function_793.solution import Solution
-from h_smallest_rotation_with_highest_score_798.solution import Solution
+# from h_smallest_rotation_with_highest_score_798.solution import Solution
+# from h_minimum_swaps_to_make_sequences_increasing_801.solution import Solution
+# from h_bricks_falling_when_hit_803.solution import Solution
+# from h_split_array_with_same_average_805.solution import Solution
+# from h_chalkboard_xor_game_810.solution import Solution
+# from h_bus_routes_815.solution import Solution
+# from h_race_car_818.solution import Solution
+# from h_making_a_large_island_827.solution import Solution
+# from h_count_unique_characters_of_all_substrings_of_a_given_string_828.solution import Solution
+# from h_consecutive_numbers_sum_829.solution import Solution
+from h_sum_of_distances_in_tree_834.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
