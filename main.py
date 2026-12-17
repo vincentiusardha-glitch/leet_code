@@ -267,7 +267,17 @@
 # from h_minimum_number_of_flips_to_convert_binary_matrix_to_zero_matrix_1284.solution import Solution
 # from h_minimum_falling_path_sum_ii_1289.solution import Solution
 # from h_shortest_path_in_a_grid_with_obstacles_elimination_1293.solution import Solution
-from h_maximum_candies_you_can_get_from_boxes_1298.solution import Solution
+# from h_maximum_candies_you_can_get_from_boxes_1298.solution import Solution
+# from h_number_of_paths_with_max_score_1301.solution import Solution
+# from h_verbal_arithmetic_puzzle_1307.solution import Solution
+# from h_minimum_insertion_steps_to_make_a_string_palindrome_1312.solution import Solution
+# from h_distinct_echo_substrings_1316.solution import Solution
+# from h_minimum_distance_to_type_a_word_using_two_fingers_1320.solution import Solution
+# from h_minimum_number_of_taps_to_open_to_water_a_garden_1326.solution import Solution
+# from h_reverse_subarray_to_maximize_array_value_1330.solution import Solution
+# from h_minimum_difficulty_of_a_job_schedule_1335.solution import Solution
+# from h_jump_game_v_1340.solution import Solution
+from h_jump_game_iv_1345.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
