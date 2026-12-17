@@ -5,8 +5,8 @@ class Solution:
         if not num:
             return small[0]
         parts = []
-        for unit in ("Billion", "Million", "Thousand", ""):
-            scale = {"Billion": 10**9, "Million": 10**6, "Thousand": 1000, "": 1}[unit]
+        scales = [(10**9, "Billion"), (10**6, "Million"), (1000, "Thousand"), (1, "")]
+        for scale, unit in scales:
             group, num = divmod(num, scale)
             if not group:
                 continue

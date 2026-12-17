@@ -24,18 +24,23 @@ class Solution:
             remaining -= following
             level = following
         answers = []
-        stack = [(endWord, [endWord])]
-        while stack:
-            word, path = stack.pop()
+        path = [endWord]
+
+        def collect(word: str) -> None:
             if word == beginWord:
                 answers.append(path[::-1])
+                return
             for parent in parents[word]:
-                stack.append((parent, path + [parent]))
+                path.append(parent)
+                collect(parent)
+                path.pop()
+
+        collect(endWord)
         return answers
 
     def run(self):
-        # Time Complexity: O(N * L^2 + P * D^2) for P shortest paths of length D
-        # Space Complexity: O(N * L^2 + N^2) excluding output
+        # Time Complexity: O(N * L^2 + P * D) for P shortest paths of length D
+        # Space Complexity: O(N * L + E) for E parent links excluding output
 
         assert sorted(
             self.findLadders("hit", "cog", ["hot", "dot", "dog", "lot", "log", "cog"])

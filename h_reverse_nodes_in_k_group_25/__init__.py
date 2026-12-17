@@ -1,5 +1,5 @@
 """
-25. Reverse Nodes in k Group
+25. Reverse Nodes in k-Group
 
 Reverse links in each complete block of k nodes and leave any short tail intact.
 
