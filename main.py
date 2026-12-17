@@ -127,7 +127,17 @@
 # from h_design_excel_sum_formula_631.solution import Solution
 # from h_smallest_range_covering_elements_from_k_lists_632.solution import Solution
 # from h_decode_ways_ii_639.solution import Solution
-from h_design_search_autocomplete_system_642.solution import Solution
+# from h_design_search_autocomplete_system_642.solution import Solution
+# from h_maximum_average_subarray_ii_644.solution import Solution
+# from h_coin_path_656.solution import Solution
+# from h_remove_9_660.solution import Solution
+# from h_strange_printer_664.solution import Solution
+# from h_kth_smallest_number_in_multiplication_table_668.solution import Solution
+# from h_cut_off_trees_for_golf_event_675.solution import Solution
+# from h_24_game_679.solution import Solution
+# from h_k_empty_slots_683.solution import Solution
+# from h_redundant_connection_ii_685.solution import Solution
+from h_maximum_sum_of_3_non_overlapping_subarrays_689.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
