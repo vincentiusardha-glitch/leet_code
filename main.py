@@ -247,7 +247,17 @@
 # from h_critical_connections_in_a_network_1192.solution import Solution
 # from h_minimum_time_to_build_blocks_1199.solution import Solution
 # from h_sort_items_by_groups_respecting_dependencies_1203.solution import Solution
-from h_design_skiplist_1206.solution import Solution
+# from h_design_skiplist_1206.solution import Solution
+# from h_minimum_moves_to_reach_target_with_rotations_1210.solution import Solution
+# from h_valid_palindrome_iii_1216.solution import Solution
+# from h_count_vowels_permutation_1220.solution import Solution
+# from h_dice_roll_simulation_1223.solution import Solution
+# from h_maximum_equal_frequency_1224.solution import Solution
+# from h_divide_chocolate_1231.solution import Solution
+# from h_maximum_profit_in_job_scheduling_1235.solution import Solution
+# from h_tiling_a_rectangle_with_the_fewest_squares_1240.solution import Solution
+# from h_palindrome_removal_1246.solution import Solution
+from h_check_if_it_is_a_good_array_1250.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
