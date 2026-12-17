@@ -307,7 +307,17 @@
 # from h_allocate_mailboxes_1478.solution import Solution
 # from h_kth_ancestor_of_a_tree_node_1483.solution import Solution
 # from h_find_critical_and_pseudo_critical_edges_in_minimum_spanning_tree_1489.solution import Solution
-from h_parallel_courses_ii_1494.solution import Solution
+# from h_parallel_courses_ii_1494.solution import Solution
+# from h_max_value_of_equation_1499.solution import Solution
+# from h_minimum_possible_integer_after_at_most_k_adjacent_swaps_on_digits_1505.solution import Solution
+# from h_stone_game_iv_1510.solution import Solution
+# from h_best_position_for_a_service_centre_1515.solution import Solution
+# from h_move_sub_tree_of_n_ary_tree_1516.solution import Solution
+# from h_maximum_number_of_non_overlapping_substrings_1520.solution import Solution
+# from h_find_a_value_of_a_mysterious_function_closest_to_target_1521.solution import Solution
+# from h_minimum_number_of_increments_on_subarrays_to_form_a_target_array_1526.solution import Solution
+# from h_string_compression_ii_1531.solution import Solution
+from h_get_the_maximum_score_1537.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
