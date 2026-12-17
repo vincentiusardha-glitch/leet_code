@@ -387,7 +387,17 @@
 # from h_closest_room_1847.solution import Solution
 # from h_minimum_interval_to_include_each_query_1851.solution import Solution
 # from h_largest_color_value_in_a_directed_graph_1857.solution import Solution
-from h_sum_of_floored_pairs_1862.solution import Solution
+# from h_sum_of_floored_pairs_1862.solution import Solution
+# from h_number_of_ways_to_rearrange_sticks_with_k_sticks_visible_1866.solution import Solution
+# from h_stone_game_viii_1872.solution import Solution
+# from h_minimum_xor_sum_of_two_arrays_1879.solution import Solution
+# from h_minimum_skips_to_arrive_at_meeting_on_time_1883.solution import Solution
+# from h_minimum_space_wasted_from_packaging_1889.solution import Solution
+# from h_minimum_cost_to_change_the_final_value_of_expression_1896.solution import Solution
+# from h_the_earliest_and_latest_rounds_where_players_compete_1900.solution import Solution
+# from h_design_movie_rental_system_1912.solution import Solution
+# from h_count_ways_to_build_rooms_in_an_ant_colony_1916.solution import Solution
+from h_longest_common_subpath_1923.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
