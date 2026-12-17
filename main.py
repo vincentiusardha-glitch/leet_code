@@ -347,7 +347,17 @@
 # from h_minimum_initial_energy_to_finish_tasks_1665.solution import Solution
 # from h_minimum_number_of_removals_to_make_mountain_array_1671.solution import Solution
 # from h_minimize_deviation_in_array_1675.solution import Solution
-from h_minimum_incompatibility_1681.solution import Solution
+# from h_minimum_incompatibility_1681.solution import Solution
+# from h_delivering_boxes_from_storage_to_ports_1687.solution import Solution
+# from h_maximum_height_by_stacking_cuboids_1691.solution import Solution
+# from h_count_ways_to_distribute_candies_1692.solution import Solution
+# from h_checking_existence_of_edge_length_limited_paths_1697.solution import Solution
+# from h_minimum_adjacent_swaps_for_k_consecutive_ones_1703.solution import Solution
+# from h_maximum_xor_with_an_element_from_array_1707.solution import Solution
+# from h_minimum_operations_to_make_a_subsequence_1713.solution import Solution
+# from h_sum_of_special_evenly_spaced_elements_in_array_1714.solution import Solution
+# from h_number_of_ways_to_reconstruct_a_tree_1719.solution import Solution
+from h_find_minimum_time_to_finish_all_jobs_1723.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
