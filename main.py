@@ -397,7 +397,17 @@
 # from h_the_earliest_and_latest_rounds_where_players_compete_1900.solution import Solution
 # from h_design_movie_rental_system_1912.solution import Solution
 # from h_count_ways_to_build_rooms_in_an_ant_colony_1916.solution import Solution
-from h_longest_common_subpath_1923.solution import Solution
+# from h_longest_common_subpath_1923.solution import Solution
+# from h_erect_the_fence_ii_1924.solution import Solution
+# from h_minimum_cost_to_reach_destination_in_time_1928.solution import Solution
+# from h_painting_a_grid_with_three_different_colors_1931.solution import Solution
+# from h_merge_bsts_to_create_single_bst_1932.solution import Solution
+# from h_maximum_genetic_difference_query_1938.solution import Solution
+# from h_number_of_visible_people_in_a_queue_1944.solution import Solution
+# from h_delete_duplicate_folders_in_system_1948.solution import Solution
+# from h_count_number_of_special_subsequences_1955.solution import Solution
+# from h_minimum_time_for_k_virus_variants_to_spread_1956.solution import Solution
+from h_maximum_product_of_the_length_of_two_palindromic_substrings_1960.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
