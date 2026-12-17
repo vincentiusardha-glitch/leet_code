@@ -327,7 +327,17 @@
 # from h_number_of_ways_to_reorder_array_to_get_same_bst_1569.solution import Solution
 # from h_count_all_possible_routes_1575.solution import Solution
 # from h_remove_max_number_of_edges_to_keep_graph_fully_traversable_1579.solution import Solution
-from h_check_if_string_is_transformable_with_substring_sort_operations_1585.solution import Solution
+# from h_check_if_string_is_transformable_with_substring_sort_operations_1585.solution import Solution
+# from h_strange_printer_ii_1591.solution import Solution
+# from h_minimum_cost_to_connect_two_groups_of_points_1595.solution import Solution
+# from h_build_binary_expression_tree_from_infix_expression_1597.solution import Solution
+# from h_maximum_number_of_achievable_transfer_requests_1601.solution import Solution
+# from h_find_servers_that_handled_most_number_of_requests_1606.solution import Solution
+# from h_maximum_number_of_visible_points_1610.solution import Solution
+# from h_minimum_one_bit_operations_to_make_integers_zero_1611.solution import Solution
+# from h_count_subtrees_with_max_distance_between_cities_1617.solution import Solution
+# from h_fancy_sequence_1622.solution import Solution
+from h_graph_connectivity_with_threshold_1627.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
