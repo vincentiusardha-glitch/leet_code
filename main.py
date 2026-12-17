@@ -15,7 +15,59 @@
 # from e_sqrt_69.solution import Solution
 # from e_climbing_stairs_70.solution import Solution
 # from e_remove_duplicates_from_sorted_list_83.solution import Solution
-from e_merged_sorted_array_88.solution import Solution
+# from e_merged_sorted_array_88.solution import Solution
+# from h_median_of_two_sorted_arrays_4.solution import Solution
+# from h_regular_expression_matching_10.solution import Solution
+# from h_merge_k_sorted_lists_23.solution import Solution
+# from h_reverse_nodes_in_k_group_25.solution import Solution
+# from h_substring_with_concatenation_of_all_words_30.solution import Solution
+# from h_longest_valid_parentheses_32.solution import Solution
+# from h_sudoku_solver_37.solution import Solution
+# from h_first_missing_positive_41.solution import Solution
+# from h_trapping_rain_water_42.solution import Solution
+# from h_wildcard_matching_44.solution import Solution
+# from h_n_queens_51.solution import Solution
+# from h_n_queens_ii_52.solution import Solution
+# from h_permutation_sequence_60.solution import Solution
+# from h_valid_number_65.solution import Solution
+# from h_text_justification_68.solution import Solution
+# from h_minimum_window_substring_76.solution import Solution
+# from h_largest_rectangle_in_histogram_84.solution import Solution
+# from h_maximal_rectangle_85.solution import Solution
+# from h_scramble_string_87.solution import Solution
+# from h_recover_binary_search_tree_99.solution import Solution
+# from h_distinct_subsequences_115.solution import Solution
+# from h_best_time_to_buy_and_sell_stock_iii_123.solution import Solution
+# from h_binary_tree_maximum_path_sum_124.solution import Solution
+# from h_word_ladder_ii_126.solution import Solution
+# from h_word_ladder_127.solution import Solution
+# from h_palindrome_partitioning_ii_132.solution import Solution
+# from h_candy_135.solution import Solution
+# from h_word_break_ii_140.solution import Solution
+# from h_max_points_on_a_line_149.solution import Solution
+# from h_find_minimum_in_rotated_sorted_array_ii_154.solution import Solution
+# from h_dungeon_game_174.solution import Solution
+# from h_best_time_to_buy_and_sell_stock_iv_188.solution import Solution
+# from h_word_search_ii_212.solution import Solution
+# from h_shortest_palindrome_214.solution import Solution
+# from h_the_skyline_problem_218.solution import Solution
+# from h_basic_calculator_224.solution import Solution
+# from h_number_of_digit_one_233.solution import Solution
+# from h_sliding_window_maximum_239.solution import Solution
+# from h_strobogrammatic_number_iii_248.solution import Solution
+# from h_paint_house_ii_265.solution import Solution
+# from h_alien_dictionary_269.solution import Solution
+# from h_closest_binary_search_tree_value_ii_272.solution import Solution
+# from h_integer_to_english_words_273.solution import Solution
+# from h_expression_add_operators_282.solution import Solution
+# from h_find_median_from_data_stream_295.solution import Solution
+# from h_best_meeting_point_296.solution import Solution
+# from h_serialize_and_deserialize_binary_tree_297.solution import Solution
+# from h_remove_invalid_parentheses_301.solution import Solution
+# from h_smallest_rectangle_enclosing_black_pixels_302.solution import Solution
+# from h_number_of_islands_ii_305.solution import Solution
+# from h_range_sum_query_2d_mutable_308.solution import Solution
+from h_burst_balloons_312.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
