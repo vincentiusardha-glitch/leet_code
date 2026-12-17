@@ -367,7 +367,17 @@
 # from h_closest_subsequence_sum_1755.solution import Solution
 # from h_minimum_degree_of_a_connected_trio_in_a_graph_1761.solution import Solution
 # from h_tree_of_coprimes_1766.solution import Solution
-from h_maximum_score_from_performing_multiplication_operations_1770.solution import Solution
+# from h_maximum_score_from_performing_multiplication_operations_1770.solution import Solution
+# from h_maximize_palindrome_length_from_subsequences_1771.solution import Solution
+# from h_car_fleet_ii_1776.solution import Solution
+# from h_count_pairs_of_nodes_1782.solution import Solution
+# from h_make_the_xor_of_all_segments_equal_to_zero_1787.solution import Solution
+# from h_maximize_the_beauty_of_the_garden_1788.solution import Solution
+# from h_maximum_score_of_a_good_subarray_1793.solution import Solution
+# from h_maximize_score_after_n_operations_1799.solution import Solution
+# from h_count_pairs_with_xor_in_a_range_1803.solution import Solution
+# from h_maximize_number_of_nice_divisors_1808.solution import Solution
+from h_maximum_number_of_groups_getting_fresh_donuts_1815.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
