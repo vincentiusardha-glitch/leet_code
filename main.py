@@ -217,7 +217,17 @@
 # from h_vertical_order_traversal_of_a_binary_tree_987.solution import Solution
 # from h_subarrays_with_k_different_integers_992.solution import Solution
 # from h_minimum_number_of_k_consecutive_bit_flips_995.solution import Solution
-from h_number_of_squareful_arrays_996.solution import Solution
+# from h_number_of_squareful_arrays_996.solution import Solution
+# from h_minimum_cost_to_merge_stones_1000.solution import Solution
+# from h_grid_illumination_1001.solution import Solution
+# from h_numbers_with_repeated_digits_1012.solution import Solution
+# from h_recover_a_tree_from_preorder_traversal_1028.solution import Solution
+# from h_stream_of_characters_1032.solution import Solution
+# from h_escape_a_large_maze_1036.solution import Solution
+# from h_longest_duplicate_substring_1044.solution import Solution
+# from h_number_of_valid_subarrays_1063.solution import Solution
+# from h_digit_count_in_range_1067.solution import Solution
+from h_number_of_submatrices_that_sum_to_target_1074.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
