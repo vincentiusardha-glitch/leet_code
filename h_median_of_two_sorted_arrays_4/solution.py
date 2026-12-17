@@ -23,6 +23,8 @@ class Solution:
         raise ValueError("Invalid input")
 
     def run(self):
+        # Time Complexity: O(log(min(m, n)))
+        # Space Complexity: O(1)
         test_case = [
             ([1,3], [2], 2.0),
             ([1,2], [3,4], 2.5),
