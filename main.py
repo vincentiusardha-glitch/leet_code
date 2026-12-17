@@ -67,7 +67,57 @@
 # from h_smallest_rectangle_enclosing_black_pixels_302.solution import Solution
 # from h_number_of_islands_ii_305.solution import Solution
 # from h_range_sum_query_2d_mutable_308.solution import Solution
-from h_burst_balloons_312.solution import Solution
+# from h_burst_balloons_312.solution import Solution
+# from h_count_of_smaller_numbers_after_self_315.solution import Solution
+# from h_shortest_distance_from_all_buildings_317.solution import Solution
+# from h_create_maximum_number_321.solution import Solution
+# from h_count_of_range_sum_327.solution import Solution
+# from h_longest_increasing_path_in_a_matrix_329.solution import Solution
+# from h_patching_array_330.solution import Solution
+# from h_reconstruct_itinerary_332.solution import Solution
+# from h_self_crossing_335.solution import Solution
+# from h_palindrome_pairs_336.solution import Solution
+# from h_data_stream_as_disjoint_intervals_352.solution import Solution
+# from h_russian_doll_envelopes_354.solution import Solution
+# from h_rearrange_string_k_distance_apart_358.solution import Solution
+# from h_max_sum_of_rectangle_no_larger_than_k_363.solution import Solution
+# from h_insert_delete_getrandom_o_1_duplicates_allowed_381.solution import Solution
+# from h_perfect_rectangle_391.solution import Solution
+# from h_frog_jump_403.solution import Solution
+# from h_trapping_rain_water_ii_407.solution import Solution
+# from h_split_array_largest_sum_410.solution import Solution
+# from h_minimum_unique_word_abbreviation_411.solution import Solution
+# from h_strong_password_checker_420.solution import Solution
+# from h_word_squares_425.solution import Solution
+# from h_serialize_and_deserialize_n_ary_tree_428.solution import Solution
+# from h_encode_n_ary_tree_to_binary_tree_431.solution import Solution
+# from h_all_o_one_data_structure_432.solution import Solution
+# from h_k_th_smallest_in_lexicographical_order_440.solution import Solution
+# from h_arithmetic_slices_ii_subsequence_446.solution import Solution
+# from h_poor_pigs_458.solution import Solution
+# from h_lfu_cache_460.solution import Solution
+# from h_optimal_account_balancing_465.solution import Solution
+# from h_count_the_repetitions_466.solution import Solution
+# from h_encode_string_with_shortest_length_471.solution import Solution
+# from h_concatenated_words_472.solution import Solution
+# from h_largest_palindrome_product_479.solution import Solution
+# from h_sliding_window_median_480.solution import Solution
+# from h_smallest_good_base_483.solution import Solution
+# from h_zuma_game_488.solution import Solution
+# from h_robot_room_cleaner_489.solution import Solution
+# from h_reverse_pairs_493.solution import Solution
+# from h_the_maze_iii_499.solution import Solution
+# from h_ipo_502.solution import Solution
+# from h_freedom_trail_514.solution import Solution
+# from h_super_washing_machines_517.solution import Solution
+# from h_word_abbreviation_527.solution import Solution
+# from h_remove_boxes_546.solution import Solution
+# from h_split_array_with_equal_sum_548.solution import Solution
+# from h_student_attendance_record_ii_552.solution import Solution
+# from h_find_the_closest_palindrome_564.solution import Solution
+# from h_maximum_vacation_days_568.solution import Solution
+# from h_erect_the_fence_587.solution import Solution
+from h_design_in_memory_file_system_588.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
