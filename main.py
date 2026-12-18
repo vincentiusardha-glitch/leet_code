@@ -447,7 +447,17 @@
 # from h_maximum_running_time_of_n_computers_2141.solution import Solution
 # from h_choose_numbers_from_two_arrays_in_range_2143.solution import Solution
 # from h_number_of_ways_to_divide_a_long_corridor_2147.solution import Solution
-from h_maximum_good_people_based_on_statements_2151.solution import Solution
+# from h_maximum_good_people_based_on_statements_2151.solution import Solution
+# from h_find_substring_with_given_hash_value_2156.solution import Solution
+# from h_groups_of_strings_2157.solution import Solution
+# from h_amount_of_new_area_painted_each_day_2158.solution import Solution
+# from h_minimum_difference_in_sums_after_removal_of_elements_2163.solution import Solution
+# from h_minimum_time_to_remove_all_cars_containing_illegal_goods_2167.solution import Solution
+# from h_maximum_and_sum_of_array_2172.solution import Solution
+# from h_count_good_triplets_in_an_array_2179.solution import Solution
+# from h_count_array_pairs_divisible_by_k_2183.solution import Solution
+# from h_minimum_time_to_finish_the_race_2188.solution import Solution
+from h_minimum_number_of_moves_to_make_palindrome_2193.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
