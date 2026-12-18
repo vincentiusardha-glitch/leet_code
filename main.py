@@ -497,7 +497,17 @@
 # from h_count_the_number_of_ideal_arrays_2338.solution import Solution
 # from h_minimum_deletions_to_make_array_divisible_2344.solution import Solution
 # from h_shortest_impossible_sequence_of_rolls_2350.solution import Solution
-from h_number_of_excellent_pairs_2354.solution import Solution
+# from h_number_of_excellent_pairs_2354.solution import Solution
+# from h_maximum_number_of_books_you_can_take_2355.solution import Solution
+# from h_longest_cycle_in_a_graph_2360.solution import Solution
+# from h_minimum_costs_using_the_train_line_2361.solution import Solution
+# from h_minimum_replacements_to_sort_the_array_2366.solution import Solution
+# from h_minimize_maximum_value_in_a_grid_2371.solution import Solution
+# from h_count_special_integers_2376.solution import Solution
+# from h_maximum_segment_sum_after_removals_2382.solution import Solution
+# from h_find_the_k_sum_of_an_array_2386.solution import Solution
+# from h_build_a_matrix_with_conditions_2392.solution import Solution
+from h_maximum_number_of_robots_within_budget_2398.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
