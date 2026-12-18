@@ -417,7 +417,17 @@
 # from h_gcd_sort_of_an_array_1998.solution import Solution
 # from h_smallest_missing_genetic_value_in_each_subtree_2003.solution import Solution
 # from h_subtree_removal_game_with_fibonacci_tree_2005.solution import Solution
-from h_minimum_number_of_operations_to_make_array_continuous_2009.solution import Solution
+# from h_minimum_number_of_operations_to_make_array_continuous_2009.solution import Solution
+# from h_longest_subsequence_repeated_k_times_2014.solution import Solution
+# from h_the_score_of_students_solving_math_expression_2019.solution import Solution
+# from h_maximum_number_of_ways_to_partition_an_array_2025.solution import Solution
+# from h_smallest_k_length_subsequence_with_occurrences_of_a_letter_2030.solution import Solution
+# from h_partition_array_into_two_arrays_to_minimize_sum_difference_2035.solution import Solution
+# from h_kth_smallest_product_of_two_sorted_arrays_2040.solution import Solution
+# from h_second_minimum_time_to_reach_destination_2045.solution import Solution
+# from h_parallel_courses_iii_2050.solution import Solution
+# from h_number_of_valid_move_combinations_on_chessboard_2056.solution import Solution
+from h_check_if_an_original_string_exists_given_two_encoded_strings_2060.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
