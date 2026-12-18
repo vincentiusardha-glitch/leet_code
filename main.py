@@ -537,7 +537,17 @@
 # from h_add_edges_to_make_degrees_of_all_nodes_even_2508.solution import Solution
 # from h_cycle_length_queries_in_a_tree_2509.solution import Solution
 # from h_count_anagrams_2514.solution import Solution
-from h_number_of_great_partitions_2518.solution import Solution
+# from h_number_of_great_partitions_2518.solution import Solution
+# from h_count_the_number_of_k_big_indices_2519.solution import Solution
+# from h_maximum_frequency_score_of_a_subarray_2524.solution import Solution
+# from h_maximize_the_minimum_powered_city_2528.solution import Solution
+# from h_time_to_cross_a_bridge_2532.solution import Solution
+# from h_time_taken_to_cross_the_door_2534.solution import Solution
+# from h_difference_between_maximum_and_minimum_price_sum_2538.solution import Solution
+# from h_check_if_point_is_reachable_2543.solution import Solution
+# from h_minimum_cost_to_split_an_array_2547.solution import Solution
+# from h_put_marbles_in_bags_2551.solution import Solution
+from h_count_increasing_quadruplets_2552.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
