@@ -567,7 +567,17 @@
 # from h_minimize_the_total_price_of_the_trips_2646.solution import Solution
 # from h_color_the_triangle_red_2647.solution import Solution
 # from h_make_array_empty_2659.solution import Solution
-from h_lexicographically_smallest_beautiful_string_2663.solution import Solution
+# from h_lexicographically_smallest_beautiful_string_2663.solution import Solution
+# from h_power_of_heroes_2681.solution import Solution
+# from h_modify_graph_edge_weights_2699.solution import Solution
+# from h_minimum_operations_to_make_numbers_non_positive_2702.solution import Solution
+# from h_greatest_common_divisor_traversal_2709.solution import Solution
+# from h_maximum_strictly_increasing_cells_in_a_matrix_2713.solution import Solution
+# from h_find_shortest_path_with_k_hops_2714.solution import Solution
+# from h_count_of_integers_2719.solution import Solution
+# from h_find_a_good_subset_of_the_matrix_2732.solution import Solution
+# from h_maximum_sum_queries_2736.solution import Solution
+from h_painting_the_walls_2742.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
