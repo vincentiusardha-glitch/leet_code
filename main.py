@@ -517,7 +517,17 @@
 # from h_number_of_pairs_satisfying_inequality_2426.solution import Solution
 # from h_maximum_deletions_on_a_string_2430.solution import Solution
 # from h_paths_in_matrix_whose_sum_is_divisible_by_k_2435.solution import Solution
-from h_create_components_with_same_value_2440.solution import Solution
+# from h_create_components_with_same_value_2440.solution import Solution
+# from h_count_subarrays_with_fixed_bounds_2444.solution import Solution
+# from h_minimum_cost_to_make_array_equal_2448.solution import Solution
+# from h_minimum_number_of_operations_to_make_arrays_similar_2449.solution import Solution
+# from h_next_greater_element_iv_2454.solution import Solution
+# from h_height_of_binary_tree_after_subtree_removal_queries_2458.solution import Solution
+# from h_sort_array_by_moving_items_to_empty_space_2459.solution import Solution
+# from h_minimum_total_distance_traveled_2463.solution import Solution
+# from h_split_message_based_on_limit_2468.solution import Solution
+# from h_maximum_number_of_non_overlapping_palindrome_substrings_2472.solution import Solution
+from h_number_of_beautiful_partitions_2478.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
