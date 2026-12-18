@@ -547,7 +547,17 @@
 # from h_check_if_point_is_reachable_2543.solution import Solution
 # from h_minimum_cost_to_split_an_array_2547.solution import Solution
 # from h_put_marbles_in_bags_2551.solution import Solution
-from h_count_increasing_quadruplets_2552.solution import Solution
+# from h_count_increasing_quadruplets_2552.solution import Solution
+# from h_rearranging_fruits_2561.solution import Solution
+# from h_subsequence_with_the_minimum_score_2565.solution import Solution
+# from h_handling_sum_queries_after_update_2569.solution import Solution
+# from h_find_the_string_with_lcp_2573.solution import Solution
+# from h_minimum_time_to_visit_a_cell_in_a_grid_2577.solution import Solution
+# from h_count_number_of_possible_root_nodes_2581.solution import Solution
+# from h_split_the_array_to_make_coprime_products_2584.solution import Solution
+# from h_number_of_ways_to_earn_points_2585.solution import Solution
+# from h_minimum_time_to_complete_all_tasks_2589.solution import Solution
+from h_collect_coins_in_a_tree_2603.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
