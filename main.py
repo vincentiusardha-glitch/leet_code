@@ -597,7 +597,17 @@
 # from h_count_k_subsequences_of_a_string_with_maximum_beauty_2842.solution import Solution
 # from h_minimum_edge_weight_equilibrium_queries_in_a_tree_2846.solution import Solution
 # from h_string_transformation_2851.solution import Solution
-from h_minimum_edge_reversals_so_every_node_is_reachable_2858.solution import Solution
+# from h_minimum_edge_reversals_so_every_node_is_reachable_2858.solution import Solution
+# from h_maximum_element_sum_of_a_complete_subset_of_indices_2862.solution import Solution
+# from h_count_valid_paths_in_a_tree_2867.solution import Solution
+# from h_the_wording_game_2868.solution import Solution
+# from h_maximum_number_of_k_divisible_components_2872.solution import Solution
+# from h_count_visited_nodes_in_a_directed_graph_2876.solution import Solution
+# from h_apply_operations_on_array_to_maximize_sum_of_squares_2897.solution import Solution
+# from h_count_of_sub_multisets_with_bounded_sum_2902.solution import Solution
+# from h_minimum_changes_to_make_k_semi_palindromes_2911.solution import Solution
+# from h_number_of_ways_to_reach_destination_in_the_grid_2912.solution import Solution
+from h_subarrays_distinct_element_sum_of_squares_ii_2916.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
