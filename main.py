@@ -487,7 +487,17 @@
 # from h_count_subarrays_with_score_less_than_k_2302.solution import Solution
 # from h_naming_a_company_2306.solution import Solution
 # from h_check_for_contradictions_in_equations_2307.solution import Solution
-from h_selling_pieces_of_wood_2312.solution import Solution
+# from h_selling_pieces_of_wood_2312.solution import Solution
+# from h_minimum_flips_in_binary_tree_to_get_result_2313.solution import Solution
+# from h_number_of_distinct_roll_sequences_2318.solution import Solution
+# from h_maximum_score_of_spliced_array_2321.solution import Solution
+# from h_minimum_score_after_removals_on_a_tree_2322.solution import Solution
+# from h_number_of_increasing_paths_in_a_grid_2328.solution import Solution
+# from h_subarray_with_elements_greater_than_varying_threshold_2334.solution import Solution
+# from h_count_the_number_of_ideal_arrays_2338.solution import Solution
+# from h_minimum_deletions_to_make_array_divisible_2344.solution import Solution
+# from h_shortest_impossible_sequence_of_rolls_2350.solution import Solution
+from h_number_of_excellent_pairs_2354.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
