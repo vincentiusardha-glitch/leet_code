@@ -527,7 +527,17 @@
 # from h_minimum_total_distance_traveled_2463.solution import Solution
 # from h_split_message_based_on_limit_2468.solution import Solution
 # from h_maximum_number_of_non_overlapping_palindrome_substrings_2472.solution import Solution
-from h_number_of_beautiful_partitions_2478.solution import Solution
+# from h_number_of_beautiful_partitions_2478.solution import Solution
+# from h_maximum_xor_of_two_non_overlapping_subtrees_2479.solution import Solution
+# from h_count_palindromic_subsequences_2484.solution import Solution
+# from h_count_subarrays_with_median_k_2488.solution import Solution
+# from h_divide_nodes_into_the_maximum_number_of_groups_2493.solution import Solution
+# from h_minimum_total_cost_to_make_arrays_unequal_2499.solution import Solution
+# from h_maximum_number_of_points_from_grid_queries_2503.solution import Solution
+# from h_add_edges_to_make_degrees_of_all_nodes_even_2508.solution import Solution
+# from h_cycle_length_queries_in_a_tree_2509.solution import Solution
+# from h_count_anagrams_2514.solution import Solution
+from h_number_of_great_partitions_2518.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
