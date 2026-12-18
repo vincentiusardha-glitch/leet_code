@@ -587,7 +587,17 @@
 # from h_count_nodes_that_are_great_enough_2792.solution import Solution
 # from h_count_stepping_numbers_in_range_2801.solution import Solution
 # from h_minimum_time_to_make_array_sum_at_most_x_2809.solution import Solution
-from h_maximum_elegance_of_a_k_length_subsequence_2813.solution import Solution
+# from h_maximum_elegance_of_a_k_length_subsequence_2813.solution import Solution
+# from h_minimum_time_takes_to_reach_destination_without_drowning_2814.solution import Solution
+# from h_apply_operations_to_maximize_score_2818.solution import Solution
+# from h_minimum_relative_loss_after_buying_chocolates_2819.solution import Solution
+# from h_number_of_beautiful_integers_in_the_range_2827.solution import Solution
+# from h_minimum_operations_to_form_subsequence_with_target_sum_2835.solution import Solution
+# from h_maximize_value_of_function_in_a_ball_passing_game_2836.solution import Solution
+# from h_count_k_subsequences_of_a_string_with_maximum_beauty_2842.solution import Solution
+# from h_minimum_edge_weight_equilibrium_queries_in_a_tree_2846.solution import Solution
+# from h_string_transformation_2851.solution import Solution
+from h_minimum_edge_reversals_so_every_node_is_reachable_2858.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()

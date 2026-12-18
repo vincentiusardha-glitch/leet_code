@@ -1,0 +1,83 @@
+# Adapted from Doocs LeetCode contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+# https://github.com/doocs/leetcode/tree/main/solution/2800-2899/2814.Minimum%20Time%20Takes%20to%20Reach%20Destination%20Without%20Drowning
+from math import inf
+from collections import deque
+from itertools import pairwise
+
+
+class Solution:
+    def minimumSeconds(self, land: list[list[str]]) -> int:
+        m, n = len(land), len(land[0])
+        vis = [[False] * n for _ in range(m)]
+        g = [[inf] * n for _ in range(m)]
+        q = deque()
+        si = sj = 0
+        for i, row in enumerate(land):
+            for j, c in enumerate(row):
+                match c:
+                    case "*":
+                        q.append((i, j))
+                    case "S":
+                        si, sj = i, j
+        dirs = (-1, 0, 1, 0, -1)
+        t = 0
+        while q:
+            for _ in range(len(q)):
+                i, j = q.popleft()
+                g[i][j] = t
+                for a, b in pairwise(dirs):
+                    x, y = i + a, j + b
+                    if (
+                        0 <= x < m
+                        and 0 <= y < n
+                        and not vis[x][y]
+                        and land[x][y] in ".S"
+                    ):
+                        vis[x][y] = True
+                        q.append((x, y))
+            t += 1
+        t = 0
+        q = deque([(si, sj)])
+        vis = [[False] * n for _ in range(m)]
+        vis[si][sj] = True
+        while q:
+            for _ in range(len(q)):
+                i, j = q.popleft()
+                if land[i][j] == "D":
+                    return t
+                for a, b in pairwise(dirs):
+                    x, y = i + a, j + b
+                    if (
+                        0 <= x < m
+                        and 0 <= y < n
+                        and g[x][y] > t + 1
+                        and not vis[x][y]
+                        and land[x][y] in ".D"
+                    ):
+                        vis[x][y] = True
+                        q.append((x, y))
+            t += 1
+        return -1
+
+    def run(self):
+        # Time Complexity: O(m*n)
+        # Space Complexity: O(m*n)
+
+        assert (
+            self.minimumSeconds([["D", ".", "*"], [".", ".", "."], [".", "S", "."]])
+            == 3
+        )
+        assert (
+            self.minimumSeconds([["D", "X", "*"], [".", ".", "."], [".", ".", "S"]])
+            == -1
+        )
+        assert (
+            self.minimumSeconds(
+                [
+                    ["D", ".", ".", ".", "*", "."],
+                    [".", "X", ".", "X", ".", "."],
+                    [".", ".", ".", ".", "S", "."],
+                ]
+            )
+            == 6
+        )
