@@ -607,7 +607,17 @@
 # from h_count_of_sub_multisets_with_bounded_sum_2902.solution import Solution
 # from h_minimum_changes_to_make_k_semi_palindromes_2911.solution import Solution
 # from h_number_of_ways_to_reach_destination_in_the_grid_2912.solution import Solution
-from h_subarrays_distinct_element_sum_of_squares_ii_2916.solution import Solution
+# from h_subarrays_distinct_element_sum_of_squares_ii_2916.solution import Solution
+# from h_maximum_points_after_collecting_coins_from_all_nodes_2920.solution import Solution
+# from h_maximum_profitable_triplets_with_increasing_prices_ii_2921.solution import Solution
+# from h_maximum_balanced_subsequence_sum_2926.solution import Solution
+# from h_distribute_candies_among_children_iii_2927.solution import Solution
+# from h_maximum_spending_after_buying_items_2931.solution import Solution
+# from h_maximum_strong_pair_xor_ii_2935.solution import Solution
+# from h_find_building_where_alice_and_bob_can_meet_2940.solution import Solution
+# from h_maximum_gcd_sum_of_a_subarray_2941.solution import Solution
+# from h_find_maximum_non_decreasing_array_length_2945.solution import Solution
+from h_count_beautiful_substrings_ii_2949.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
