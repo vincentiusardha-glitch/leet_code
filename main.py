@@ -557,7 +557,17 @@
 # from h_split_the_array_to_make_coprime_products_2584.solution import Solution
 # from h_number_of_ways_to_earn_points_2585.solution import Solution
 # from h_minimum_time_to_complete_all_tasks_2589.solution import Solution
-from h_collect_coins_in_a_tree_2603.solution import Solution
+# from h_collect_coins_in_a_tree_2603.solution import Solution
+# from h_minimum_time_to_eat_all_grains_2604.solution import Solution
+# from h_shortest_cycle_in_a_graph_2608.solution import Solution
+# from h_minimum_reverse_operations_2612.solution import Solution
+# from h_beautiful_pairs_2613.solution import Solution
+# from h_minimum_number_of_visited_cells_in_a_grid_2617.solution import Solution
+# from h_design_graph_with_shortest_path_calculator_2642.solution import Solution
+# from h_minimize_the_total_price_of_the_trips_2646.solution import Solution
+# from h_color_the_triangle_red_2647.solution import Solution
+# from h_make_array_empty_2659.solution import Solution
+from h_lexicographically_smallest_beautiful_string_2663.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
