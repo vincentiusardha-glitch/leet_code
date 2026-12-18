@@ -1,0 +1,71 @@
+# Adapted from Doocs LeetCode contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+# https://github.com/doocs/leetcode/tree/main/solution/2800-2899/2846.Minimum%20Edge%20Weight%20Equilibrium%20Queries%20in%20a%20Tree
+from collections import deque
+
+
+class Solution:
+    def minOperationsQueries(
+        self, n: int, edges: list[list[int]], queries: list[list[int]]
+    ) -> list[int]:
+        m = n.bit_length()
+        g = [[] for _ in range(n)]
+        f = [[0] * m for _ in range(n)]
+        p = [0] * n
+        cnt = [None] * n
+        depth = [0] * n
+        for u, v, w in edges:
+            g[u].append((v, w - 1))
+            g[v].append((u, w - 1))
+        cnt[0] = [0] * 26
+        q = deque([0])
+        while q:
+            i = q.popleft()
+            f[i][0] = p[i]
+            for j in range(1, m):
+                f[i][j] = f[f[i][j - 1]][j - 1]
+            for j, w in g[i]:
+                if j != p[i]:
+                    p[j] = i
+                    cnt[j] = cnt[i][:]
+                    cnt[j][w] += 1
+                    depth[j] = depth[i] + 1
+                    q.append(j)
+        ans = []
+        for u, v in queries:
+            x, y = u, v
+            if depth[x] < depth[y]:
+                x, y = y, x
+            for j in reversed(range(m)):
+                if depth[x] - depth[y] >= (1 << j):
+                    x = f[x][j]
+            for j in reversed(range(m)):
+                if f[x][j] != f[y][j]:
+                    x, y = f[x][j], f[y][j]
+            if x != y:
+                x = p[x]
+            mx = max(cnt[u][j] + cnt[v][j] - 2 * cnt[x][j] for j in range(26))
+            ans.append(depth[u] + depth[v] - 2 * depth[x] - mx)
+        return ans
+
+    def run(self):
+        # Time Complexity: O((n+q)*26* log n)
+        # Space Complexity: O(n*26* log n)
+
+        assert self.minOperationsQueries(
+            7,
+            [[0, 1, 1], [1, 2, 1], [2, 3, 1], [3, 4, 2], [4, 5, 2], [5, 6, 2]],
+            [[0, 3], [3, 6], [2, 6], [0, 6]],
+        ) == [0, 0, 1, 3]
+        assert self.minOperationsQueries(
+            8,
+            [
+                [1, 2, 6],
+                [1, 3, 4],
+                [2, 4, 6],
+                [2, 5, 3],
+                [3, 6, 6],
+                [3, 0, 8],
+                [7, 0, 2],
+            ],
+            [[4, 6], [0, 4], [6, 5], [7, 4]],
+        ) == [1, 2, 2, 3]

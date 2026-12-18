@@ -1,0 +1,54 @@
+# Adapted from Doocs LeetCode contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+# https://github.com/doocs/leetcode/tree/main/solution/2500-2599/2581.Count%20Number%20of%20Possible%20Root%20Nodes
+from collections import Counter, defaultdict
+
+
+class Solution:
+    def rootCount(
+        self, edges: list[list[int]], guesses: list[list[int]], k: int
+    ) -> int:
+        def dfs1(i, fa):
+            nonlocal cnt
+            for j in g[i]:
+                if j != fa:
+                    cnt += gs[(i, j)]
+                    dfs1(j, i)
+
+        def dfs2(i, fa):
+            nonlocal ans, cnt
+            ans += cnt >= k
+            for j in g[i]:
+                if j != fa:
+                    cnt -= gs[(i, j)]
+                    cnt += gs[(j, i)]
+                    dfs2(j, i)
+                    cnt -= gs[(j, i)]
+                    cnt += gs[(i, j)]
+
+        g = defaultdict(list)
+        for a, b in edges:
+            g[a].append(b)
+            g[b].append(a)
+        gs = Counter((u, v) for u, v in guesses)
+        cnt = 0
+        dfs1(0, -1)
+        ans = 0
+        dfs2(0, -1)
+        return ans
+
+    def run(self):
+        # Time Complexity: O(n+q)
+        # Space Complexity: O(n+q)
+
+        assert (
+            self.rootCount(
+                [[0, 1], [1, 2], [1, 3], [4, 2]], [[1, 3], [0, 1], [1, 0], [2, 4]], 3
+            )
+            == 3
+        )
+        assert (
+            self.rootCount(
+                [[0, 1], [1, 2], [2, 3], [3, 4]], [[1, 0], [3, 4], [2, 1], [3, 2]], 1
+            )
+            == 5
+        )
