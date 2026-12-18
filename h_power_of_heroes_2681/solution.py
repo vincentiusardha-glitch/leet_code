@@ -1,0 +1,22 @@
+# Adapted from Doocs LeetCode contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+# https://github.com/doocs/leetcode/tree/main/solution/2600-2699/2681.Power%20of%20Heroes
+
+
+class Solution:
+    def sumOfPower(self, nums: list[int]) -> int:
+        mod = 10**9 + 7
+        nums.sort()
+        ans = 0
+        p = 0
+        for x in nums[::-1]:
+            ans = (ans + (x * x % mod) * x) % mod
+            ans = (ans + x * p) % mod
+            p = (p * 2 + x * x) % mod
+        return ans
+
+    def run(self):
+        # Time Complexity: O(n log n)
+        # Space Complexity: O(n)
+
+        assert self.sumOfPower([2, 1, 4]) == 141
+        assert self.sumOfPower([1, 1, 1]) == 7
