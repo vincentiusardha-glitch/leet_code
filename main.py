@@ -577,7 +577,17 @@
 # from h_count_of_integers_2719.solution import Solution
 # from h_find_a_good_subset_of_the_matrix_2732.solution import Solution
 # from h_maximum_sum_queries_2736.solution import Solution
-from h_painting_the_walls_2742.solution import Solution
+# from h_painting_the_walls_2742.solution import Solution
+# from h_robot_collisions_2751.solution import Solution
+# from h_count_houses_in_a_circular_street_ii_2753.solution import Solution
+# from h_sum_of_imbalance_numbers_of_all_subarrays_2763.solution import Solution
+# from h_length_of_the_longest_valid_substring_2781.solution import Solution
+# from h_maximum_number_of_groups_with_increasing_length_2790.solution import Solution
+# from h_count_paths_that_can_form_a_palindrome_in_a_tree_2791.solution import Solution
+# from h_count_nodes_that_are_great_enough_2792.solution import Solution
+# from h_count_stepping_numbers_in_range_2801.solution import Solution
+# from h_minimum_time_to_make_array_sum_at_most_x_2809.solution import Solution
+from h_maximum_elegance_of_a_k_length_subsequence_2813.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
