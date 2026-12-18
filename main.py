@@ -457,7 +457,17 @@
 # from h_count_good_triplets_in_an_array_2179.solution import Solution
 # from h_count_array_pairs_divisible_by_k_2183.solution import Solution
 # from h_minimum_time_to_finish_the_race_2188.solution import Solution
-from h_minimum_number_of_moves_to_make_palindrome_2193.solution import Solution
+# from h_minimum_number_of_moves_to_make_palindrome_2193.solution import Solution
+# from h_replace_non_coprime_numbers_in_array_2197.solution import Solution
+# from h_minimum_weighted_subgraph_with_the_required_paths_2203.solution import Solution
+# from h_distance_to_a_cycle_in_undirected_graph_2204.solution import Solution
+# from h_minimum_white_tiles_after_covering_with_carpets_2209.solution import Solution
+# from h_longest_substring_of_one_repeating_character_2213.solution import Solution
+# from h_maximum_value_of_k_coins_from_piles_2218.solution import Solution
+# from h_sum_of_scores_of_built_strings_2223.solution import Solution
+# from h_encrypt_and_decrypt_strings_2227.solution import Solution
+# from h_maximum_total_beauty_of_the_gardens_2234.solution import Solution
+from h_maximum_score_of_a_node_sequence_2242.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
