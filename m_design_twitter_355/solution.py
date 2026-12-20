@@ -1,0 +1,64 @@
+# Adapted from Doocs LeetCode contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+# https://github.com/doocs/leetcode/tree/main/solution/0300-0399/0355.Design%20Twitter
+from collections import defaultdict
+from heapq import nlargest
+
+
+class Twitter:
+    def __init__(self):
+        """
+        Initialize your data structure here.
+        """
+        self.user_tweets = defaultdict(list)
+        self.user_following = defaultdict(set)
+        self.tweets = defaultdict()
+        self.time = 0
+
+    def postTweet(self, userId: int, tweetId: int) -> None:
+        """
+        Compose a new tweet.
+        """
+        self.time += 1
+        self.user_tweets[userId].append(tweetId)
+        self.tweets[tweetId] = self.time
+
+    def getNewsFeed(self, userId: int) -> list[int]:
+        """
+        Retrieve the 10 most recent tweet ids in the user's news feed. Each item in the news feed must be posted by users who the user followed or by the user herself. Tweets must be ordered from most recent to least recent.
+        """
+        following = self.user_following[userId]
+        users = set(following)
+        users.add(userId)
+        tweets = [self.user_tweets[u][::-1][:10] for u in users]
+        tweets = sum(tweets, [])
+        return nlargest(10, tweets, key=lambda tweet: self.tweets[tweet])
+
+    def follow(self, followerId: int, followeeId: int) -> None:
+        """
+        Follower follows a followee. If the operation is invalid, it should be a no-op.
+        """
+        self.user_following[followerId].add(followeeId)
+
+    def unfollow(self, followerId: int, followeeId: int) -> None:
+        """
+        Follower unfollows a followee. If the operation is invalid, it should be a no-op.
+        """
+        following = self.user_following[followerId]
+        if followeeId in following:
+            following.remove(followeeId)
+
+
+class Solution:
+
+    def run(self):
+        # Time Complexity: O(T*log(T))
+        # Space Complexity: O(T)
+
+        obj = Twitter()
+        obj.postTweet(1, 5)
+        assert obj.getNewsFeed(1) == [5]
+        obj.follow(1, 2)
+        obj.postTweet(2, 6)
+        assert obj.getNewsFeed(1) == [6, 5]
+        obj.unfollow(1, 2)
+        assert obj.getNewsFeed(1) == [5]
