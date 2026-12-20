@@ -795,7 +795,17 @@
 # from m_add_one_row_to_tree_623.solution import Solution
 # from m_maximum_distance_in_arrays_624.solution import Solution
 # from m_sum_of_square_numbers_633.solution import Solution
-from m_exclusive_time_of_functions_636.solution import Solution
+# from m_exclusive_time_of_functions_636.solution import Solution
+# from m_shopping_offers_638.solution import Solution
+# from m_solve_the_equation_640.solution import Solution
+# from m_design_circular_deque_641.solution import Solution
+# from m_maximum_length_of_pair_chain_646.solution import Solution
+# from m_palindromic_substrings_647.solution import Solution
+# from m_replace_words_648.solution import Solution
+# from m_dota2_senate_649.solution import Solution
+# from m_2_keys_keyboard_650.solution import Solution
+# from m_find_duplicate_subtrees_652.solution import Solution
+from m_maximum_binary_tree_654.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
