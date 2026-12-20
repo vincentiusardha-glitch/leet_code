@@ -565,7 +565,17 @@
 # from m_rotate_list_61.solution import Solution
 # from m_unique_paths_62.solution import Solution
 # from m_unique_paths_ii_63.solution import Solution
-from m_minimum_path_sum_64.solution import Solution
+# from m_minimum_path_sum_64.solution import Solution
+# from m_add_binary_67.solution import Solution
+# from m_simplify_path_71.solution import Solution
+# from m_edit_distance_72.solution import Solution
+# from m_set_matrix_zeroes_73.solution import Solution
+# from m_search_a_2d_matrix_74.solution import Solution
+# from m_sort_colors_75.solution import Solution
+# from m_combinations_77.solution import Solution
+# from m_subsets_78.solution import Solution
+# from m_word_search_79.solution import Solution
+from m_remove_duplicates_from_sorted_array_ii_80.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
