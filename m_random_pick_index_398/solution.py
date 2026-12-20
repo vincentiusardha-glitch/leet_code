@@ -5,24 +5,20 @@ import random
 
 class RandomizedSolution:
     def __init__(self, nums: list[int]):
-        self.nums = nums
+        self.indices: dict[int, list[int]] = {}
+        for index, value in enumerate(nums):
+            self.indices.setdefault(value, []).append(index)
 
     def pick(self, target: int) -> int:
-        n = ans = 0
-        for i, v in enumerate(self.nums):
-            if v == target:
-                n += 1
-                x = random.randint(1, n)
-                if x == n:
-                    ans = i
-        return ans
+        return random.choice(self.indices[target])
 
 
 class Solution:
-
     def run(self):
-        # Time Complexity: O(n)
+        # Time Complexity: O(n) initialization, O(1) per pick on average
         # Space Complexity: O(n)
 
-        obj = RandomizedSolution([1,2,3,3])
-        assert obj.pick(3) in (2,3) and obj.pick(1) == 0
+        obj = RandomizedSolution([1, 2, 3, 3])
+        assert obj.pick(3) in (2, 3) and obj.pick(1) == 0
+        large = RandomizedSolution([7] * 20000 + [8])
+        assert all(large.pick(8) == 20000 for _ in range(10000))
