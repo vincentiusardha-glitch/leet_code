@@ -545,7 +545,17 @@
 # from m_next_permutation_31.solution import Solution
 # from m_search_in_rotated_sorted_array_33.solution import Solution
 # from m_find_first_and_last_position_of_element_in_sorted_array_34.solution import Solution
-from m_valid_sudoku_36.solution import Solution
+# from m_valid_sudoku_36.solution import Solution
+# from m_count_and_say_38.solution import Solution
+# from m_combination_sum_39.solution import Solution
+# from m_combination_sum_ii_40.solution import Solution
+# from m_multiply_strings_43.solution import Solution
+# from m_jump_game_ii_45.solution import Solution
+# from m_permutations_46.solution import Solution
+# from m_permutations_ii_47.solution import Solution
+# from m_rotate_image_48.solution import Solution
+# from m_group_anagrams_49.solution import Solution
+from m_pow_x_n_50.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
