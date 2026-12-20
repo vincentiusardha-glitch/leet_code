@@ -535,7 +535,17 @@
 # from m_container_with_most_water_11.solution import Solution
 # from m_integer_to_roman_12.solution import Solution
 # from m_3sum_15.solution import Solution
-from m_3sum_closest_16.solution import Solution
+# from m_3sum_closest_16.solution import Solution
+# from m_letter_combinations_of_a_phone_number_17.solution import Solution
+# from m_4sum_18.solution import Solution
+# from m_remove_nth_node_from_end_of_list_19.solution import Solution
+# from m_generate_parentheses_22.solution import Solution
+# from m_swap_nodes_in_pairs_24.solution import Solution
+# from m_divide_two_integers_29.solution import Solution
+# from m_next_permutation_31.solution import Solution
+# from m_search_in_rotated_sorted_array_33.solution import Solution
+# from m_find_first_and_last_position_of_element_in_sorted_array_34.solution import Solution
+from m_valid_sudoku_36.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
