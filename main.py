@@ -645,7 +645,17 @@
 # from m_maximal_square_221.solution import Solution
 # from m_count_complete_tree_nodes_222.solution import Solution
 # from m_rectangle_area_223.solution import Solution
-from m_basic_calculator_ii_227.solution import Solution
+# from m_basic_calculator_ii_227.solution import Solution
+# from m_majority_element_ii_229.solution import Solution
+# from m_kth_smallest_element_in_a_bst_230.solution import Solution
+# from m_lowest_common_ancestor_of_a_binary_search_tree_235.solution import Solution
+# from m_lowest_common_ancestor_of_a_binary_tree_236.solution import Solution
+# from m_delete_node_in_a_linked_list_237.solution import Solution
+# from m_product_of_array_except_self_238.solution import Solution
+# from m_search_a_2d_matrix_ii_240.solution import Solution
+# from m_different_ways_to_add_parentheses_241.solution import Solution
+# from m_single_number_iii_260.solution import Solution
+from m_ugly_number_ii_264.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
