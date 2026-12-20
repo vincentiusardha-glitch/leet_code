@@ -38,14 +38,31 @@ def levels(root):
 #         self.right = right
 class Solution:
     def countNodes(self, root: Optional[TreeNode]) -> int:
-        if root is None:
-            return 0
-        return 1 + self.countNodes(root.left) + self.countNodes(root.right)
+        def height(node: Optional[TreeNode]) -> int:
+            depth = 0
+            while node:
+                depth += 1
+                node = node.left
+            return depth
+
+        total = 0
+        while root:
+            left, right = height(root.left), height(root.right)
+            # Count the perfect subtree and the root in one step.
+            if left == right:
+                total += 1 << left
+                root = root.right
+            else:
+                total += 1 << right
+                root = root.left
+        return total
 
     def run(self):
         # Time Complexity: O(log^2(n))
-        # Space Complexity: O(log(n))
+        # Space Complexity: O(1)
 
         assert self.countNodes(tree([1, 2, 3, 4, 5, 6])) == 6
         assert self.countNodes(tree([])) == 0
         assert self.countNodes(tree([1])) == 1
+        for size in range(128):
+            assert self.countNodes(tree(list(range(size)))) == size
