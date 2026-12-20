@@ -695,7 +695,17 @@
 # from m_kth_smallest_element_in_a_sorted_matrix_378.solution import Solution
 # from m_insert_delete_getrandom_o_1_380.solution import Solution
 # from m_linked_list_random_node_382.solution import Solution
-from m_shuffle_an_array_384.solution import Solution
+# from m_shuffle_an_array_384.solution import Solution
+# from m_mini_parser_385.solution import Solution
+# from m_lexicographical_numbers_386.solution import Solution
+# from m_longest_absolute_file_path_388.solution import Solution
+# from m_elimination_game_390.solution import Solution
+# from m_utf_8_validation_393.solution import Solution
+# from m_decode_string_394.solution import Solution
+# from m_longest_substring_with_at_least_k_repeating_characters_395.solution import Solution
+# from m_rotate_function_396.solution import Solution
+# from m_integer_replacement_397.solution import Solution
+from m_random_pick_index_398.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
