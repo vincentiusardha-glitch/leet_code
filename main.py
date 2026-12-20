@@ -815,7 +815,17 @@
 # from m_trim_a_binary_search_tree_669.solution import Solution
 # from m_maximum_swap_670.solution import Solution
 # from m_bulb_switcher_ii_672.solution import Solution
-from m_number_of_longest_increasing_subsequence_673.solution import Solution
+# from m_number_of_longest_increasing_subsequence_673.solution import Solution
+# from m_implement_magic_dictionary_676.solution import Solution
+# from m_map_sum_pairs_677.solution import Solution
+# from m_valid_parenthesis_string_678.solution import Solution
+# from m_redundant_connection_684.solution import Solution
+# from m_repeated_string_match_686.solution import Solution
+# from m_longest_univalue_path_687.solution import Solution
+# from m_knight_probability_in_chessboard_688.solution import Solution
+# from m_employee_importance_690.solution import Solution
+# from m_top_k_frequent_words_692.solution import Solution
+from m_max_area_of_island_695.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
