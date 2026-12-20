@@ -805,7 +805,17 @@
 # from m_dota2_senate_649.solution import Solution
 # from m_2_keys_keyboard_650.solution import Solution
 # from m_find_duplicate_subtrees_652.solution import Solution
-from m_maximum_binary_tree_654.solution import Solution
+# from m_maximum_binary_tree_654.solution import Solution
+# from m_print_binary_tree_655.solution import Solution
+# from m_find_k_closest_elements_658.solution import Solution
+# from m_split_array_into_consecutive_subsequences_659.solution import Solution
+# from m_maximum_width_of_binary_tree_662.solution import Solution
+# from m_non_decreasing_array_665.solution import Solution
+# from m_beautiful_arrangement_ii_667.solution import Solution
+# from m_trim_a_binary_search_tree_669.solution import Solution
+# from m_maximum_swap_670.solution import Solution
+# from m_bulb_switcher_ii_672.solution import Solution
+from m_number_of_longest_increasing_subsequence_673.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
