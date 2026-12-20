@@ -555,7 +555,17 @@
 # from m_permutations_ii_47.solution import Solution
 # from m_rotate_image_48.solution import Solution
 # from m_group_anagrams_49.solution import Solution
-from m_pow_x_n_50.solution import Solution
+# from m_pow_x_n_50.solution import Solution
+# from m_maximum_subarray_53.solution import Solution
+# from m_spiral_matrix_54.solution import Solution
+# from m_jump_game_55.solution import Solution
+# from m_merge_intervals_56.solution import Solution
+# from m_insert_interval_57.solution import Solution
+# from m_spiral_matrix_ii_59.solution import Solution
+# from m_rotate_list_61.solution import Solution
+# from m_unique_paths_62.solution import Solution
+# from m_unique_paths_ii_63.solution import Solution
+from m_minimum_path_sum_64.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
