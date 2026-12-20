@@ -655,7 +655,17 @@
 # from m_search_a_2d_matrix_ii_240.solution import Solution
 # from m_different_ways_to_add_parentheses_241.solution import Solution
 # from m_single_number_iii_260.solution import Solution
-from m_ugly_number_ii_264.solution import Solution
+# from m_ugly_number_ii_264.solution import Solution
+# from m_h_index_274.solution import Solution
+# from m_h_index_ii_275.solution import Solution
+# from m_perfect_squares_279.solution import Solution
+# from m_peeking_iterator_284.solution import Solution
+# from m_find_the_duplicate_number_287.solution import Solution
+# from m_game_of_life_289.solution import Solution
+# from m_bulls_and_cows_299.solution import Solution
+# from m_longest_increasing_subsequence_300.solution import Solution
+# from m_range_sum_query_2d_immutable_304.solution import Solution
+from m_additive_number_306.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
