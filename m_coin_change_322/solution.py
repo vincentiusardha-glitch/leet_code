@@ -1,0 +1,24 @@
+# Adapted from Doocs LeetCode contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+# https://github.com/doocs/leetcode/tree/main/solution/0300-0399/0322.Coin%20Change
+from math import inf
+
+
+class Solution:
+    def coinChange(self, coins: list[int], amount: int) -> int:
+        m, n = len(coins), amount
+        f = [[inf] * (n + 1) for _ in range(m + 1)]
+        f[0][0] = 0
+        for i, x in enumerate(coins, 1):
+            for j in range(n + 1):
+                f[i][j] = f[i - 1][j]
+                if j >= x:
+                    f[i][j] = min(f[i][j], f[i][j - x] + 1)
+        return -1 if f[m][n] >= inf else f[m][n]
+
+    def run(self):
+        # Time Complexity: O(n*amount)
+        # Space Complexity: O(n*amount)
+
+        assert self.coinChange([1, 2, 5], 11) == 3
+        assert self.coinChange([2], 3) == -1
+        assert self.coinChange([1], 0) == 0

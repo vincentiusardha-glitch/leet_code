@@ -1,0 +1,30 @@
+# Adapted from Doocs LeetCode contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+# https://github.com/doocs/leetcode/tree/main/solution/0200-0299/0200.Number%20of%20Islands
+from itertools import pairwise
+
+
+class Solution:
+    def numIslands(self, grid: list[list[str]]) -> int:
+        def dfs(i, j):
+            grid[i][j] = '0'
+            for a, b in pairwise(dirs):
+                x, y = i + a, j + b
+                if 0 <= x < m and 0 <= y < n and grid[x][y] == '1':
+                    dfs(x, y)
+
+        ans = 0
+        dirs = (-1, 0, 1, 0, -1)
+        m, n = len(grid), len(grid[0])
+        for i in range(m):
+            for j in range(n):
+                if grid[i][j] == '1':
+                    dfs(i, j)
+                    ans += 1
+        return ans
+
+    def run(self):
+        # Time Complexity: O(m*n)
+        # Space Complexity: O(m*n)
+
+        assert self.numIslands([['1', '1', '1', '1', '0'], ['1', '1', '0', '1', '0'], ['1', '1', '0', '0', '0'], ['0', '0', '0', '0', '0']]) == 1
+        assert self.numIslands([['1', '1', '0', '0', '0'], ['1', '1', '0', '0', '0'], ['0', '0', '1', '0', '0'], ['0', '0', '0', '1', '1']]) == 3
