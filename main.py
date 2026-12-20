@@ -745,7 +745,17 @@
 # from m_matchsticks_to_square_473.solution import Solution
 # from m_ones_and_zeroes_474.solution import Solution
 # from m_heaters_475.solution import Solution
-from m_total_hamming_distance_477.solution import Solution
+# from m_total_hamming_distance_477.solution import Solution
+# from m_generate_random_point_in_a_circle_478.solution import Solution
+# from m_magical_string_481.solution import Solution
+# from m_predict_the_winner_486.solution import Solution
+# from m_non_decreasing_subsequences_491.solution import Solution
+# from m_target_sum_494.solution import Solution
+# from m_random_point_in_non_overlapping_rectangles_497.solution import Solution
+# from m_diagonal_traverse_498.solution import Solution
+# from m_next_greater_element_ii_503.solution import Solution
+# from m_most_frequent_subtree_sum_508.solution import Solution
+from m_find_bottom_left_tree_value_513.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
