@@ -29,7 +29,7 @@ class Solution:
         return quick_sort(0, n - 1)
 
     def run(self):
-        # Time Complexity: O(n*log(n))
+        # Time Complexity: O(n) average, O(n^2) worst case
         # Space Complexity: O(n)
 
         assert self.findKthLargest([3, 2, 1, 5, 6, 4], 2) == 5

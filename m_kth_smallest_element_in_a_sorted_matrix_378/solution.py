@@ -26,8 +26,8 @@ class Solution:
         return left
 
     def run(self):
-        # Time Complexity: O(n^2*log(range))
-        # Space Complexity: O(n)
+        # Time Complexity: O(n log(range+1))
+        # Space Complexity: O(1)
 
         assert self.kthSmallest([[1, 5, 9], [10, 11, 13], [12, 13, 15]], 8) == 13
         assert self.kthSmallest([[-5]], 1) == -5

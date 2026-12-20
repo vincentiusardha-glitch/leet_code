@@ -12,7 +12,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n)
-        # Space Complexity: O(n)
+        # Space Complexity: O(1)
 
         assert self.leastInterval(['A', 'A', 'A', 'B', 'B', 'B'], 2) == 8
         assert self.leastInterval(['A', 'C', 'A', 'B', 'D', 'B'], 1) == 6

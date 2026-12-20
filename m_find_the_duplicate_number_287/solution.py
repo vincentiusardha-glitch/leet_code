@@ -11,7 +11,7 @@ class Solution:
         return bisect_left(range(len(nums)), True, key=f)
 
     def run(self):
-        # Time Complexity: O(n)
+        # Time Complexity: O(n log n)
         # Space Complexity: O(1)
 
         assert self.findDuplicate([1, 3, 4, 2, 2]) == 2

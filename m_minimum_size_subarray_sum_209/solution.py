@@ -16,8 +16,8 @@ class Solution:
         return ans if ans <= n else 0
 
     def run(self):
-        # Time Complexity: O(n)
-        # Space Complexity: O(1)
+        # Time Complexity: O(n log n)
+        # Space Complexity: O(n)
 
         assert self.minSubArrayLen(7, [2, 3, 1, 2, 4, 3]) == 2
         assert self.minSubArrayLen(4, [1, 4, 4]) == 1

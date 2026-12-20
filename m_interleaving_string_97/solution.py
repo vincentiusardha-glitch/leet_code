@@ -22,8 +22,8 @@ class Solution:
         return dfs(0, 0)
 
     def run(self):
-        # Time Complexity: O(n)
-        # Space Complexity: O(h)
+        # Time Complexity: O(m*n)
+        # Space Complexity: O(m*n)
 
         assert self.isInterleave('aabcc', 'dbbca', 'aadbbcbcac') == True
         assert self.isInterleave('aabcc', 'dbbca', 'aadbbbaccc') == False

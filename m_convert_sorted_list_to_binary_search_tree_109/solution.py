@@ -77,7 +77,7 @@ class Solution:
         return dfs(0, len(nums) - 1)
 
     def run(self):
-        # Time Complexity: O(n^2)
-        # Space Complexity: O(n^2)
+        # Time Complexity: O(n)
+        # Space Complexity: O(n)
 
         assert levels(self.sortedListToBST(link([-1,0,1]))) == [0,-1,1]

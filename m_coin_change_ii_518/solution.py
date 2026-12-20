@@ -16,7 +16,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n*amount)
-        # Space Complexity: O(amount)
+        # Space Complexity: O(n*amount)
 
         assert self.change(5, [1, 2, 5]) == 4
         assert self.change(3, [2]) == 0

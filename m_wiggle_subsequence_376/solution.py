@@ -18,7 +18,7 @@ class Solution:
         return ans
 
     def run(self):
-        # Time Complexity: O(n)
+        # Time Complexity: O(n^2)
         # Space Complexity: O(n)
 
         assert self.wiggleMaxLength([1, 7, 4, 9, 2, 5]) == 6

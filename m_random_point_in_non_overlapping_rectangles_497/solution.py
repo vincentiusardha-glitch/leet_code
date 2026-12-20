@@ -21,7 +21,7 @@ class RandomizedSolution:
 class Solution:
 
     def run(self):
-        # Time Complexity: O(n)
+        # Time Complexity: O(n) initialization, O(log n) per pick
         # Space Complexity: O(n)
 
         obj = RandomizedSolution([[1,1,1,1]])

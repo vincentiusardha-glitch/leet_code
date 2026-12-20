@@ -17,7 +17,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n*sum)
-        # Space Complexity: O(sum)
+        # Space Complexity: O(n*sum)
 
         assert self.canPartition([1, 5, 11, 5]) == True
         assert self.canPartition([1, 2, 3, 5]) == False

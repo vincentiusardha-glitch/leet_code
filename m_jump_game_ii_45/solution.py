@@ -14,7 +14,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n)
-        # Space Complexity: O(1)
+        # Space Complexity: O(n)
 
         assert self.jump([2, 3, 1, 1, 4]) == 2
         assert self.jump([2, 3, 0, 1, 4]) == 2

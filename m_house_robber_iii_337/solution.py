@@ -49,7 +49,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n)
-        # Space Complexity: O(n)
+        # Space Complexity: O(h)
 
         assert self.rob(tree([3, 2, 3, None, 3, None, 1])) == 7
         assert self.rob(tree([3, 4, 5, 1, 3, None, 1])) == 9

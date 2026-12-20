@@ -17,8 +17,8 @@ class Solution:
         return int(''.join(s))
 
     def run(self):
-        # Time Complexity: O(1)
-        # Space Complexity: O(1)
+        # Time Complexity: O(d)
+        # Space Complexity: O(d)
 
         assert self.maximumSwap(2736) == 7236
         assert self.maximumSwap(9973) == 9973

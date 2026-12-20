@@ -9,7 +9,7 @@ class Solution:
         return [x for x, _ in cnt.most_common(k)]
 
     def run(self):
-        # Time Complexity: O(n*log(n))
+        # Time Complexity: O(n log(k+1))
         # Space Complexity: O(n)
 
         assert sorted(self.topKFrequent([1, 1, 1, 2, 2, 3], 2)) == sorted([1, 2])

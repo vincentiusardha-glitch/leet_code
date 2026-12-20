@@ -19,7 +19,7 @@ class Solution:
         return dfs(n)
 
     def run(self):
-        # Time Complexity: O(n^2)
+        # Time Complexity: O(n*sqrt(n))
         # Space Complexity: O(n)
 
         assert self.minSteps(3) == 3

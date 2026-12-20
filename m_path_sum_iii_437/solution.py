@@ -54,7 +54,7 @@ class Solution:
         return dfs(root, 0)
 
     def run(self):
-        # Time Complexity: O(n^2)
+        # Time Complexity: O(n)
         # Space Complexity: O(n)
 
         assert self.pathSum(tree([10, 5, -3, 3, 2, None, 11, 3, -2, None, 1]), 8) == 3

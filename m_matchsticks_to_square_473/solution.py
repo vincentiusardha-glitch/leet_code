@@ -25,7 +25,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n*4^n)
-        # Space Complexity: O(n*2^n)
+        # Space Complexity: O(n)
 
         assert self.makesquare([1, 1, 2, 2, 2]) == True
         assert self.makesquare([3, 3, 3, 3, 4]) == False

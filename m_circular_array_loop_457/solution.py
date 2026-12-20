@@ -27,7 +27,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n)
-        # Space Complexity: O(n)
+        # Space Complexity: O(1)
 
         assert self.circularArrayLoop([2, -1, 1, 2, 2]) == True
         assert self.circularArrayLoop([-1, -2, -3, -4, -5, 6]) == False

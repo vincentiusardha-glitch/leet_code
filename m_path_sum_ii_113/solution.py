@@ -55,8 +55,8 @@ class Solution:
         return ans
 
     def run(self):
-        # Time Complexity: O(n)
-        # Space Complexity: O(n)
+        # Time Complexity: O(n^2)
+        # Space Complexity: O(n^2)
 
         assert sorted(self.pathSum(tree([5, 4, 8, 11, None, 13, 4, 7, 2, None, None, 5, 1]), 22)) == sorted([[5, 4, 11, 2], [5, 8, 4, 5]])
         assert sorted(self.pathSum(tree([1, 2, 3]), 5)) == sorted([])

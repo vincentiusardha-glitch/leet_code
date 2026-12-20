@@ -12,7 +12,7 @@ class Solution:
         return False
 
     def run(self):
-        # Time Complexity: O(m+n)
+        # Time Complexity: O(m log(n+1))
         # Space Complexity: O(1)
 
         assert self.searchMatrix([[1, 4, 7, 11, 15], [2, 5, 8, 12, 19], [3, 6, 9, 16, 22], [10, 13, 14, 17, 24], [18, 21, 23, 26, 30]], 5) == True

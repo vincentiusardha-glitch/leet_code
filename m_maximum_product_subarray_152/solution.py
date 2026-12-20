@@ -14,7 +14,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n)
-        # Space Complexity: O(1)
+        # Space Complexity: O(n)
 
         assert self.maxProduct([2, 3, -2, 4]) == 6
         assert self.maxProduct([-2, 0, -1]) == 0

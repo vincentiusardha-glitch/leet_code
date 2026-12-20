@@ -18,8 +18,8 @@ class Solution:
         return x
 
     def run(self):
-        # Time Complexity: O(n*k*log(k))
-        # Space Complexity: O(n+k)
+        # Time Complexity: O(n*k log(n*k+1))
+        # Space Complexity: O(n*k)
 
         assert self.nthSuperUglyNumber(12, [2, 7, 13, 19]) == 32
         assert self.nthSuperUglyNumber(1, [2, 3, 5]) == 1

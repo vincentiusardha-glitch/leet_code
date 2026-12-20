@@ -24,7 +24,7 @@ class RandomizedSolution:
 class Solution:
 
     def run(self):
-        # Time Complexity: O(log(n))
+        # Time Complexity: O(n) initialization, O(log n) per pick
         # Space Complexity: O(n)
 
         assert RandomizedSolution([1]).pickIndex() == 0

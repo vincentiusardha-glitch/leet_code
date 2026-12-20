@@ -17,7 +17,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n*amount)
-        # Space Complexity: O(amount)
+        # Space Complexity: O(n*amount)
 
         assert self.coinChange([1, 2, 5], 11) == 3
         assert self.coinChange([2], 3) == -1

@@ -76,7 +76,7 @@ class Codec:
 class Solution:
 
     def run(self):
-        # Time Complexity: O(n^2)
+        # Time Complexity: O(n)
         # Space Complexity: O(n)
 
         codec = Codec()

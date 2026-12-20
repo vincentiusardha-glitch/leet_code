@@ -21,7 +21,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n)
-        # Space Complexity: O(n)
+        # Space Complexity: O(1)
 
         assert sorted(self.majorityElement([3, 2, 3])) == sorted([3])
         assert sorted(self.majorityElement([1])) == sorted([1])

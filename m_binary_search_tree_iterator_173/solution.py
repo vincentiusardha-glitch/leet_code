@@ -59,8 +59,8 @@ class BSTIterator:
 class Solution:
 
     def run(self):
-        # Time Complexity: O(n)
-        # Space Complexity: O(h)
+        # Time Complexity: O(n) initialization, O(1) per query
+        # Space Complexity: O(n)
 
         obj = BSTIterator(tree([7, 3, 15, None, None, 9, 20]))
         assert obj.next() == 3

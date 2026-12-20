@@ -15,7 +15,7 @@ class Solution:
         return len(ans)
 
     def run(self):
-        # Time Complexity: O(n*log(n))
+        # Time Complexity: O(n)
         # Space Complexity: O(n)
 
         assert self.findPairs([3, 1, 4, 1, 5], 2) == 2

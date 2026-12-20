@@ -55,7 +55,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n)
-        # Space Complexity: O(n)
+        # Space Complexity: O(h)
 
         assert self.isValidBST(tree([2, 1, 3])) == True
         assert self.isValidBST(tree([5, 1, 4, None, None, 3, 6])) == False

@@ -16,8 +16,8 @@ class Solution:
         return qpow(x, n) if n >= 0 else 1 / qpow(x, -n)
 
     def run(self):
-        # Time Complexity: O(log(n))
-        # Space Complexity: O(log(n))
+        # Time Complexity: O(log(|n|+1))
+        # Space Complexity: O(1)
 
         assert abs(self.myPow(2.0, 10) - 1024.0) < 1e-5
         assert abs(self.myPow(2.1, 3) - 9.261) < 1e-5

@@ -56,7 +56,7 @@ class Solution:
         return ans[::-1]
 
     def run(self):
-        # Time Complexity: O(n*log(n))
+        # Time Complexity: O(n)
         # Space Complexity: O(n)
 
         assert self.levelOrderBottom(tree([3, 9, 20, None, None, 15, 7])) == [[15, 7], [9, 20], [3]]

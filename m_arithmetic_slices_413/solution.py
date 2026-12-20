@@ -18,7 +18,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n)
-        # Space Complexity: O(n)
+        # Space Complexity: O(1)
 
         assert self.numberOfArithmeticSlices([1, 2, 3, 4]) == 3
         assert self.numberOfArithmeticSlices([1]) == 0

@@ -13,7 +13,7 @@ class Solution:
         return max(f)
 
     def run(self):
-        # Time Complexity: O(n*log(n))
+        # Time Complexity: O(n^2)
         # Space Complexity: O(n)
 
         assert self.lengthOfLIS([10, 9, 2, 5, 3, 7, 101, 18]) == 4

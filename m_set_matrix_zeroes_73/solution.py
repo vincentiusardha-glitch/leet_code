@@ -18,7 +18,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(m*n)
-        # Space Complexity: O(1)
+        # Space Complexity: O(m+n)
 
         items = [[1, 1, 1], [1, 0, 1], [1, 1, 1]]
         self.setZeroes(items)

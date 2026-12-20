@@ -53,7 +53,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n)
-        # Space Complexity: O(n)
+        # Space Complexity: O(1)
 
         root = tree([1,2,5,3,4,None,6])
         self.flatten(root)

@@ -28,8 +28,8 @@ class Solution:
         return ans
 
     def run(self):
-        # Time Complexity: O(n*2^n)
-        # Space Complexity: O(2^n)
+        # Time Complexity: O(n*n!)
+        # Space Complexity: O(n^2)
 
         assert self.countArrangement(2) == 2
         assert self.countArrangement(1) == 1

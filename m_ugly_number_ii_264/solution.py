@@ -18,7 +18,7 @@ class Solution:
         return ans
 
     def run(self):
-        # Time Complexity: O(n)
+        # Time Complexity: O(n log(n+1))
         # Space Complexity: O(n)
 
         assert self.nthUglyNumber(10) == 12

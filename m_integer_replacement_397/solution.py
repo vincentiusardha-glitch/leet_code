@@ -16,8 +16,8 @@ class Solution:
         return ans
 
     def run(self):
-        # Time Complexity: O(log(n))
-        # Space Complexity: O(log(n))
+        # Time Complexity: O(log n)
+        # Space Complexity: O(1)
 
         assert self.integerReplacement(8) == 3
         assert self.integerReplacement(7) == 4

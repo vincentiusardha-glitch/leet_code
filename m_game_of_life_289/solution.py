@@ -25,7 +25,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(m*n)
-        # Space Complexity: O(m*n)
+        # Space Complexity: O(1)
 
         items = [[0, 1, 0], [0, 0, 1], [1, 1, 1], [0, 0, 0]]
         self.gameOfLife(items)

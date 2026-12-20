@@ -53,8 +53,8 @@ class Solution:
         return dummy.next
 
     def run(self):
-        # Time Complexity: O(n*log(n))
-        # Space Complexity: O(n)
+        # Time Complexity: O(n log n)
+        # Space Complexity: O(log n)
 
         assert values(self.sortList(link([4, 2, 1, 3]))) == [1, 2, 3, 4]
         assert values(self.sortList(link([-1, 5, 3, 4, 0]))) == [-1, 0, 3, 4, 5]

@@ -26,6 +26,6 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n^2)
-        # Space Complexity: O(n^2)
+        # Space Complexity: O(n)
 
         assert sorted(self.largestDivisibleSubset([1,2,4,8])) == [1,2,4,8]

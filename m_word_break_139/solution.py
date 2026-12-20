@@ -12,8 +12,8 @@ class Solution:
         return f[n]
 
     def run(self):
-        # Time Complexity: O(n^3)
-        # Space Complexity: O(n^2)
+        # Time Complexity: O(n^3+dictionary_size)
+        # Space Complexity: O(n+dictionary_size)
 
         assert self.wordBreak('leetcode', ['leet', 'code']) == True
         assert self.wordBreak('applepenapple', ['apple', 'pen']) == True

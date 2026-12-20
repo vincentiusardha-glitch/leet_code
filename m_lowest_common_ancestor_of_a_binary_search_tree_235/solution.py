@@ -51,7 +51,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(h)
-        # Space Complexity: O(h)
+        # Space Complexity: O(1)
 
         root = tree([6,2,8,0,4,7,9])
         assert self.lowestCommonAncestor(root, root.left, root.right) is root

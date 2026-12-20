@@ -12,7 +12,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n)
-        # Space Complexity: O(1)
+        # Space Complexity: O(n)
 
         assert self.maxSubArray([-2, 1, -3, 4, -1, 2, 1, -5, 4]) == 6
         assert self.maxSubArray([1]) == 1

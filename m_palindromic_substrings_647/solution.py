@@ -14,7 +14,7 @@ class Solution:
 
     def run(self):
         # Time Complexity: O(n^2)
-        # Space Complexity: O(n^2)
+        # Space Complexity: O(1)
 
         assert self.countSubstrings('abc') == 3
         assert self.countSubstrings('aaa') == 6
