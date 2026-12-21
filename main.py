@@ -885,7 +885,17 @@
 # from m_masking_personal_information_831.solution import Solution
 # from m_find_and_replace_in_string_833.solution import Solution
 # from m_image_overlap_835.solution import Solution
-from m_new_21_game_837.solution import Solution
+# from m_new_21_game_837.solution import Solution
+# from m_push_dominoes_838.solution import Solution
+# from m_magic_squares_in_grid_840.solution import Solution
+# from m_keys_and_rooms_841.solution import Solution
+# from m_split_array_into_fibonacci_sequence_842.solution import Solution
+# from m_longest_mountain_in_array_845.solution import Solution
+# from m_hand_of_straights_846.solution import Solution
+# from m_shifting_letters_848.solution import Solution
+# from m_maximize_distance_to_closest_person_849.solution import Solution
+# from m_loud_and_rich_851.solution import Solution
+from m_peak_index_in_a_mountain_array_852.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
