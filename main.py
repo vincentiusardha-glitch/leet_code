@@ -1035,7 +1035,17 @@
 # from m_stone_game_ii_1140.solution import Solution
 # from m_longest_common_subsequence_1143.solution import Solution
 # from m_decrease_elements_to_make_array_zigzag_1144.solution import Solution
-from m_binary_tree_coloring_game_1145.solution import Solution
+# from m_binary_tree_coloring_game_1145.solution import Solution
+# from m_snapshot_array_1146.solution import Solution
+# from m_number_of_dice_rolls_with_target_sum_1155.solution import Solution
+# from m_swap_for_longest_repeated_character_substring_1156.solution import Solution
+# from m_maximum_level_sum_of_a_binary_tree_1161.solution import Solution
+# from m_as_far_from_land_as_possible_1162.solution import Solution
+# from m_invalid_transactions_1169.solution import Solution
+# from m_compare_strings_by_frequency_of_the_smallest_character_1170.solution import Solution
+# from m_remove_zero_sum_consecutive_nodes_from_linked_list_1171.solution import Solution
+# from m_can_make_palindrome_from_substring_1177.solution import Solution
+from m_maximum_subarray_sum_with_one_deletion_1186.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
