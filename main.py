@@ -905,7 +905,17 @@
 # from m_smallest_subtree_with_all_the_deepest_nodes_865.solution import Solution
 # from m_prime_palindrome_866.solution import Solution
 # from m_reordered_power_of_2_869.solution import Solution
-from m_advantage_shuffle_870.solution import Solution
+# from m_advantage_shuffle_870.solution import Solution
+# from m_length_of_longest_fibonacci_subsequence_873.solution import Solution
+# from m_walking_robot_simulation_874.solution import Solution
+# from m_koko_eating_bananas_875.solution import Solution
+# from m_stone_game_877.solution import Solution
+# from m_decoded_string_at_index_880.solution import Solution
+# from m_boats_to_save_people_881.solution import Solution
+# from m_spiral_matrix_iii_885.solution import Solution
+# from m_possible_bipartition_886.solution import Solution
+# from m_construct_binary_tree_from_preorder_and_postorder_traversal_889.solution import Solution
+from m_find_and_replace_pattern_890.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
