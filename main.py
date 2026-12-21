@@ -895,7 +895,17 @@
 # from m_shifting_letters_848.solution import Solution
 # from m_maximize_distance_to_closest_person_849.solution import Solution
 # from m_loud_and_rich_851.solution import Solution
-from m_peak_index_in_a_mountain_array_852.solution import Solution
+# from m_peak_index_in_a_mountain_array_852.solution import Solution
+# from m_car_fleet_853.solution import Solution
+# from m_exam_room_855.solution import Solution
+# from m_score_of_parentheses_856.solution import Solution
+# from m_mirror_reflection_858.solution import Solution
+# from m_score_after_flipping_matrix_861.solution import Solution
+# from m_all_nodes_distance_k_in_binary_tree_863.solution import Solution
+# from m_smallest_subtree_with_all_the_deepest_nodes_865.solution import Solution
+# from m_prime_palindrome_866.solution import Solution
+# from m_reordered_power_of_2_869.solution import Solution
+from m_advantage_shuffle_870.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
