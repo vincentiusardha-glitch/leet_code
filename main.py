@@ -1095,7 +1095,17 @@
 # from m_print_words_vertically_1324.solution import Solution
 # from m_delete_leaves_with_a_given_value_1325.solution import Solution
 # from m_break_a_palindrome_1328.solution import Solution
-from m_sort_the_matrix_diagonally_1329.solution import Solution
+# from m_sort_the_matrix_diagonally_1329.solution import Solution
+# from m_filter_restaurants_by_vegan_friendly_price_and_distance_1333.solution import Solution
+# from m_find_the_city_with_the_smallest_number_of_neighbors_at_a_threshold_distance_1334.solution import Solution
+# from m_reduce_array_size_to_the_half_1338.solution import Solution
+# from m_maximum_product_of_splitted_binary_tree_1339.solution import Solution
+# from m_number_of_sub_arrays_of_size_k_and_average_greater_than_or_equal_to_threshold_1343.solution import Solution
+# from m_angle_between_hands_of_a_clock_1344.solution import Solution
+# from m_minimum_number_of_steps_to_make_two_strings_anagram_1347.solution import Solution
+# from m_tweet_counts_per_frequency_1348.solution import Solution
+# from m_product_of_the_last_k_numbers_1352.solution import Solution
+from m_maximum_number_of_events_that_can_be_attended_1353.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
