@@ -945,7 +945,17 @@
 # from m_validate_stack_sequences_946.solution import Solution
 # from m_most_stones_removed_with_same_row_or_column_947.solution import Solution
 # from m_bag_of_tokens_948.solution import Solution
-from m_largest_time_for_given_digits_949.solution import Solution
+# from m_largest_time_for_given_digits_949.solution import Solution
+# from m_reveal_cards_in_increasing_order_950.solution import Solution
+# from m_flip_equivalent_binary_trees_951.solution import Solution
+# from m_array_of_doubled_pairs_954.solution import Solution
+# from m_delete_columns_to_make_sorted_ii_955.solution import Solution
+# from m_prison_cells_after_n_days_957.solution import Solution
+# from m_check_completeness_of_a_binary_tree_958.solution import Solution
+# from m_regions_cut_by_slashes_959.solution import Solution
+# from m_maximum_width_ramp_962.solution import Solution
+# from m_minimum_area_rectangle_ii_963.solution import Solution
+from m_vowel_spellchecker_966.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
