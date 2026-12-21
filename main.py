@@ -875,7 +875,17 @@
 # from m_subdomain_visit_count_811.solution import Solution
 # from m_largest_sum_of_averages_813.solution import Solution
 # from m_binary_tree_pruning_814.solution import Solution
-from m_ambiguous_coordinates_816.solution import Solution
+# from m_ambiguous_coordinates_816.solution import Solution
+# from m_linked_list_components_817.solution import Solution
+# from m_short_encoding_of_words_820.solution import Solution
+# from m_card_flipping_game_822.solution import Solution
+# from m_binary_trees_with_factors_823.solution import Solution
+# from m_friends_of_appropriate_ages_825.solution import Solution
+# from m_most_profit_assigning_work_826.solution import Solution
+# from m_masking_personal_information_831.solution import Solution
+# from m_find_and_replace_in_string_833.solution import Solution
+# from m_image_overlap_835.solution import Solution
+from m_new_21_game_837.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
