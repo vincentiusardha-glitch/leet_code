@@ -845,7 +845,17 @@
 # from m_delete_and_earn_740.solution import Solution
 # from m_network_delay_time_743.solution import Solution
 # from m_open_the_lock_752.solution import Solution
-from m_reach_a_number_754.solution import Solution
+# from m_reach_a_number_754.solution import Solution
+# from m_pyramid_transition_matrix_756.solution import Solution
+# from m_partition_labels_763.solution import Solution
+# from m_largest_plus_sign_764.solution import Solution
+# from m_reorganize_string_767.solution import Solution
+# from m_max_chunks_to_make_sorted_769.solution import Solution
+# from m_global_and_local_inversions_775.solution import Solution
+# from m_swap_adjacent_in_lr_string_777.solution import Solution
+# from m_k_th_symbol_in_grammar_779.solution import Solution
+# from m_rabbits_in_forest_781.solution import Solution
+from m_letter_case_permutation_784.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
