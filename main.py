@@ -995,7 +995,17 @@
 # from m_maximum_sum_of_two_non_overlapping_subarrays_1031.solution import Solution
 # from m_moving_stones_until_consecutive_1033.solution import Solution
 # from m_coloring_a_border_1034.solution import Solution
-from m_uncrossed_lines_1035.solution import Solution
+# from m_uncrossed_lines_1035.solution import Solution
+# from m_binary_search_tree_to_greater_sum_tree_1038.solution import Solution
+# from m_minimum_score_triangulation_of_polygon_1039.solution import Solution
+# from m_moving_stones_until_consecutive_ii_1040.solution import Solution
+# from m_robot_bounded_in_circle_1041.solution import Solution
+# from m_flower_planting_with_no_adjacent_1042.solution import Solution
+# from m_partition_array_for_maximum_sum_1043.solution import Solution
+# from m_longest_string_chain_1048.solution import Solution
+# from m_last_stone_weight_ii_1049.solution import Solution
+# from m_grumpy_bookstore_owner_1052.solution import Solution
+from m_previous_permutation_with_one_swap_1053.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
