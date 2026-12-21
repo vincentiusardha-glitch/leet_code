@@ -1025,7 +1025,17 @@
 # from m_print_foobar_alternately_1115.solution import Solution
 # from m_print_zero_even_odd_1116.solution import Solution
 # from m_building_h2o_1117.solution import Solution
-from m_lowest_common_ancestor_of_deepest_leaves_1123.solution import Solution
+# from m_lowest_common_ancestor_of_deepest_leaves_1123.solution import Solution
+# from m_longest_well_performing_interval_1124.solution import Solution
+# from m_shortest_path_with_alternating_colors_1129.solution import Solution
+# from m_minimum_cost_tree_from_leaf_values_1130.solution import Solution
+# from m_maximum_of_absolute_value_expression_1131.solution import Solution
+# from m_alphabet_board_path_1138.solution import Solution
+# from m_largest_1_bordered_square_1139.solution import Solution
+# from m_stone_game_ii_1140.solution import Solution
+# from m_longest_common_subsequence_1143.solution import Solution
+# from m_decrease_elements_to_make_array_zigzag_1144.solution import Solution
+from m_binary_tree_coloring_game_1145.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
