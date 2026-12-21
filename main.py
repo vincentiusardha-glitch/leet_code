@@ -1075,7 +1075,17 @@
 # from m_number_of_burgers_with_no_waste_of_ingredients_1276.solution import Solution
 # from m_count_square_submatrices_with_all_ones_1277.solution import Solution
 # from m_group_the_people_given_the_group_size_they_belong_to_1282.solution import Solution
-from m_find_the_smallest_divisor_given_a_threshold_1283.solution import Solution
+# from m_find_the_smallest_divisor_given_a_threshold_1283.solution import Solution
+# from m_iterator_for_combination_1286.solution import Solution
+# from m_remove_covered_intervals_1288.solution import Solution
+# from m_sequential_digits_1291.solution import Solution
+# from m_maximum_side_length_of_a_square_with_sum_less_than_or_equal_to_threshold_1292.solution import Solution
+# from m_divide_array_in_sets_of_k_consecutive_numbers_1296.solution import Solution
+# from m_maximum_number_of_occurrences_of_a_substring_1297.solution import Solution
+# from m_sum_of_mutated_array_closest_to_target_1300.solution import Solution
+# from m_deepest_leaves_sum_1302.solution import Solution
+# from m_all_elements_in_two_binary_search_trees_1305.solution import Solution
+from m_jump_game_iii_1306.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
