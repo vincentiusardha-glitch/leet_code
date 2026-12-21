@@ -1045,7 +1045,17 @@
 # from m_compare_strings_by_frequency_of_the_smallest_character_1170.solution import Solution
 # from m_remove_zero_sum_consecutive_nodes_from_linked_list_1171.solution import Solution
 # from m_can_make_palindrome_from_substring_1177.solution import Solution
-from m_maximum_subarray_sum_with_one_deletion_1186.solution import Solution
+# from m_maximum_subarray_sum_with_one_deletion_1186.solution import Solution
+# from m_reverse_substrings_between_each_pair_of_parentheses_1190.solution import Solution
+# from m_k_concatenation_maximum_sum_1191.solution import Solution
+# from m_fizz_buzz_multithreaded_1195.solution import Solution
+# from m_ugly_number_iii_1201.solution import Solution
+# from m_smallest_string_with_swaps_1202.solution import Solution
+# from m_get_equal_substrings_within_budget_1208.solution import Solution
+# from m_remove_all_adjacent_duplicates_in_string_ii_1209.solution import Solution
+# from m_longest_arithmetic_subsequence_of_given_difference_1218.solution import Solution
+# from m_path_with_maximum_gold_1219.solution import Solution
+from m_queens_that_can_attack_the_king_1222.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
