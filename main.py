@@ -855,7 +855,17 @@
 # from m_swap_adjacent_in_lr_string_777.solution import Solution
 # from m_k_th_symbol_in_grammar_779.solution import Solution
 # from m_rabbits_in_forest_781.solution import Solution
-from m_letter_case_permutation_784.solution import Solution
+# from m_letter_case_permutation_784.solution import Solution
+# from m_is_graph_bipartite_785.solution import Solution
+# from m_k_th_smallest_prime_fraction_786.solution import Solution
+# from m_cheapest_flights_within_k_stops_787.solution import Solution
+# from m_rotated_digits_788.solution import Solution
+# from m_escape_the_ghosts_789.solution import Solution
+# from m_domino_and_tromino_tiling_790.solution import Solution
+# from m_custom_sort_string_791.solution import Solution
+# from m_number_of_matching_subsequences_792.solution import Solution
+# from m_valid_tic_tac_toe_state_794.solution import Solution
+from m_number_of_subarrays_with_bounded_maximum_795.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
