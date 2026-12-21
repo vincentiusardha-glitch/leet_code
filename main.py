@@ -935,7 +935,17 @@
 # from m_3sum_with_multiplicity_923.solution import Solution
 # from m_flip_string_to_monotone_increasing_926.solution import Solution
 # from m_binary_subarrays_with_sum_930.solution import Solution
-from m_minimum_falling_path_sum_931.solution import Solution
+# from m_minimum_falling_path_sum_931.solution import Solution
+# from m_beautiful_array_932.solution import Solution
+# from m_shortest_bridge_934.solution import Solution
+# from m_knight_dialer_935.solution import Solution
+# from m_reorder_data_in_log_files_937.solution import Solution
+# from m_minimum_area_rectangle_939.solution import Solution
+# from m_minimum_increment_to_make_array_unique_945.solution import Solution
+# from m_validate_stack_sequences_946.solution import Solution
+# from m_most_stones_removed_with_same_row_or_column_947.solution import Solution
+# from m_bag_of_tokens_948.solution import Solution
+from m_largest_time_for_given_digits_949.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
