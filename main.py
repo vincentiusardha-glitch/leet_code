@@ -975,7 +975,17 @@
 # from m_rotting_oranges_994.solution import Solution
 # from m_maximum_binary_tree_ii_998.solution import Solution
 # from m_check_if_word_is_valid_after_substitutions_1003.solution import Solution
-from m_max_consecutive_ones_iii_1004.solution import Solution
+# from m_max_consecutive_ones_iii_1004.solution import Solution
+# from m_clumsy_factorial_1006.solution import Solution
+# from m_minimum_domino_rotations_for_equal_row_1007.solution import Solution
+# from m_construct_binary_search_tree_from_preorder_traversal_1008.solution import Solution
+# from m_pairs_of_songs_with_total_durations_divisible_by_60_1010.solution import Solution
+# from m_capacity_to_ship_packages_within_d_days_1011.solution import Solution
+# from m_best_sightseeing_pair_1014.solution import Solution
+# from m_smallest_integer_divisible_by_k_1015.solution import Solution
+# from m_binary_string_with_substrings_representing_1_to_n_1016.solution import Solution
+# from m_convert_to_base_2_1017.solution import Solution
+from m_next_greater_node_in_linked_list_1019.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
