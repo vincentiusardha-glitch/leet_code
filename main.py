@@ -825,7 +825,17 @@
 # from m_knight_probability_in_chessboard_688.solution import Solution
 # from m_employee_importance_690.solution import Solution
 # from m_top_k_frequent_words_692.solution import Solution
-from m_max_area_of_island_695.solution import Solution
+# from m_max_area_of_island_695.solution import Solution
+# from m_partition_to_k_equal_sum_subsets_698.solution import Solution
+# from m_insert_into_a_binary_search_tree_701.solution import Solution
+# from m_design_linked_list_707.solution import Solution
+# from m_minimum_ascii_delete_sum_for_two_strings_712.solution import Solution
+# from m_subarray_product_less_than_k_713.solution import Solution
+# from m_best_time_to_buy_and_sell_stock_with_transaction_fee_714.solution import Solution
+# from m_maximum_length_of_repeated_subarray_718.solution import Solution
+# from m_longest_word_in_dictionary_720.solution import Solution
+# from m_accounts_merge_721.solution import Solution
+from m_remove_comments_722.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
