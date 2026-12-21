@@ -1055,7 +1055,17 @@
 # from m_remove_all_adjacent_duplicates_in_string_ii_1209.solution import Solution
 # from m_longest_arithmetic_subsequence_of_given_difference_1218.solution import Solution
 # from m_path_with_maximum_gold_1219.solution import Solution
-from m_queens_that_can_attack_the_king_1222.solution import Solution
+# from m_queens_that_can_attack_the_king_1222.solution import Solution
+# from m_the_dining_philosophers_1226.solution import Solution
+# from m_airplane_seat_assignment_probability_1227.solution import Solution
+# from m_remove_sub_folders_from_the_filesystem_1233.solution import Solution
+# from m_replace_the_substring_for_balanced_string_1234.solution import Solution
+# from m_find_positive_integer_solution_for_a_given_equation_1237.solution import Solution
+# from m_circular_permutation_in_binary_representation_1238.solution import Solution
+# from m_maximum_length_of_a_concatenated_string_with_unique_characters_1239.solution import Solution
+# from m_minimum_swaps_to_make_strings_equal_1247.solution import Solution
+# from m_count_number_of_nice_subarrays_1248.solution import Solution
+from m_minimum_remove_to_make_valid_parentheses_1249.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
