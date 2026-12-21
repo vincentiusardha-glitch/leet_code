@@ -965,7 +965,17 @@
 # from m_longest_turbulent_subarray_978.solution import Solution
 # from m_distribute_coins_in_binary_tree_979.solution import Solution
 # from m_time_based_key_value_store_981.solution import Solution
-from m_minimum_cost_for_tickets_983.solution import Solution
+# from m_minimum_cost_for_tickets_983.solution import Solution
+# from m_string_without_aaa_or_bbb_984.solution import Solution
+# from m_sum_of_even_numbers_after_queries_985.solution import Solution
+# from m_interval_list_intersections_986.solution import Solution
+# from m_smallest_string_starting_from_leaf_988.solution import Solution
+# from m_satisfiability_of_equality_equations_990.solution import Solution
+# from m_broken_calculator_991.solution import Solution
+# from m_rotting_oranges_994.solution import Solution
+# from m_maximum_binary_tree_ii_998.solution import Solution
+# from m_check_if_word_is_valid_after_substitutions_1003.solution import Solution
+from m_max_consecutive_ones_iii_1004.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
