@@ -955,7 +955,17 @@
 # from m_regions_cut_by_slashes_959.solution import Solution
 # from m_maximum_width_ramp_962.solution import Solution
 # from m_minimum_area_rectangle_ii_963.solution import Solution
-from m_vowel_spellchecker_966.solution import Solution
+# from m_vowel_spellchecker_966.solution import Solution
+# from m_numbers_with_same_consecutive_differences_967.solution import Solution
+# from m_pancake_sorting_969.solution import Solution
+# from m_powerful_integers_970.solution import Solution
+# from m_flip_binary_tree_to_match_preorder_traversal_971.solution import Solution
+# from m_k_closest_points_to_origin_973.solution import Solution
+# from m_subarray_sums_divisible_by_k_974.solution import Solution
+# from m_longest_turbulent_subarray_978.solution import Solution
+# from m_distribute_coins_in_binary_tree_979.solution import Solution
+# from m_time_based_key_value_store_981.solution import Solution
+from m_minimum_cost_for_tickets_983.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
