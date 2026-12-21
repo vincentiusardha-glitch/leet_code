@@ -6,14 +6,15 @@ from collections import deque
 class Solution:
     def canReach(self, arr: list[int], start: int) -> bool:
         q = deque([start])
+        seen = {start}
         while q:
             i = q.popleft()
             if arr[i] == 0:
                 return True
             x = arr[i]
-            arr[i] = -1
             for j in (i + x, i - x):
-                if 0 <= j < len(arr) and arr[j] >= 0:
+                if 0 <= j < len(arr) and j not in seen:
+                    seen.add(j)
                     q.append(j)
         return False
 
@@ -24,3 +25,4 @@ class Solution:
         assert self.canReach([4, 2, 3, 0, 3, 1, 2], 5) == True
         assert self.canReach([4, 2, 3, 0, 3, 1, 2], 0) == True
         assert self.canReach([3, 0, 2, 1, 2], 2) == False
+        assert self.canReach([2, 0, 2, 1, 2, 2], 5) == False
