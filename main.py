@@ -985,7 +985,17 @@
 # from m_smallest_integer_divisible_by_k_1015.solution import Solution
 # from m_binary_string_with_substrings_representing_1_to_n_1016.solution import Solution
 # from m_convert_to_base_2_1017.solution import Solution
-from m_next_greater_node_in_linked_list_1019.solution import Solution
+# from m_next_greater_node_in_linked_list_1019.solution import Solution
+# from m_number_of_enclaves_1020.solution import Solution
+# from m_camelcase_matching_1023.solution import Solution
+# from m_video_stitching_1024.solution import Solution
+# from m_maximum_difference_between_node_and_ancestor_1026.solution import Solution
+# from m_longest_arithmetic_subsequence_1027.solution import Solution
+# from m_two_city_scheduling_1029.solution import Solution
+# from m_maximum_sum_of_two_non_overlapping_subarrays_1031.solution import Solution
+# from m_moving_stones_until_consecutive_1033.solution import Solution
+# from m_coloring_a_border_1034.solution import Solution
+from m_uncrossed_lines_1035.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
