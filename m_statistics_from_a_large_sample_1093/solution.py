@@ -1,0 +1,37 @@
+# Adapted from Doocs LeetCode contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+# https://github.com/doocs/leetcode/tree/main/solution/1000-1099/1093.Statistics%20from%20a%20Large%20Sample
+from math import inf
+
+
+class Solution:
+    def sampleStats(self, count: list[int]) -> list[float]:
+        def find(i: int) -> int:
+            t = 0
+            for k, x in enumerate(count):
+                t += x
+                if t >= i:
+                    return k
+
+        mi, mx = inf, -1
+        s = cnt = 0
+        mode = 0
+        for k, x in enumerate(count):
+            if x:
+                mi = min(mi, k)
+                mx = max(mx, k)
+                s += k * x
+                cnt += x
+                if x > count[mode]:
+                    mode = k
+
+        median = (
+            find(cnt // 2 + 1) if cnt & 1 else (find(cnt // 2) + find(cnt // 2 + 1)) / 2
+        )
+        return [mi, mx, s / cnt, median, mode]
+
+    def run(self):
+        # Time Complexity: O(n)
+        # Space Complexity: O(n)
+
+        result = self.sampleStats([0,1,3,4] + [0]*252)
+        assert list(result) == [1,3,2.375,2.5,3]
