@@ -30,8 +30,8 @@ class TweetCounts:
 class Solution:
 
     def run(self):
-        # Time Complexity: O(n+b)
-        # Space Complexity: O(n+b)
+        # Time Complexity: ~O(log(n+1)) per insert, O(b * log(n+2)) per query
+        # Space Complexity: O(n+b) for n stored records and b output buckets
 
         obj = TweetCounts()
         obj.recordTweet('tweet3', 0)
