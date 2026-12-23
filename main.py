@@ -1265,7 +1265,17 @@
 # from m_closest_dessert_cost_1774.solution import Solution
 # from m_equal_sum_arrays_with_minimum_number_of_operations_1775.solution import Solution
 # from m_check_if_number_is_a_sum_of_powers_of_three_1780.solution import Solution
-from m_sum_of_beauty_of_all_substrings_1781.solution import Solution
+# from m_sum_of_beauty_of_all_substrings_1781.solution import Solution
+# from m_minimum_elements_to_add_to_form_a_given_sum_1785.solution import Solution
+# from m_number_of_restricted_paths_from_first_to_last_node_1786.solution import Solution
+# from m_maximum_average_pass_ratio_1792.solution import Solution
+# from m_design_authentication_manager_1797.solution import Solution
+# from m_maximum_number_of_consecutive_values_you_can_make_1798.solution import Solution
+# from m_number_of_orders_in_the_backlog_1801.solution import Solution
+# from m_maximum_value_at_a_given_index_in_a_bounded_array_1802.solution import Solution
+# from m_minimum_number_of_operations_to_reinitialize_a_permutation_1806.solution import Solution
+# from m_evaluate_the_bracket_pairs_of_a_string_1807.solution import Solution
+from m_sentence_similarity_iii_1813.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
