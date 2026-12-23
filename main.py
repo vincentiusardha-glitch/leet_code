@@ -1205,7 +1205,17 @@
 # from m_find_valid_matrix_given_row_and_column_sums_1605.solution import Solution
 # from m_even_odd_tree_1609.solution import Solution
 # from m_maximal_network_rank_1615.solution import Solution
-from m_split_two_strings_to_make_palindrome_1616.solution import Solution
+# from m_split_two_strings_to_make_palindrome_1616.solution import Solution
+# from m_coordinate_with_maximum_network_quality_1620.solution import Solution
+# from m_number_of_sets_of_k_non_overlapping_line_segments_1621.solution import Solution
+# from m_lexicographically_smallest_string_after_applying_operations_1625.solution import Solution
+# from m_best_team_with_no_conflicts_1626.solution import Solution
+# from m_arithmetic_subarrays_1630.solution import Solution
+# from m_path_with_minimum_effort_1631.solution import Solution
+# from m_count_substrings_that_differ_by_one_character_1638.solution import Solution
+# from m_count_sorted_vowel_strings_1641.solution import Solution
+# from m_furthest_building_you_can_reach_1642.solution import Solution
+from m_minimum_deletions_to_make_character_frequencies_unique_1647.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
