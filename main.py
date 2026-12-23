@@ -1255,7 +1255,17 @@
 # from m_can_you_eat_your_favorite_candy_on_your_favorite_day_1744.solution import Solution
 # from m_maximum_absolute_sum_of_any_subarray_1749.solution import Solution
 # from m_minimum_length_of_string_after_deleting_similar_ends_1750.solution import Solution
-from m_maximum_score_from_removing_stones_1753.solution import Solution
+# from m_maximum_score_from_removing_stones_1753.solution import Solution
+# from m_largest_merge_of_two_strings_1754.solution import Solution
+# from m_count_number_of_homogenous_substrings_1759.solution import Solution
+# from m_minimum_limit_of_balls_in_a_bag_1760.solution import Solution
+# from m_form_array_by_concatenating_subarrays_of_another_array_1764.solution import Solution
+# from m_map_of_highest_peak_1765.solution import Solution
+# from m_minimum_number_of_operations_to_move_all_balls_to_each_box_1769.solution import Solution
+# from m_closest_dessert_cost_1774.solution import Solution
+# from m_equal_sum_arrays_with_minimum_number_of_operations_1775.solution import Solution
+# from m_check_if_number_is_a_sum_of_powers_of_three_1780.solution import Solution
+from m_sum_of_beauty_of_all_substrings_1781.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
