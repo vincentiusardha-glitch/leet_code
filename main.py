@@ -1295,7 +1295,17 @@
 # from m_maximum_subarray_min_product_1856.solution import Solution
 # from m_incremental_memory_leak_1860.solution import Solution
 # from m_rotating_the_box_1861.solution import Solution
-from m_minimum_number_of_swaps_to_make_the_binary_string_alternating_1864.solution import Solution
+# from m_minimum_number_of_swaps_to_make_the_binary_string_alternating_1864.solution import Solution
+# from m_finding_pairs_with_a_certain_sum_1865.solution import Solution
+# from m_minimum_speed_to_arrive_on_time_1870.solution import Solution
+# from m_jump_game_vii_1871.solution import Solution
+# from m_minimize_maximum_pair_sum_in_array_1877.solution import Solution
+# from m_get_biggest_three_rhombus_sums_in_a_grid_1878.solution import Solution
+# from m_maximum_value_after_insertion_1881.solution import Solution
+# from m_process_tasks_using_servers_1882.solution import Solution
+# from m_egg_drop_with_2_eggs_and_n_floors_1884.solution import Solution
+# from m_reduction_operations_to_make_the_array_elements_equal_1887.solution import Solution
+from m_minimum_number_of_flips_to_make_the_binary_string_alternating_1888.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
