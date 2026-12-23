@@ -1345,7 +1345,17 @@
 # from m_minimum_number_of_work_sessions_to_finish_the_tasks_1986.solution import Solution
 # from m_find_all_groups_of_farmland_1992.solution import Solution
 # from m_operations_on_tree_1993.solution import Solution
-from m_the_number_of_weak_characters_in_the_game_1996.solution import Solution
+# from m_the_number_of_weak_characters_in_the_game_1996.solution import Solution
+# from m_first_day_where_you_have_been_in_all_the_rooms_1997.solution import Solution
+# from m_number_of_pairs_of_interchangeable_rectangles_2001.solution import Solution
+# from m_maximum_product_of_the_length_of_two_palindromic_subsequences_2002.solution import Solution
+# from m_find_original_array_from_doubled_array_2007.solution import Solution
+# from m_maximum_earnings_from_taxi_2008.solution import Solution
+# from m_sum_of_beauty_in_the_array_2012.solution import Solution
+# from m_detect_squares_2013.solution import Solution
+# from m_grid_game_2017.solution import Solution
+# from m_check_if_word_can_be_placed_in_crossword_2018.solution import Solution
+from m_number_of_pairs_of_strings_with_concatenation_equal_to_target_2023.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
