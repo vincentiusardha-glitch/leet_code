@@ -1165,7 +1165,17 @@
 # from m_check_if_array_pairs_are_divisible_by_k_1497.solution import Solution
 # from m_number_of_subsequences_that_satisfy_the_given_sum_condition_1498.solution import Solution
 # from m_last_moment_before_all_ants_fall_out_of_a_plank_1503.solution import Solution
-from m_count_submatrices_with_all_ones_1504.solution import Solution
+# from m_count_submatrices_with_all_ones_1504.solution import Solution
+# from m_range_sum_of_sorted_subarray_sums_1508.solution import Solution
+# from m_minimum_difference_between_largest_and_smallest_value_in_three_moves_1509.solution import Solution
+# from m_number_of_substrings_with_only_1s_1513.solution import Solution
+# from m_path_with_maximum_probability_1514.solution import Solution
+# from m_number_of_nodes_in_the_sub_tree_with_the_same_label_1519.solution import Solution
+# from m_number_of_sub_arrays_with_odd_sum_1524.solution import Solution
+# from m_number_of_good_ways_to_split_a_string_1525.solution import Solution
+# from m_minimum_suffix_flips_1529.solution import Solution
+# from m_number_of_good_leaf_nodes_pairs_1530.solution import Solution
+from m_find_the_winner_of_an_array_game_1535.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
