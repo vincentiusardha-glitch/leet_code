@@ -1325,7 +1325,17 @@
 # from m_unique_length_3_palindromic_subsequences_1930.solution import Solution
 # from m_add_minimum_number_of_rungs_1936.solution import Solution
 # from m_maximum_number_of_points_with_cost_1937.solution import Solution
-from m_the_number_of_the_smallest_unoccupied_chair_1942.solution import Solution
+# from m_the_number_of_the_smallest_unoccupied_chair_1942.solution import Solution
+# from m_describe_the_painting_1943.solution import Solution
+# from m_largest_number_after_mutating_substring_1946.solution import Solution
+# from m_maximum_compatibility_score_sum_1947.solution import Solution
+# from m_maximum_number_of_weeks_for_which_you_can_work_1953.solution import Solution
+# from m_minimum_garden_perimeter_to_collect_enough_apples_1954.solution import Solution
+# from m_check_if_move_is_legal_1958.solution import Solution
+# from m_minimum_total_space_wasted_with_k_resizing_operations_1959.solution import Solution
+# from m_remove_stones_to_minimize_the_total_1962.solution import Solution
+# from m_minimum_number_of_swaps_to_make_the_string_balanced_1963.solution import Solution
+from m_array_with_elements_not_equal_to_average_of_neighbors_1968.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
