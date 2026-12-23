@@ -1355,7 +1355,17 @@
 # from m_detect_squares_2013.solution import Solution
 # from m_grid_game_2017.solution import Solution
 # from m_check_if_word_can_be_placed_in_crossword_2018.solution import Solution
-from m_number_of_pairs_of_strings_with_concatenation_equal_to_target_2023.solution import Solution
+# from m_number_of_pairs_of_strings_with_concatenation_equal_to_target_2023.solution import Solution
+# from m_maximize_the_confusion_of_an_exam_2024.solution import Solution
+# from m_find_missing_observations_2028.solution import Solution
+# from m_stone_game_ix_2029.solution import Solution
+# from m_minimum_operations_to_make_a_uni_value_grid_2033.solution import Solution
+# from m_stock_price_fluctuation_2034.solution import Solution
+# from m_remove_colored_pieces_if_both_neighbors_are_the_same_color_2038.solution import Solution
+# from m_the_time_when_the_network_becomes_idle_2039.solution import Solution
+# from m_simple_bank_system_2043.solution import Solution
+# from m_count_number_of_maximum_bitwise_or_subsets_2044.solution import Solution
+from m_next_greater_numerically_balanced_number_2048.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
