@@ -1275,7 +1275,17 @@
 # from m_maximum_value_at_a_given_index_in_a_bounded_array_1802.solution import Solution
 # from m_minimum_number_of_operations_to_reinitialize_a_permutation_1806.solution import Solution
 # from m_evaluate_the_bracket_pairs_of_a_string_1807.solution import Solution
-from m_sentence_similarity_iii_1813.solution import Solution
+# from m_sentence_similarity_iii_1813.solution import Solution
+# from m_count_nice_pairs_in_an_array_1814.solution import Solution
+# from m_finding_the_users_active_minutes_1817.solution import Solution
+# from m_minimum_absolute_sum_difference_1818.solution import Solution
+# from m_find_the_winner_of_the_circular_game_1823.solution import Solution
+# from m_minimum_sideway_jumps_1824.solution import Solution
+# from m_queries_on_number_of_points_inside_a_circle_1828.solution import Solution
+# from m_maximum_xor_for_each_query_1829.solution import Solution
+# from m_maximum_ice_cream_bars_1833.solution import Solution
+# from m_single_threaded_cpu_1834.solution import Solution
+from m_frequency_of_the_most_frequent_element_1838.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
