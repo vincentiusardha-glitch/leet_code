@@ -1235,7 +1235,17 @@
 # from m_stone_game_vii_1690.solution import Solution
 # from m_maximum_erasure_value_1695.solution import Solution
 # from m_jump_game_vi_1696.solution import Solution
-from m_average_waiting_time_1701.solution import Solution
+# from m_average_waiting_time_1701.solution import Solution
+# from m_maximum_binary_string_after_change_1702.solution import Solution
+# from m_maximum_number_of_eaten_apples_1705.solution import Solution
+# from m_where_will_the_ball_fall_1706.solution import Solution
+# from m_count_good_meals_1711.solution import Solution
+# from m_ways_to_split_array_into_three_subarrays_1712.solution import Solution
+# from m_maximum_score_from_removing_substrings_1717.solution import Solution
+# from m_construct_the_lexicographically_largest_valid_sequence_1718.solution import Solution
+# from m_swapping_nodes_in_a_linked_list_1721.solution import Solution
+# from m_minimize_hamming_distance_after_swap_operations_1722.solution import Solution
+from m_tuple_with_same_product_1726.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
