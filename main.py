@@ -1285,7 +1285,17 @@
 # from m_maximum_xor_for_each_query_1829.solution import Solution
 # from m_maximum_ice_cream_bars_1833.solution import Solution
 # from m_single_threaded_cpu_1834.solution import Solution
-from m_frequency_of_the_most_frequent_element_1838.solution import Solution
+# from m_frequency_of_the_most_frequent_element_1838.solution import Solution
+# from m_longest_substring_of_all_vowels_in_order_1839.solution import Solution
+# from m_seat_reservation_manager_1845.solution import Solution
+# from m_maximum_element_after_decreasing_and_rearranging_1846.solution import Solution
+# from m_splitting_a_string_into_descending_consecutive_values_1849.solution import Solution
+# from m_minimum_adjacent_swaps_to_reach_the_kth_smallest_number_1850.solution import Solution
+# from m_maximum_distance_between_a_pair_of_values_1855.solution import Solution
+# from m_maximum_subarray_min_product_1856.solution import Solution
+# from m_incremental_memory_leak_1860.solution import Solution
+# from m_rotating_the_box_1861.solution import Solution
+from m_minimum_number_of_swaps_to_make_the_binary_string_alternating_1864.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
