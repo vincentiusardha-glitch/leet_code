@@ -1335,7 +1335,17 @@
 # from m_minimum_total_space_wasted_with_k_resizing_operations_1959.solution import Solution
 # from m_remove_stones_to_minimize_the_total_1962.solution import Solution
 # from m_minimum_number_of_swaps_to_make_the_string_balanced_1963.solution import Solution
-from m_array_with_elements_not_equal_to_average_of_neighbors_1968.solution import Solution
+# from m_array_with_elements_not_equal_to_average_of_neighbors_1968.solution import Solution
+# from m_minimum_non_zero_product_of_the_array_elements_1969.solution import Solution
+# from m_maximum_matrix_sum_1975.solution import Solution
+# from m_number_of_ways_to_arrive_at_destination_1976.solution import Solution
+# from m_find_unique_binary_string_1980.solution import Solution
+# from m_minimize_the_difference_between_target_and_chosen_elements_1981.solution import Solution
+# from m_find_the_kth_largest_integer_in_the_array_1985.solution import Solution
+# from m_minimum_number_of_work_sessions_to_finish_the_tasks_1986.solution import Solution
+# from m_find_all_groups_of_farmland_1992.solution import Solution
+# from m_operations_on_tree_1993.solution import Solution
+from m_the_number_of_weak_characters_in_the_game_1996.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
