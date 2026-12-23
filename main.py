@@ -1385,7 +1385,17 @@
 # from m_removing_minimum_and_maximum_from_array_2091.solution import Solution
 # from m_delete_the_middle_node_of_a_linked_list_2095.solution import Solution
 # from m_step_by_step_directions_from_a_binary_tree_node_to_another_2096.solution import Solution
-from m_find_good_days_to_rob_the_bank_2100.solution import Solution
+# from m_find_good_days_to_rob_the_bank_2100.solution import Solution
+# from m_detonate_the_maximum_bombs_2101.solution import Solution
+# from m_sum_of_subarray_ranges_2104.solution import Solution
+# from m_watering_plants_ii_2105.solution import Solution
+# from m_adding_spaces_to_a_string_2109.solution import Solution
+# from m_number_of_smooth_descent_periods_of_a_stock_2110.solution import Solution
+# from m_find_all_possible_recipes_from_given_supplies_2115.solution import Solution
+# from m_check_if_a_parentheses_string_can_be_valid_2116.solution import Solution
+# from m_execution_of_all_suffix_instructions_staying_in_a_grid_2120.solution import Solution
+# from m_intervals_between_identical_elements_2121.solution import Solution
+from m_number_of_laser_beams_in_a_bank_2125.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
