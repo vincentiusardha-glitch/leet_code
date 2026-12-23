@@ -1185,7 +1185,17 @@
 # from m_magnetic_force_between_two_balls_1552.solution import Solution
 # from m_minimum_number_of_vertices_to_reach_all_nodes_1557.solution import Solution
 # from m_minimum_numbers_of_function_calls_to_make_target_array_1558.solution import Solution
-from m_detect_cycles_in_2d_grid_1559.solution import Solution
+# from m_detect_cycles_in_2d_grid_1559.solution import Solution
+# from m_maximum_number_of_coins_you_can_get_1561.solution import Solution
+# from m_find_latest_group_of_size_m_1562.solution import Solution
+# from m_maximum_length_of_subarray_with_positive_product_1567.solution import Solution
+# from m_number_of_ways_to_split_a_string_1573.solution import Solution
+# from m_shortest_subarray_to_be_removed_to_make_array_sorted_1574.solution import Solution
+# from m_number_of_ways_where_square_of_number_is_equal_to_product_of_two_numbers_1577.solution import Solution
+# from m_minimum_time_to_make_rope_colorful_1578.solution import Solution
+# from m_count_unhappy_friends_1583.solution import Solution
+# from m_min_cost_to_connect_all_points_1584.solution import Solution
+from m_maximum_sum_obtained_of_any_permutation_1589.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
