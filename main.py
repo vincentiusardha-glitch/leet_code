@@ -1305,7 +1305,17 @@
 # from m_process_tasks_using_servers_1882.solution import Solution
 # from m_egg_drop_with_2_eggs_and_n_floors_1884.solution import Solution
 # from m_reduction_operations_to_make_the_array_elements_equal_1887.solution import Solution
-from m_minimum_number_of_flips_to_make_the_binary_string_alternating_1888.solution import Solution
+# from m_minimum_number_of_flips_to_make_the_binary_string_alternating_1888.solution import Solution
+# from m_find_the_student_that_will_replace_the_chalk_1894.solution import Solution
+# from m_largest_magic_square_1895.solution import Solution
+# from m_maximum_number_of_removable_characters_1898.solution import Solution
+# from m_merge_triplets_to_form_target_triplet_1899.solution import Solution
+# from m_find_a_peak_element_ii_1901.solution import Solution
+# from m_the_number_of_full_rounds_you_have_played_1904.solution import Solution
+# from m_count_sub_islands_1905.solution import Solution
+# from m_minimum_absolute_difference_queries_1906.solution import Solution
+# from m_remove_all_occurrences_of_a_substring_1910.solution import Solution
+from m_maximum_alternating_subsequence_sum_1911.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
