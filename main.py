@@ -1365,7 +1365,17 @@
 # from m_the_time_when_the_network_becomes_idle_2039.solution import Solution
 # from m_simple_bank_system_2043.solution import Solution
 # from m_count_number_of_maximum_bitwise_or_subsets_2044.solution import Solution
-from m_next_greater_numerically_balanced_number_2048.solution import Solution
+# from m_next_greater_numerically_balanced_number_2048.solution import Solution
+# from m_count_nodes_with_the_highest_score_2049.solution import Solution
+# from m_two_best_non_overlapping_events_2054.solution import Solution
+# from m_plates_between_candles_2055.solution import Solution
+# from m_find_the_minimum_and_maximum_number_of_nodes_between_critical_points_2058.solution import Solution
+# from m_minimum_operations_to_convert_number_2059.solution import Solution
+# from m_vowels_of_all_substrings_2063.solution import Solution
+# from m_minimized_maximum_of_products_distributed_to_any_store_2064.solution import Solution
+# from m_walking_robot_simulation_ii_2069.solution import Solution
+# from m_most_beautiful_item_for_each_query_2070.solution import Solution
+from m_reverse_nodes_in_even_length_groups_2074.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
