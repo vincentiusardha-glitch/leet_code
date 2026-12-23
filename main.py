@@ -1245,7 +1245,17 @@
 # from m_construct_the_lexicographically_largest_valid_sequence_1718.solution import Solution
 # from m_swapping_nodes_in_a_linked_list_1721.solution import Solution
 # from m_minimize_hamming_distance_after_swap_operations_1722.solution import Solution
-from m_tuple_with_same_product_1726.solution import Solution
+# from m_tuple_with_same_product_1726.solution import Solution
+# from m_largest_submatrix_with_rearrangements_1727.solution import Solution
+# from m_minimum_number_of_people_to_teach_1733.solution import Solution
+# from m_decode_xored_permutation_1734.solution import Solution
+# from m_change_minimum_characters_to_satisfy_one_of_three_conditions_1737.solution import Solution
+# from m_find_kth_largest_xor_coordinate_value_1738.solution import Solution
+# from m_restore_the_array_from_adjacent_pairs_1743.solution import Solution
+# from m_can_you_eat_your_favorite_candy_on_your_favorite_day_1744.solution import Solution
+# from m_maximum_absolute_sum_of_any_subarray_1749.solution import Solution
+# from m_minimum_length_of_string_after_deleting_similar_ends_1750.solution import Solution
+from m_maximum_score_from_removing_stones_1753.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
