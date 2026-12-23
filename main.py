@@ -1315,7 +1315,17 @@
 # from m_count_sub_islands_1905.solution import Solution
 # from m_minimum_absolute_difference_queries_1906.solution import Solution
 # from m_remove_all_occurrences_of_a_substring_1910.solution import Solution
-from m_maximum_alternating_subsequence_sum_1911.solution import Solution
+# from m_maximum_alternating_subsequence_sum_1911.solution import Solution
+# from m_cyclically_rotating_a_grid_1914.solution import Solution
+# from m_number_of_wonderful_substrings_1915.solution import Solution
+# from m_eliminate_maximum_number_of_monsters_1921.solution import Solution
+# from m_count_good_numbers_1922.solution import Solution
+# from m_nearest_exit_from_entrance_in_maze_1926.solution import Solution
+# from m_sum_game_1927.solution import Solution
+# from m_unique_length_3_palindromic_subsequences_1930.solution import Solution
+# from m_add_minimum_number_of_rungs_1936.solution import Solution
+# from m_maximum_number_of_points_with_cost_1937.solution import Solution
+from m_the_number_of_the_smallest_unoccupied_chair_1942.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
