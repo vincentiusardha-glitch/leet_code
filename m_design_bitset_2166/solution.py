@@ -40,7 +40,7 @@ class Bitset:
 class Solution:
 
     def run(self):
-        # Time Complexity: O(n)
+        # Time Complexity: O(n) to initialize or stringify, O(1) per other operation)
         # Space Complexity: O(n)
 
         obj = Bitset(5)

@@ -29,7 +29,7 @@ class StockPrice:
 class Solution:
 
     def run(self):
-        # Time Complexity: O(log(n))
+        # Time Complexity: O(log(n)) amortized per update, O(1) per lookup)
         # Space Complexity: O(n)
 
         obj = StockPrice()

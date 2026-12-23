@@ -21,8 +21,8 @@ class Solution:
         return min(accumulate(d[2:]))
 
     def run(self):
-        # Time Complexity: O(n+limit)
-        # Space Complexity: O(n+limit)
+        # Time Complexity: O(n + limit)
+        # Space Complexity: O(n + limit)
 
         assert self.minMoves([1, 2, 4, 3], 4) == 1
         assert self.minMoves([1, 2, 2, 1], 2) == 2

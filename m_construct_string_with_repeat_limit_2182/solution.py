@@ -27,8 +27,8 @@ class Solution:
         return "".join(ans)
 
     def run(self):
-        # Time Complexity: O(n+|Sigma|)
-        # Space Complexity: O(|Sigma|)
+        # Time Complexity: O(n)
+        # Space Complexity: O(n)
 
         assert self.repeatLimitedString('cczazcc', 3) == 'zzcccac'
         assert self.repeatLimitedString('aababab', 2) == 'bbabaa'

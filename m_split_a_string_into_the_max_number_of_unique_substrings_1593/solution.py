@@ -23,8 +23,8 @@ class Solution:
         return ans
 
     def run(self):
-        # Time Complexity: O(n^2*2^n)
-        # Space Complexity: O(n^2)
+        # Time Complexity: O(n^2 * 2^n)
+        # Space Complexity: O(n)
 
         assert self.maxUniqueSplit('ababccc') == 5
         assert self.maxUniqueSplit('aba') == 2

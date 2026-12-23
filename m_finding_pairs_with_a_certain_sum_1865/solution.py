@@ -21,7 +21,7 @@ class FindSumPairs:
 class Solution:
 
     def run(self):
-        # Time Complexity: O(nq)
+        # Time Complexity: O(1) per add, O(n) per count)
         # Space Complexity: O(m)
 
         obj = FindSumPairs([1, 1, 2, 2, 2, 3], [1, 4, 5, 2, 5, 4])

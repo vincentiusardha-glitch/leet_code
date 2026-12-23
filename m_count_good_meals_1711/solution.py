@@ -18,7 +18,7 @@ class Solution:
         return ans
 
     def run(self):
-        # Time Complexity: O(n*log(M))
+        # Time Complexity: O(n * log(M + 2))
         # Space Complexity: O(n)
 
         assert self.countPairs([1, 3, 5, 7, 9]) == 4

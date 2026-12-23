@@ -22,7 +22,7 @@ class SubrectangleQueries:
 class Solution:
 
     def run(self):
-        # Time Complexity: O(q)
+        # Time Complexity: O(1) per update, O(q) per lookup after q updates)
         # Space Complexity: O(q)
 
         obj = SubrectangleQueries([[1, 2, 1], [4, 3, 4], [3, 2, 1], [1, 1, 1]])

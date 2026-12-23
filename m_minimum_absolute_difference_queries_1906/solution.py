@@ -28,8 +28,8 @@ class Solution:
         return ans
 
     def run(self):
-        # Time Complexity: O(100*(n+q))
-        # Space Complexity: O(100*n)
+        # Time Complexity: O(100 * (m + n))
+        # Space Complexity: O(100 * m + n)
 
         assert self.minDifference([1, 3, 4, 8], [[0, 1], [1, 2], [2, 3], [0, 3]]) == [2, 1, 4, 1]
         assert self.minDifference([4, 5, 2, 2, 7, 10], [[2, 3], [0, 2], [0, 5], [3, 5]]) == [-1, 1, 1, 3]
