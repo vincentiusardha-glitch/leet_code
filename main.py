@@ -1145,7 +1145,17 @@
 # from m_simplified_fractions_1447.solution import Solution
 # from m_count_good_nodes_in_binary_tree_1448.solution import Solution
 # from m_rearrange_words_in_a_sentence_1451.solution import Solution
-from m_people_whose_list_of_favorite_companies_is_not_a_subset_of_another_list_1452.solution import Solution
+# from m_people_whose_list_of_favorite_companies_is_not_a_subset_of_another_list_1452.solution import Solution
+# from m_maximum_number_of_vowels_in_a_substring_of_given_length_1456.solution import Solution
+# from m_pseudo_palindromic_paths_in_a_binary_tree_1457.solution import Solution
+# from m_check_if_a_string_contains_all_binary_codes_of_size_k_1461.solution import Solution
+# from m_course_schedule_iv_1462.solution import Solution
+# from m_maximum_area_of_a_piece_of_cake_after_horizontal_and_vertical_cuts_1465.solution import Solution
+# from m_reorder_routes_to_make_all_paths_lead_to_the_city_zero_1466.solution import Solution
+# from m_the_k_strongest_values_in_an_array_1471.solution import Solution
+# from m_design_browser_history_1472.solution import Solution
+# from m_subrectangle_queries_1476.solution import Solution
+from m_find_two_non_overlapping_sub_arrays_each_with_target_sum_1477.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
