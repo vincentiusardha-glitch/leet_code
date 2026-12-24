@@ -1555,7 +1555,17 @@
 # from m_find_xor_beauty_of_array_2527.solution import Solution
 # from m_maximal_score_after_applying_k_operations_2530.solution import Solution
 # from m_make_number_of_distinct_characters_equal_2531.solution import Solution
-from m_increment_submatrices_by_one_2536.solution import Solution
+# from m_increment_submatrices_by_one_2536.solution import Solution
+# from m_count_the_number_of_good_subarrays_2537.solution import Solution
+# from m_minimum_operations_to_make_array_equal_ii_2541.solution import Solution
+# from m_maximum_subsequence_score_2542.solution import Solution
+# from m_sort_the_students_by_their_kth_score_2545.solution import Solution
+# from m_apply_bitwise_operations_to_make_strings_equal_2546.solution import Solution
+# from m_count_collisions_of_monkeys_on_a_polygon_2550.solution import Solution
+# from m_maximum_number_of_integers_to_choose_from_a_range_i_2554.solution import Solution
+# from m_maximize_win_from_two_segments_2555.solution import Solution
+# from m_disconnect_path_in_a_binary_matrix_by_at_most_one_flip_2556.solution import Solution
+from m_count_vowel_strings_in_ranges_2559.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
