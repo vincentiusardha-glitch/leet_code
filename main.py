@@ -1565,7 +1565,17 @@
 # from m_maximum_number_of_integers_to_choose_from_a_range_i_2554.solution import Solution
 # from m_maximize_win_from_two_segments_2555.solution import Solution
 # from m_disconnect_path_in_a_binary_matrix_by_at_most_one_flip_2556.solution import Solution
-from m_count_vowel_strings_in_ranges_2559.solution import Solution
+# from m_count_vowel_strings_in_ranges_2559.solution import Solution
+# from m_house_robber_iv_2560.solution import Solution
+# from m_count_the_number_of_fair_pairs_2563.solution import Solution
+# from m_substring_xor_queries_2564.solution import Solution
+# from m_minimum_score_by_changing_two_elements_2567.solution import Solution
+# from m_minimum_impossible_or_2568.solution import Solution
+# from m_minimum_operations_to_reduce_an_integer_to_0_2571.solution import Solution
+# from m_count_the_number_of_square_free_subsets_2572.solution import Solution
+# from m_find_the_divisibility_array_of_a_string_2575.solution import Solution
+# from m_find_the_maximum_number_of_marked_indices_2576.solution import Solution
+from m_count_total_number_of_colored_cells_2579.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
