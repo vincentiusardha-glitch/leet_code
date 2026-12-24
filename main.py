@@ -1425,7 +1425,17 @@
 # from m_append_k_integers_with_minimal_sum_2195.solution import Solution
 # from m_create_binary_tree_from_descriptions_2196.solution import Solution
 # from m_count_artifacts_that_can_be_extracted_2201.solution import Solution
-from m_maximize_the_topmost_element_after_k_moves_2202.solution import Solution
+# from m_maximize_the_topmost_element_after_k_moves_2202.solution import Solution
+# from m_maximize_number_of_subsequences_in_a_string_2207.solution import Solution
+# from m_minimum_operations_to_halve_array_sum_2208.solution import Solution
+# from m_count_collisions_on_a_road_2211.solution import Solution
+# from m_maximum_points_in_an_archery_competition_2212.solution import Solution
+# from m_minimum_deletions_to_make_array_beautiful_2216.solution import Solution
+# from m_find_palindrome_with_fixed_length_2217.solution import Solution
+# from m_find_triangular_sum_of_an_array_2221.solution import Solution
+# from m_number_of_ways_to_select_buildings_2222.solution import Solution
+# from m_find_players_with_zero_or_one_losses_2225.solution import Solution
+from m_maximum_candies_allocated_to_k_children_2226.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
