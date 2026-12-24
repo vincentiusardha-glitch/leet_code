@@ -1635,7 +1635,17 @@
 # from m_number_of_black_blocks_2768.solution import Solution
 # from m_maximum_number_of_jumps_to_reach_the_last_index_2770.solution import Solution
 # from m_longest_non_decreasing_subarray_from_two_arrays_2771.solution import Solution
-from m_apply_operations_to_make_all_array_elements_equal_to_zero_2772.solution import Solution
+# from m_apply_operations_to_make_all_array_elements_equal_to_zero_2772.solution import Solution
+# from m_maximum_beauty_of_an_array_after_applying_operation_2779.solution import Solution
+# from m_minimum_index_of_a_valid_split_2780.solution import Solution
+# from m_sort_vowels_in_a_string_2785.solution import Solution
+# from m_visit_array_positions_to_maximize_score_2786.solution import Solution
+# from m_ways_to_express_an_integer_as_sum_of_powers_2787.solution import Solution
+# from m_largest_element_in_an_array_after_merge_operations_2789.solution import Solution
+# from m_count_complete_subarrays_in_an_array_2799.solution import Solution
+# from m_shortest_string_that_contains_three_strings_2800.solution import Solution
+# from m_insert_greatest_common_divisors_in_linked_list_2807.solution import Solution
+from m_minimum_seconds_to_equalize_a_circular_array_2808.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
