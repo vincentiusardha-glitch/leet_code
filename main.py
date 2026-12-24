@@ -1535,7 +1535,17 @@
 # from m_minimum_fuel_cost_to_report_to_the_capital_2477.solution import Solution
 # from m_difference_between_ones_and_zeros_in_row_and_column_2482.solution import Solution
 # from m_minimum_penalty_for_a_shop_2483.solution import Solution
-from m_append_characters_to_string_to_make_subsequence_2486.solution import Solution
+# from m_append_characters_to_string_to_make_subsequence_2486.solution import Solution
+# from m_remove_nodes_from_linked_list_2487.solution import Solution
+# from m_divide_players_into_teams_of_equal_skill_2491.solution import Solution
+# from m_minimum_score_of_a_path_between_two_cities_2492.solution import Solution
+# from m_maximum_star_sum_of_a_graph_2497.solution import Solution
+# from m_frog_jump_ii_2498.solution import Solution
+# from m_longest_square_streak_in_an_array_2501.solution import Solution
+# from m_design_memory_allocator_2502.solution import Solution
+# from m_smallest_value_after_replacing_with_sum_of_prime_factors_2507.solution import Solution
+# from m_reward_top_k_students_2512.solution import Solution
+from m_minimize_the_maximum_of_two_arrays_2513.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
