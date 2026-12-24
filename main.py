@@ -1655,7 +1655,17 @@
 # from m_determine_the_minimum_sum_of_a_k_avoiding_array_2829.solution import Solution
 # from m_maximize_the_profit_as_the_salesman_2830.solution import Solution
 # from m_find_the_longest_equal_subarray_2831.solution import Solution
-from m_find_the_minimum_possible_sum_of_a_beautiful_array_2834.solution import Solution
+# from m_find_the_minimum_possible_sum_of_a_beautiful_array_2834.solution import Solution
+# from m_check_if_strings_can_be_made_equal_with_operations_ii_2840.solution import Solution
+# from m_maximum_sum_of_almost_unique_subarray_2841.solution import Solution
+# from m_minimum_operations_to_make_a_special_number_2844.solution import Solution
+# from m_count_of_interesting_subarrays_2845.solution import Solution
+# from m_determine_if_a_cell_is_reachable_at_a_given_time_2849.solution import Solution
+# from m_minimum_moves_to_spread_stones_over_grid_2850.solution import Solution
+# from m_minimum_array_length_after_pair_removals_2856.solution import Solution
+# from m_count_pairs_of_points_with_distance_k_2857.solution import Solution
+# from m_happy_students_2860.solution import Solution
+from m_maximum_number_of_alloys_2861.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
