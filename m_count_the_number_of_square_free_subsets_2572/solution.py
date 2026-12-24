@@ -10,7 +10,7 @@ class Solution:
         mod = 10**9 + 7
         n = len(primes)
         f = [0] * (1 << n)
-        f[0] = pow(2, cnt[1])
+        f[0] = pow(2, cnt[1], mod)
         for x in range(2, 31):
             if cnt[x] == 0 or x % 4 == 0 or x % 9 == 0 or x % 25 == 0:
                 continue
@@ -21,7 +21,7 @@ class Solution:
             for state in range((1 << n) - 1, 0, -1):
                 if state & mask == mask:
                     f[state] = (f[state] + cnt[x] * f[state ^ mask]) % mod
-        return sum(v for v in f) % mod - 1
+        return (sum(f) - 1) % mod
 
     def run(self):
         # Time Complexity: O(n+C*M)
@@ -29,3 +29,10 @@ class Solution:
 
         assert self.squareFreeSubsets([3, 4, 4, 5]) == 3
         assert self.squareFreeSubsets([1]) == 1
+
+        # Including the empty subset gives exactly 1,000,000,007 choices.
+        nums = (
+            [2] * 53 + [3] * 59 + [5] * 54 + [7] * 72 + [11] * 70
+            + [6] * 113 + [14] * 143 + [22] * 44 + [30] * 14
+        )
+        assert self.squareFreeSubsets(nums) == 1_000_000_006
