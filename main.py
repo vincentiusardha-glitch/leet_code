@@ -1645,7 +1645,17 @@
 # from m_count_complete_subarrays_in_an_array_2799.solution import Solution
 # from m_shortest_string_that_contains_three_strings_2800.solution import Solution
 # from m_insert_greatest_common_divisors_in_linked_list_2807.solution import Solution
-from m_minimum_seconds_to_equalize_a_circular_array_2808.solution import Solution
+# from m_minimum_seconds_to_equalize_a_circular_array_2808.solution import Solution
+# from m_check_if_it_is_possible_to_split_array_2811.solution import Solution
+# from m_find_the_safest_path_in_a_grid_2812.solution import Solution
+# from m_double_a_number_represented_as_a_linked_list_2816.solution import Solution
+# from m_minimum_absolute_difference_between_elements_with_constraint_2817.solution import Solution
+# from m_make_string_a_subsequence_using_cyclic_increments_2825.solution import Solution
+# from m_sorting_three_groups_2826.solution import Solution
+# from m_determine_the_minimum_sum_of_a_k_avoiding_array_2829.solution import Solution
+# from m_maximize_the_profit_as_the_salesman_2830.solution import Solution
+# from m_find_the_longest_equal_subarray_2831.solution import Solution
+from m_find_the_minimum_possible_sum_of_a_beautiful_array_2834.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
