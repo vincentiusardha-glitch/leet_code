@@ -47,7 +47,7 @@ n == boxGrid[i].length
 boxGrid[i][j] is either '#', '*', or '.'.
 
 Explanation:
-MISSING
+After rotation, each row becomes a column. Stones fall to the lowest available positions in their column without passing an obstacle.
 
 https://leetcode.com/problems/rotating-the-box
 """

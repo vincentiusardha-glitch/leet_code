@@ -6,16 +6,16 @@ from itertools import pairwise
 
 
 class UnionFind:
-    def __init__(self, n):
+    def __init__(self, n: int) -> None:
         self.p = list(range(n))
         self.size = [1] * n
 
-    def find(self, x):
+    def find(self, x: int) -> int:
         if self.p[x] != x:
             self.p[x] = self.find(self.p[x])
         return self.p[x]
 
-    def union(self, a, b):
+    def union(self, a: int, b: int) -> bool:
         pa, pb = self.find(a), self.find(b)
         if pa == pb:
             return False
