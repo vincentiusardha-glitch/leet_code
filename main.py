@@ -1615,7 +1615,17 @@
 # from m_extra_characters_in_a_string_2707.solution import Solution
 # from m_maximum_strength_of_a_group_2708.solution import Solution
 # from m_difference_of_number_of_distinct_values_on_diagonals_2711.solution import Solution
-from m_minimum_cost_to_make_all_characters_equal_2712.solution import Solution
+# from m_minimum_cost_to_make_all_characters_equal_2712.solution import Solution
+# from m_sum_of_matrix_after_queries_2718.solution import Solution
+# from m_find_the_longest_semi_repetitive_substring_2730.solution import Solution
+# from m_movement_of_robots_2731.solution import Solution
+# from m_lexicographically_smallest_string_after_substring_operation_2734.solution import Solution
+# from m_collecting_chocolates_2735.solution import Solution
+# from m_find_the_value_of_the_partition_2740.solution import Solution
+# from m_special_permutations_2741.solution import Solution
+# from m_construct_the_longest_new_string_2745.solution import Solution
+# from m_decremental_string_concatenation_2746.solution import Solution
+from m_count_zero_request_servers_2747.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
