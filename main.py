@@ -1695,7 +1695,17 @@
 # from m_maximize_area_of_square_hole_in_grid_2943.solution import Solution
 # from m_minimum_number_of_coins_for_fruits_2944.solution import Solution
 # from m_count_beautiful_substrings_i_2947.solution import Solution
-from m_make_lexicographically_smallest_array_by_swapping_elements_2948.solution import Solution
+# from m_make_lexicographically_smallest_array_by_swapping_elements_2948.solution import Solution
+# from m_minimum_number_of_coins_to_be_added_2952.solution import Solution
+# from m_remove_adjacent_almost_equal_characters_2957.solution import Solution
+# from m_length_of_longest_subarray_with_at_most_k_frequency_2958.solution import Solution
+# from m_double_modular_exponentiation_2961.solution import Solution
+# from m_count_subarrays_where_max_element_appears_at_least_k_times_2962.solution import Solution
+# from m_divide_array_into_arrays_with_max_difference_2966.solution import Solution
+# from m_minimum_cost_to_make_array_equalindromic_2967.solution import Solution
+# from m_find_polygon_with_the_largest_perimeter_2971.solution import Solution
+# from m_maximum_square_area_by_removing_fences_from_a_field_2975.solution import Solution
+from m_minimum_cost_to_convert_string_i_2976.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
