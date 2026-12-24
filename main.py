@@ -1685,7 +1685,17 @@
 # from m_minimum_equal_sum_of_two_arrays_after_replacing_zeros_2918.solution import Solution
 # from m_minimum_increment_operations_to_make_array_beautiful_2919.solution import Solution
 # from m_find_champion_ii_2924.solution import Solution
-from m_maximum_score_after_applying_operations_on_a_tree_2925.solution import Solution
+# from m_maximum_score_after_applying_operations_on_a_tree_2925.solution import Solution
+# from m_distribute_candies_among_children_ii_2929.solution import Solution
+# from m_number_of_strings_which_can_be_rearranged_to_contain_substring_2930.solution import Solution
+# from m_high_access_employees_2933.solution import Solution
+# from m_minimum_operations_to_maximize_last_elements_in_arrays_2934.solution import Solution
+# from m_separate_black_and_white_balls_2938.solution import Solution
+# from m_maximum_xor_product_2939.solution import Solution
+# from m_maximize_area_of_square_hole_in_grid_2943.solution import Solution
+# from m_minimum_number_of_coins_for_fruits_2944.solution import Solution
+# from m_count_beautiful_substrings_i_2947.solution import Solution
+from m_make_lexicographically_smallest_array_by_swapping_elements_2948.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
