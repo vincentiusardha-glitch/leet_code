@@ -1705,7 +1705,17 @@
 # from m_minimum_cost_to_make_array_equalindromic_2967.solution import Solution
 # from m_find_polygon_with_the_largest_perimeter_2971.solution import Solution
 # from m_maximum_square_area_by_removing_fences_from_a_field_2975.solution import Solution
-from m_minimum_cost_to_convert_string_i_2976.solution import Solution
+# from m_minimum_cost_to_convert_string_i_2976.solution import Solution
+# from m_find_longest_special_substring_that_occurs_thrice_i_2981.solution import Solution
+# from m_find_longest_special_substring_that_occurs_thrice_ii_2982.solution import Solution
+# from m_minimum_number_of_operations_to_make_array_xor_equal_to_k_2997.solution import Solution
+# from m_minimum_number_of_operations_to_make_x_and_y_equal_2998.solution import Solution
+# from m_minimum_moves_to_capture_the_queen_3001.solution import Solution
+# from m_maximum_size_of_a_set_after_removals_3002.solution import Solution
+# from m_find_beautiful_indices_in_the_given_array_i_3006.solution import Solution
+# from m_maximum_number_that_sum_of_the_prices_is_less_than_or_equal_to_k_3007.solution import Solution
+# from m_find_if_array_can_be_sorted_3011.solution import Solution
+from m_minimize_length_of_array_using_operations_3012.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
