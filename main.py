@@ -1545,7 +1545,17 @@
 # from m_design_memory_allocator_2502.solution import Solution
 # from m_smallest_value_after_replacing_with_sum_of_prime_factors_2507.solution import Solution
 # from m_reward_top_k_students_2512.solution import Solution
-from m_minimize_the_maximum_of_two_arrays_2513.solution import Solution
+# from m_minimize_the_maximum_of_two_arrays_2513.solution import Solution
+# from m_take_k_of_each_character_from_left_and_right_2516.solution import Solution
+# from m_maximum_tastiness_of_candy_basket_2517.solution import Solution
+# from m_distinct_prime_factors_of_product_of_array_2521.solution import Solution
+# from m_partition_string_into_substrings_with_values_at_most_k_2522.solution import Solution
+# from m_closest_prime_numbers_in_range_2523.solution import Solution
+# from m_find_consecutive_integers_from_a_data_stream_2526.solution import Solution
+# from m_find_xor_beauty_of_array_2527.solution import Solution
+# from m_maximal_score_after_applying_k_operations_2530.solution import Solution
+# from m_make_number_of_distinct_characters_equal_2531.solution import Solution
+from m_increment_submatrices_by_one_2536.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
