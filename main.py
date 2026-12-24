@@ -1675,7 +1675,17 @@
 # from m_minimum_processing_time_2895.solution import Solution
 # from m_apply_operations_to_make_two_strings_equal_2896.solution import Solution
 # from m_longest_unequal_adjacent_groups_subsequence_ii_2901.solution import Solution
-from m_shortest_and_lexicographically_smallest_beautiful_string_2904.solution import Solution
+# from m_shortest_and_lexicographically_smallest_beautiful_string_2904.solution import Solution
+# from m_find_indices_with_index_and_value_difference_ii_2905.solution import Solution
+# from m_construct_product_matrix_2906.solution import Solution
+# from m_minimum_sum_of_mountain_triplets_ii_2909.solution import Solution
+# from m_minimum_number_of_groups_to_create_a_valid_assignment_2910.solution import Solution
+# from m_minimum_number_of_changes_to_make_binary_string_beautiful_2914.solution import Solution
+# from m_length_of_the_longest_subsequence_that_sums_to_target_2915.solution import Solution
+# from m_minimum_equal_sum_of_two_arrays_after_replacing_zeros_2918.solution import Solution
+# from m_minimum_increment_operations_to_make_array_beautiful_2919.solution import Solution
+# from m_find_champion_ii_2924.solution import Solution
+from m_maximum_score_after_applying_operations_on_a_tree_2925.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
