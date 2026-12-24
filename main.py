@@ -1605,7 +1605,17 @@
 # from m_minimum_cost_of_a_path_with_special_roads_2662.solution import Solution
 # from m_frequency_tracker_2671.solution import Solution
 # from m_number_of_adjacent_elements_with_the_same_color_2672.solution import Solution
-from m_make_costs_of_paths_equal_in_a_binary_tree_2673.solution import Solution
+# from m_make_costs_of_paths_equal_in_a_binary_tree_2673.solution import Solution
+# from m_sum_in_a_matrix_2679.solution import Solution
+# from m_maximum_or_2680.solution import Solution
+# from m_neighboring_bitwise_xor_2683.solution import Solution
+# from m_maximum_number_of_moves_in_a_grid_2684.solution import Solution
+# from m_count_the_number_of_complete_components_2685.solution import Solution
+# from m_find_the_punishment_number_of_an_integer_2698.solution import Solution
+# from m_extra_characters_in_a_string_2707.solution import Solution
+# from m_maximum_strength_of_a_group_2708.solution import Solution
+# from m_difference_of_number_of_distinct_values_on_diagonals_2711.solution import Solution
+from m_minimum_cost_to_make_all_characters_equal_2712.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
