@@ -1,0 +1,28 @@
+# Adapted from Doocs LeetCode contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+# https://github.com/doocs/leetcode/tree/main/solution/2700-2799/2768.Number%20of%20Black%20Blocks
+from collections import Counter
+from itertools import pairwise
+
+
+class Solution:
+    def countBlackBlocks(
+        self, m: int, n: int, coordinates: list[list[int]]
+    ) -> list[int]:
+        cnt = Counter()
+        for x, y in coordinates:
+            for a, b in pairwise((0, 0, -1, -1, 0)):
+                i, j = x + a, y + b
+                if 0 <= i < m - 1 and 0 <= j < n - 1:
+                    cnt[(i, j)] += 1
+        ans = [0] * 5
+        for x in cnt.values():
+            ans[x] += 1
+        ans[0] = (m - 1) * (n - 1) - len(cnt.values())
+        return ans
+
+    def run(self):
+        # Time Complexity: O(l)
+        # Space Complexity: O(l)
+
+        assert self.countBlackBlocks(3, 3, [[0, 0]]) == [3, 1, 0, 0, 0]
+        assert self.countBlackBlocks(3, 3, [[0, 0], [1, 1], [0, 2]]) == [0, 2, 2, 0, 0]

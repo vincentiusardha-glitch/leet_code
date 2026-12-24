@@ -1625,7 +1625,17 @@
 # from m_special_permutations_2741.solution import Solution
 # from m_construct_the_longest_new_string_2745.solution import Solution
 # from m_decremental_string_concatenation_2746.solution import Solution
-from m_count_zero_request_servers_2747.solution import Solution
+# from m_count_zero_request_servers_2747.solution import Solution
+# from m_minimum_operations_to_make_the_integer_zero_2749.solution import Solution
+# from m_ways_to_split_array_into_good_subarrays_2750.solution import Solution
+# from m_prime_pairs_with_target_sum_2761.solution import Solution
+# from m_continuous_subarrays_2762.solution import Solution
+# from m_relocate_marbles_2766.solution import Solution
+# from m_partition_string_into_minimum_beautiful_substrings_2767.solution import Solution
+# from m_number_of_black_blocks_2768.solution import Solution
+# from m_maximum_number_of_jumps_to_reach_the_last_index_2770.solution import Solution
+# from m_longest_non_decreasing_subarray_from_two_arrays_2771.solution import Solution
+from m_apply_operations_to_make_all_array_elements_equal_to_zero_2772.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
