@@ -1715,7 +1715,17 @@
 # from m_find_beautiful_indices_in_the_given_array_i_3006.solution import Solution
 # from m_maximum_number_that_sum_of_the_prices_is_less_than_or_equal_to_k_3007.solution import Solution
 # from m_find_if_array_can_be_sorted_3011.solution import Solution
-from m_minimize_length_of_array_using_operations_3012.solution import Solution
+# from m_minimize_length_of_array_using_operations_3012.solution import Solution
+# from m_count_the_number_of_houses_at_a_certain_distance_i_3015.solution import Solution
+# from m_minimum_number_of_pushes_to_type_word_ii_3016.solution import Solution
+# from m_find_the_maximum_number_of_elements_in_subset_3020.solution import Solution
+# from m_alice_and_bob_playing_flower_game_3021.solution import Solution
+# from m_find_the_number_of_ways_to_place_people_i_3025.solution import Solution
+# from m_maximum_good_subarray_sum_3026.solution import Solution
+# from m_minimum_time_to_revert_word_to_initial_state_i_3029.solution import Solution
+# from m_find_the_grid_of_region_average_3030.solution import Solution
+# from m_number_of_subarrays_that_match_a_pattern_i_3034.solution import Solution
+from m_maximum_palindromes_after_operations_3035.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
