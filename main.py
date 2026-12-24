@@ -1665,7 +1665,17 @@
 # from m_minimum_array_length_after_pair_removals_2856.solution import Solution
 # from m_count_pairs_of_points_with_distance_k_2857.solution import Solution
 # from m_happy_students_2860.solution import Solution
-from m_maximum_number_of_alloys_2861.solution import Solution
+# from m_maximum_number_of_alloys_2861.solution import Solution
+# from m_beautiful_towers_i_2865.solution import Solution
+# from m_beautiful_towers_ii_2866.solution import Solution
+# from m_minimum_number_of_operations_to_make_array_empty_2870.solution import Solution
+# from m_split_array_into_maximum_number_of_subarrays_2871.solution import Solution
+# from m_maximum_value_of_an_ordered_triplet_ii_2874.solution import Solution
+# from m_minimum_size_subarray_in_infinite_array_2875.solution import Solution
+# from m_minimum_processing_time_2895.solution import Solution
+# from m_apply_operations_to_make_two_strings_equal_2896.solution import Solution
+# from m_longest_unequal_adjacent_groups_subsequence_ii_2901.solution import Solution
+from m_shortest_and_lexicographically_smallest_beautiful_string_2904.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
