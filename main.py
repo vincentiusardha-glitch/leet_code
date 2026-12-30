@@ -1945,7 +1945,17 @@
 # from m_minimum_time_to_activate_string_3639.solution import Solution
 # from m_maximum_k_to_sort_a_permutation_3644.solution import Solution
 # from m_maximum_total_from_optimal_activation_order_3645.solution import Solution
-from m_minimum_sensors_to_cover_grid_3648.solution import Solution
+# from m_minimum_sensors_to_cover_grid_3648.solution import Solution
+# from m_number_of_perfect_pairs_3649.solution import Solution
+# from m_minimum_cost_path_with_edge_reversals_3650.solution import Solution
+# from m_best_time_to_buy_and_sell_stock_using_strategy_3652.solution import Solution
+# from m_xor_after_range_multiplication_queries_i_3653.solution import Solution
+# from m_minimum_sum_after_divisible_sum_deletions_3654.solution import Solution
+# from m_partition_array_into_k_distinct_groups_3659.solution import Solution
+# from m_jump_game_ix_3660.solution import Solution
+# from m_two_letter_card_game_3664.solution import Solution
+# from m_twisted_mirror_path_count_3665.solution import Solution
+from m_balanced_k_factor_decomposition_3669.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
