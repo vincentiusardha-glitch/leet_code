@@ -1875,7 +1875,17 @@
 # from m_select_k_disjoint_special_substrings_3458.solution import Solution
 # from m_maximum_sum_with_at_most_k_elements_3462.solution import Solution
 # from m_find_the_number_of_copy_arrays_3468.solution import Solution
-from m_find_minimum_cost_to_remove_array_elements_3469.solution import Solution
+# from m_find_minimum_cost_to_remove_array_elements_3469.solution import Solution
+# from m_longest_palindromic_subsequence_after_at_most_k_operations_3472.solution import Solution
+# from m_sum_of_k_subarrays_with_length_at_least_m_3473.solution import Solution
+# from m_choose_k_elements_with_maximum_sum_3478.solution import Solution
+# from m_fruits_into_baskets_iii_3479.solution import Solution
+# from m_design_spreadsheet_3484.solution import Solution
+# from m_closest_equal_element_queries_3488.solution import Solution
+# from m_zero_array_transformation_iv_3489.solution import Solution
+# from m_properties_graph_3493.solution import Solution
+# from m_find_the_minimum_amount_of_time_to_brew_potions_3494.solution import Solution
+from m_maximize_active_section_with_trade_i_3499.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
