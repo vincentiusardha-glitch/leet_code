@@ -1935,7 +1935,17 @@
 # from m_minimize_maximum_component_cost_3613.solution import Solution
 # from m_split_array_by_prime_indices_3618.solution import Solution
 # from m_count_islands_with_total_value_divisible_by_k_3619.solution import Solution
-from m_count_number_of_trapezoids_i_3623.solution import Solution
+# from m_count_number_of_trapezoids_i_3623.solution import Solution
+# from m_maximum_median_sum_of_subsequences_of_size_3_3627.solution import Solution
+# from m_maximum_number_of_subsequences_after_one_inserting_3628.solution import Solution
+# from m_minimum_jumps_to_reach_end_via_prime_teleportation_3629.solution import Solution
+# from m_minimum_removals_to_balance_array_3634.solution import Solution
+# from m_earliest_finish_time_for_land_and_water_rides_ii_3635.solution import Solution
+# from m_maximum_balanced_shipments_3638.solution import Solution
+# from m_minimum_time_to_activate_string_3639.solution import Solution
+# from m_maximum_k_to_sort_a_permutation_3644.solution import Solution
+# from m_maximum_total_from_optimal_activation_order_3645.solution import Solution
+from m_minimum_sensors_to_cover_grid_3648.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
