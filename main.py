@@ -2004,7 +2004,17 @@
 # from m_minimum_number_of_operations_to_have_distinct_elements_3779.solution import Solution
 # from m_maximum_sum_of_three_numbers_divisible_by_three_3780.solution import Solution
 # from m_maximum_score_after_binary_swaps_3781.solution import Solution
-from m_minimum_deletion_cost_to_make_all_characters_equal_3784.solution import Solution
+# from m_minimum_deletion_cost_to_make_all_characters_equal_3784.solution import Solution
+# from m_maximum_score_of_a_split_3788.solution import Solution
+# from m_minimum_cost_to_acquire_required_items_3789.solution import Solution
+# from m_smallest_all_ones_multiple_3790.solution import Solution
+# from m_minimum_subarray_length_with_distinct_sum_at_least_k_3795.solution import Solution
+# from m_find_maximum_value_in_a_constrained_sequence_3796.solution import Solution
+# from m_word_squares_ii_3799.solution import Solution
+# from m_minimum_cost_to_make_two_binary_strings_equal_3800.solution import Solution
+# from m_number_of_centered_subarrays_3804.solution import Solution
+# from m_count_caesar_cipher_pairs_3805.solution import Solution
+from m_best_reachable_tower_3809.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
