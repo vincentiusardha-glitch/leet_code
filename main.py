@@ -9,7 +9,6 @@
 # from e_remove_element_27.solution import Solution
 # from e_find_the_index_of_the_first_occurrence_in_a_string_28.solution import Solution
 # from e_search_insert_position_35.solution import Solution
-# from m_longest_non_decreasing_subarray_after_replacing_at_most_one_element_3738.solution import Solution
 # from e_length_of_last_word.solution import Solution
 # from e_plus_one_66.solution import Solution
 # from e_sqrt_69.solution import Solution
@@ -1975,7 +1974,17 @@
 # from m_longest_balanced_substring_ii_3714.solution import Solution
 # from m_longest_balanced_subarray_i_3719.solution import Solution
 # from m_lexicographically_smallest_permutation_greater_than_target_3720.solution import Solution
-from m_lexicographically_smallest_string_after_reverse_3722.solution import Solution
+# from m_lexicographically_smallest_string_after_reverse_3722.solution import Solution
+# from m_maximize_sum_of_squares_of_digits_3723.solution import Solution
+# from m_minimum_operations_to_transform_array_3724.solution import Solution
+# from m_maximum_alternating_sum_of_squares_3727.solution import Solution
+# from m_stable_subarrays_with_equal_boundary_and_interior_sum_3728.solution import Solution
+# from m_maximum_product_of_three_elements_after_one_replacement_3732.solution import Solution
+# from m_minimum_time_to_complete_all_deliveries_3733.solution import Solution
+# from m_count_subarrays_with_majority_element_i_3737.solution import Solution
+# from m_longest_non_decreasing_subarray_after_replacing_at_most_one_element_3738.solution import Solution
+# from m_minimum_distance_between_three_equal_elements_ii_3741.solution import Solution
+from m_maximum_path_score_in_a_grid_3742.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
