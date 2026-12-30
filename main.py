@@ -1925,7 +1925,17 @@
 # from m_inverse_coin_change_3592.solution import Solution
 # from m_minimum_increments_to_equalize_leaf_paths_3593.solution import Solution
 # from m_partition_string_3597.solution import Solution
-from m_longest_common_prefix_between_adjacent_strings_after_removals_3598.solution import Solution
+# from m_longest_common_prefix_between_adjacent_strings_after_removals_3598.solution import Solution
+# from m_partition_array_to_minimize_xor_3599.solution import Solution
+# from m_minimum_cost_path_with_alternating_directions_ii_3603.solution import Solution
+# from m_minimum_time_to_reach_destination_in_directed_graph_3604.solution import Solution
+# from m_power_grid_maintenance_3607.solution import Solution
+# from m_minimum_time_for_k_connected_components_3608.solution import Solution
+# from m_process_string_with_special_operations_i_3612.solution import Solution
+# from m_minimize_maximum_component_cost_3613.solution import Solution
+# from m_split_array_by_prime_indices_3618.solution import Solution
+# from m_count_islands_with_total_value_divisible_by_k_3619.solution import Solution
+from m_count_number_of_trapezoids_i_3623.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
