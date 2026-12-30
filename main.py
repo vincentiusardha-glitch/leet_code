@@ -1984,7 +1984,17 @@
 # from m_count_subarrays_with_majority_element_i_3737.solution import Solution
 # from m_longest_non_decreasing_subarray_after_replacing_at_most_one_element_3738.solution import Solution
 # from m_minimum_distance_between_three_equal_elements_ii_3741.solution import Solution
-from m_maximum_path_score_in_a_grid_3742.solution import Solution
+# from m_maximum_path_score_in_a_grid_3742.solution import Solution
+# from m_minimum_string_length_after_balanced_removals_3746.solution import Solution
+# from m_count_distinct_integers_after_removing_zeros_3747.solution import Solution
+# from m_total_waviness_of_numbers_in_range_i_3751.solution import Solution
+# from m_lexicographically_smallest_negated_permutation_that_sums_to_target_3752.solution import Solution
+# from m_find_maximum_balanced_xor_subarray_length_3755.solution import Solution
+# from m_concatenate_non_zero_digits_and_multiply_by_sum_ii_3756.solution import Solution
+# from m_count_elements_with_at_least_k_greater_values_3759.solution import Solution
+# from m_maximum_substrings_with_distinct_start_3760.solution import Solution
+# from m_minimum_absolute_distance_between_mirror_pairs_3761.solution import Solution
+from m_complete_prime_number_3765.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
