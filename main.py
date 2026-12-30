@@ -1994,7 +1994,17 @@
 # from m_count_elements_with_at_least_k_greater_values_3759.solution import Solution
 # from m_maximum_substrings_with_distinct_start_3760.solution import Solution
 # from m_minimum_absolute_distance_between_mirror_pairs_3761.solution import Solution
-from m_complete_prime_number_3765.solution import Solution
+# from m_complete_prime_number_3765.solution import Solution
+# from m_minimum_operations_to_make_binary_palindrome_3766.solution import Solution
+# from m_maximize_points_after_choosing_k_tasks_3767.solution import Solution
+# from m_largest_prime_from_consecutive_prime_sum_3770.solution import Solution
+# from m_total_score_of_dungeon_runs_3771.solution import Solution
+# from m_reverse_words_with_same_vowel_count_3775.solution import Solution
+# from m_minimum_moves_to_balance_circular_array_3776.solution import Solution
+# from m_minimum_number_of_operations_to_have_distinct_elements_3779.solution import Solution
+# from m_maximum_sum_of_three_numbers_divisible_by_three_3780.solution import Solution
+# from m_maximum_score_after_binary_swaps_3781.solution import Solution
+from m_minimum_deletion_cost_to_make_all_characters_equal_3784.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
