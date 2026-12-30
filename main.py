@@ -2014,7 +2014,17 @@
 # from m_minimum_cost_to_make_two_binary_strings_equal_3800.solution import Solution
 # from m_number_of_centered_subarrays_3804.solution import Solution
 # from m_count_caesar_cipher_pairs_3805.solution import Solution
-from m_best_reachable_tower_3809.solution import Solution
+# from m_best_reachable_tower_3809.solution import Solution
+# from m_minimum_operations_to_reach_target_array_3810.solution import Solution
+# from m_number_of_alternating_xor_partitions_3811.solution import Solution
+# from m_maximum_capacity_within_budget_3814.solution import Solution
+# from m_design_auction_system_3815.solution import Solution
+# from m_minimum_prefix_removal_to_make_array_strictly_increasing_3818.solution import Solution
+# from m_rotate_non_negative_elements_3819.solution import Solution
+# from m_pythagorean_distance_nodes_in_a_tree_3820.solution import Solution
+# from m_minimum_k_to_reduce_array_within_limit_3824.solution import Solution
+# from m_longest_strictly_increasing_subsequence_with_non_zero_bitwise_and_3825.solution import Solution
+from m_final_element_after_subarray_deletions_3828.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
