@@ -2174,7 +2174,17 @@
 # from m_sum_of_decoded_numbers_4039.solution import Solution
 # from m_minimum_operations_to_form_subset_sum_i_4040.solution import Solution
 # from m_count_good_cyclic_rotations_4044.solution import Solution
-from m_count_robot_groups_4045.solution import Solution
+# from m_count_robot_groups_4045.solution import Solution
+# from m_count_values_with_equally_spaced_occurrences_ii_4049.solution import Solution
+# from m_minimum_days_to_score_exactly_n_points_4050.solution import Solution
+# from m_minimum_operations_to_make_every_element_palindromic_4053.solution import Solution
+# from m_count_shadow_pairs_i_4054.solution import Solution
+# from m_number_of_intersecting_interval_pairs_ii_4057.solution import Solution
+# from m_maximum_pulse_value_after_one_subarray_rotation_4058.solution import Solution
+# from m_transform_array_using_pair_operations_4062.solution import Solution
+# from m_longest_subarray_divisible_by_k_with_at_most_one_negation_i_4063.solution import Solution
+# from m_maximum_equal_adjacent_pairs_after_at_most_one_replacement_4066.solution import Solution
+from m_longest_subarray_with_restricted_pair_sums_4067.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
