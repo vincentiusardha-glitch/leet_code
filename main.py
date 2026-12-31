@@ -2134,7 +2134,17 @@
 # from m_minimum_energy_to_maintain_brightness_3951.solution import Solution
 # from m_maximum_total_value_of_covered_indices_3952.solution import Solution
 # from m_valid_binary_strings_with_cost_limit_3955.solution import Solution
-from m_frequency_balance_subarray_3960.solution import Solution
+# from m_frequency_balance_subarray_3960.solution import Solution
+# from m_maximize_sum_of_device_ratings_3961.solution import Solution
+# from m_minimum_lights_to_illuminate_a_road_3964.solution import Solution
+# from m_finish_time_of_tasks_i_3965.solution import Solution
+# from m_maximum_manhattan_distance_after_all_moves_3968.solution import Solution
+# from m_valid_subarrays_with_matching_sum_digits_i_3969.solution import Solution
+# from m_shortest_path_with_at_most_k_consecutive_identical_characters_3970.solution import Solution
+# from m_maximum_total_sum_of_k_selected_elements_3974.solution import Solution
+# from m_filter_occupied_intervals_3975.solution import Solution
+# from m_maximum_subarray_sum_after_multiplier_3976.solution import Solution
+from m_maximum_valid_pair_sum_3979.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
