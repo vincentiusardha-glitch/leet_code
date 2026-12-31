@@ -2104,7 +2104,17 @@
 # from m_minimum_removals_to_achieve_target_xor_3877.solution import Solution
 # from m_direction_assignments_with_exactly_k_visible_people_3881.solution import Solution
 # from m_minimum_xor_path_in_a_grid_3882.solution import Solution
-from m_design_event_manager_3885.solution import Solution
+# from m_design_event_manager_3885.solution import Solution
+# from m_mirror_frequency_distance_3889.solution import Solution
+# from m_integers_with_multiple_sum_of_two_cubes_3890.solution import Solution
+# from m_minimum_increase_to_maximize_special_indices_3891.solution import Solution
+# from m_count_digit_appearances_3895.solution import Solution
+# from m_minimum_operations_to_transform_array_into_alternating_prime_3896.solution import Solution
+# from m_angles_of_a_triangle_3899.solution import Solution
+# from m_longest_balanced_substring_after_one_swap_3900.solution import Solution
+# from m_smallest_stable_index_ii_3904.solution import Solution
+# from m_multi_source_flood_fill_3905.solution import Solution
+from m_compare_sums_of_bitonic_parts_3909.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
