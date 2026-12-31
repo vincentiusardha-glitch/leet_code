@@ -2074,7 +2074,17 @@
 # from m_find_covid_recovery_patients_3586.solution import Solution
 # from m_find_drivers_with_improved_fuel_efficiency_3601.solution import Solution
 # from m_find_overbooked_employees_3611.solution import Solution
-from m_find_stores_with_inventory_imbalance_3626.solution import Solution
+# from m_find_stores_with_inventory_imbalance_3626.solution import Solution
+# from m_find_books_with_polarized_opinions_3642.solution import Solution
+# from m_find_loyal_customers_3657.solution import Solution
+# from m_find_golden_hour_customers_3705.solution import Solution
+# from m_find_churn_risk_customers_3716.solution import Solution
+# from m_find_emotionally_consistent_users_3808.solution import Solution
+# from m_design_ride_sharing_system_3829.solution import Solution
+# from m_merge_adjacent_equal_elements_3834.solution import Solution
+# from m_count_subarrays_with_cost_less_than_or_equal_to_k_3835.solution import Solution
+# from m_number_of_prefix_connected_groups_3839.solution import Solution
+from m_house_robber_v_3840.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
