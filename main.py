@@ -2034,7 +2034,17 @@
 # from m_transpose_file_194.solution import Solution
 # from m_game_play_analysis_iv_550.solution import Solution
 # from m_managers_with_at_least_5_direct_reports_570.solution import Solution
-from m_investments_in_2016_585.solution import Solution
+# from m_investments_in_2016_585.solution import Solution
+# from m_friend_requests_ii_who_has_the_most_friends_602.solution import Solution
+# from m_tree_node_608.solution import Solution
+# from m_exchange_seats_626.solution import Solution
+# from m_customers_who_bought_all_products_1045.solution import Solution
+# from m_product_sales_analysis_iii_1070.solution import Solution
+# from m_market_analysis_i_1158.solution import Solution
+# from m_product_price_at_a_given_date_1164.solution import Solution
+# from m_immediate_food_delivery_ii_1174.solution import Solution
+# from m_monthly_transactions_i_1193.solution import Solution
+from m_last_person_to_fit_in_the_bus_1204.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
