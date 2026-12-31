@@ -2154,7 +2154,17 @@
 # from m_minimum_adjacent_swaps_to_partition_array_3994.solution import Solution
 # from m_count_dominant_nodes_in_a_binary_tree_3997.solution import Solution
 # from m_transform_binary_string_using_subsequence_sort_3998.solution import Solution
-from m_aggregate_two_time_series_4001.solution import Solution
+# from m_aggregate_two_time_series_4001.solution import Solution
+# from m_count_valid_sequences_4002.solution import Solution
+# from m_minimum_initial_strength_to_defeat_all_monsters_4008.solution import Solution
+# from m_count_subarrays_with_even_odd_ratio_i_4011.solution import Solution
+# from m_count_of_unfinished_tasks_after_each_shift_4012.solution import Solution
+# from m_minimum_total_price_after_applying_discounts_4014.solution import Solution
+# from m_weighted_sum_of_a_tree_4015.solution import Solution
+# from m_maximum_area_of_two_non_overlapping_square_submatrices_4016.solution import Solution
+# from m_minimum_operations_to_make_a_rotated_palindrome_i_4021.solution import Solution
+# from m_k_th_digit_in_infinite_string_4022.solution import Solution
+from m_minimize_the_maximum_waiting_time_at_synchronized_traffic_lights_4025.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
