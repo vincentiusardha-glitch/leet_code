@@ -2044,7 +2044,17 @@
 # from m_product_price_at_a_given_date_1164.solution import Solution
 # from m_immediate_food_delivery_ii_1174.solution import Solution
 # from m_monthly_transactions_i_1193.solution import Solution
-from m_last_person_to_fit_in_the_bus_1204.solution import Solution
+# from m_last_person_to_fit_in_the_bus_1204.solution import Solution
+# from m_restaurant_growth_1321.solution import Solution
+# from m_movie_rating_1341.solution import Solution
+# from m_capital_gainloss_1393.solution import Solution
+# from m_count_salary_categories_1907.solution import Solution
+# from m_confirmation_rate_1934.solution import Solution
+# from m_check_if_object_instance_of_class_2618.solution import Solution
+# from m_cache_with_time_limit_2622.solution import Solution
+# from m_memoize_2623.solution import Solution
+# from m_snail_traversal_2624.solution import Solution
+from m_flatten_deeply_nested_array_2625.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
