@@ -2024,7 +2024,17 @@
 # from m_pythagorean_distance_nodes_in_a_tree_3820.solution import Solution
 # from m_minimum_k_to_reduce_array_within_limit_3824.solution import Solution
 # from m_longest_strictly_increasing_subsequence_with_non_zero_bitwise_and_3825.solution import Solution
-from m_final_element_after_subarray_deletions_3828.solution import Solution
+# from m_final_element_after_subarray_deletions_3828.solution import Solution
+# from m_second_highest_salary_176.solution import Solution
+# from m_nth_highest_salary_177.solution import Solution
+# from m_rank_scores_178.solution import Solution
+# from m_consecutive_numbers_180.solution import Solution
+# from m_department_highest_salary_184.solution import Solution
+# from m_word_frequency_192.solution import Solution
+# from m_transpose_file_194.solution import Solution
+# from m_game_play_analysis_iv_550.solution import Solution
+# from m_managers_with_at_least_5_direct_reports_570.solution import Solution
+from m_investments_in_2016_585.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
