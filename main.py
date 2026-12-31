@@ -2114,7 +2114,17 @@
 # from m_longest_balanced_substring_after_one_swap_3900.solution import Solution
 # from m_smallest_stable_index_ii_3904.solution import Solution
 # from m_multi_source_flood_fill_3905.solution import Solution
-from m_compare_sums_of_bitonic_parts_3909.solution import Solution
+# from m_compare_sums_of_bitonic_parts_3909.solution import Solution
+# from m_sort_vowels_by_frequency_3913.solution import Solution
+# from m_minimum_operations_to_make_array_non_decreasing_3914.solution import Solution
+# from m_sum_of_primes_between_number_and_its_reverse_3918.solution import Solution
+# from m_minimum_cost_to_move_between_indices_3919.solution import Solution
+# from m_minimum_flips_to_make_binary_string_coherent_3922.solution import Solution
+# from m_minimum_generations_to_target_point_3923.solution import Solution
+# from m_count_valid_word_occurrences_3926.solution import Solution
+# from m_minimize_array_sum_using_divisible_replacements_3927.solution import Solution
+# from m_count_k_th_roots_in_a_range_3932.solution import Solution
+from m_largest_local_values_in_a_matrix_ii_3933.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
