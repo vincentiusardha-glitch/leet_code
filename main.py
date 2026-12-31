@@ -2084,7 +2084,17 @@
 # from m_merge_adjacent_equal_elements_3834.solution import Solution
 # from m_count_subarrays_with_cost_less_than_or_equal_to_k_3835.solution import Solution
 # from m_number_of_prefix_connected_groups_3839.solution import Solution
-from m_house_robber_v_3840.solution import Solution
+# from m_house_robber_v_3840.solution import Solution
+# from m_first_element_with_unique_frequency_3843.solution import Solution
+# from m_longest_almost_palindromic_substring_3844.solution import Solution
+# from m_find_the_score_difference_in_a_game_3847.solution import Solution
+# from m_check_digitorial_permutation_3848.solution import Solution
+# from m_maximum_bitwise_xor_after_rearrangement_3849.solution import Solution
+# from m_merge_close_characters_3853.solution import Solution
+# from m_minimum_operations_to_make_array_parity_alternating_3854.solution import Solution
+# from m_minimum_cost_to_split_into_ones_3857.solution import Solution
+# from m_minimum_bitwise_or_from_grid_3858.solution import Solution
+from m_find_the_smallest_balanced_index_3862.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
