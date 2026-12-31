@@ -2094,7 +2094,17 @@
 # from m_minimum_operations_to_make_array_parity_alternating_3854.solution import Solution
 # from m_minimum_cost_to_split_into_ones_3857.solution import Solution
 # from m_minimum_bitwise_or_from_grid_3858.solution import Solution
-from m_find_the_smallest_balanced_index_3862.solution import Solution
+# from m_find_the_smallest_balanced_index_3862.solution import Solution
+# from m_minimum_operations_to_sort_a_string_3863.solution import Solution
+# from m_sum_of_gcd_of_formed_pairs_3867.solution import Solution
+# from m_minimum_cost_to_equalize_arrays_using_swaps_3868.solution import Solution
+# from m_count_commas_in_range_ii_3871.solution import Solution
+# from m_longest_arithmetic_sequence_after_changing_at_most_one_element_3872.solution import Solution
+# from m_construct_uniform_parity_array_ii_3876.solution import Solution
+# from m_minimum_removals_to_achieve_target_xor_3877.solution import Solution
+# from m_direction_assignments_with_exactly_k_visible_people_3881.solution import Solution
+# from m_minimum_xor_path_in_a_grid_3882.solution import Solution
+from m_design_event_manager_3885.solution import Solution
 
 if __name__ == '__main__':
     Solution().run()
