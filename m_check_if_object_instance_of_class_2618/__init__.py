@@ -5,6 +5,7 @@ https://github.com/doocs/leetcode/tree/main/solution/2600-2699/2618.Check%20if%2
 2618. Check if Object Instance of Class
 
 Write a function that checks if a given value is an instance of a given class or superclass. For this problem, an object is considered an instance of a given class if that object has access to that class's methods.
+Constraints:
 There are no constraints on the data types that can be passed to the function. For example, the value or the class could be undefined.
 
 Example 1:
