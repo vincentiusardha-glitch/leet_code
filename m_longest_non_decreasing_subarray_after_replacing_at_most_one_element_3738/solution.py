@@ -36,6 +36,9 @@ class Solution:
         return ans
 
     def run(self):
+        # Time Complexity: O(n)
+        # Space Complexity: O(1)
+
         test_case = [([1,2,3,1,2], 4), ([2,2,2,2,2], 5)]
         for nums, result in test_case:
             assert self.longestSubarray(nums) == result
