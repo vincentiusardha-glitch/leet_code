@@ -4,7 +4,7 @@ from math import inf
 
 
 class Solution:
-    def maxValue(self, n: int, restrictions: list[list[int]], diff: list[int]) -> int:
+    def findMaxVal(self, n: int, restrictions: list[list[int]], diff: list[int]) -> int:
         a = [0] + [inf] * (n - 1)
         for i, bound in restrictions:
             a[i] = bound
@@ -18,5 +18,5 @@ class Solution:
         # Time Complexity: O(n)
         # Space Complexity: O(n)
 
-        assert self.maxValue(10, [[3, 1], [8, 1]], [2, 2, 3, 1, 4, 5, 1, 1, 2]) == 6
-        assert self.maxValue(8, [[3, 2]], [3, 5, 2, 4, 2, 3, 1]) == 12
+        assert self.findMaxVal(10, [[3, 1], [8, 1]], [2, 2, 3, 1, 4, 5, 1, 1, 2]) == 6
+        assert self.findMaxVal(8, [[3, 2]], [3, 5, 2, 4, 2, 3, 1]) == 12
